@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 29 novembre 2026. */
+/* Données : candidats, sources et mesures. État au 30 novembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -1312,15 +1312,15 @@ var POLLS_MAJ = "29 novembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "29 nov.", k: "declare", t: "Pour sa première interview de candidat, au 20 h de France 2, Teddy Riner présente sa candidature comme une réponse à « un monde dangereux ».", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-teddy-riner-accorde-sa-premiere-interview-en-tant-que-candidat-a-laurent-delahousse-au-20-h-de-france-2-74d8cf6a-ec20-11f1-8e4e-f44a9b15a834" },
+  { d: "28 nov.", k: "declare", t: "À Verdun, Gabriel Attal demande que les « modalités de départage » entre candidats de la droite et du centre soient fixées avant Noël.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-a-defaut-dune-primaire-gabriel-attal-veut-que-les-modalites-de-departage-soient-fixees-avant-noel-4f14c36a-eb71-11f1-8e4e-f44a9b15a834" },
+  { d: "28 nov.", k: "declare", t: "Un porte-parole PS dit que Raphaël Glucksmann soutiendrait François Hollande s’il « monte à 15 % », puis précise : « Raphaël Glucksmann est notre candidat ».", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-romain-eskenazi-ps-affirme-que-raphael-glucksmann-soutiendra-francois-hollande-sil-se-presente-en-recours-415774e6-eb3c-11f1-bb2d-c71dc7920c2a" },
   { d: "27 nov.", k: "programme", t: "Marine Le Pen présente son programme pour les outre-mer : loi-programme sur 12 ans, ministère d’État et près de 3 Md€ de plus d’ici 2032.", s: "Outremers360", u: "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime" },
-  { d: "27 nov.", k: "mesure", t: "En conférence de presse, Marine Le Pen promet d’alourdir les peines des médias qui publient des éléments couverts par le secret de l’enquête.", s: "AFP via DH", u: "https://www.dhnet.be/dernieres-depeches/2026/11/27/bardella-moutouh-face-aux-revelations-le-pen-attaque-la-presse-5HNQB5QTRVFG5AI4ST5MIT364A/" },
   { d: "26 nov.", k: "declare", t: "Réélu la veille à la tête de l’Association des maires de France, David Lisnard reçoit le soutien de huit députés LR, dans une tribune publiée par Paris Match.", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-candidat-de-l-automne-ou-ascension-durable-445996" },
-  { d: "25 nov.", k: "declare", t: "Course aux parrainages au Congrès des maires : 400 assurés pour Marine Le Pen selon le RN, « un peu plus de la moitié » pour LFI, la moitié pour Natacha Polony.", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-ou-en-sont-les-candidats-dans-leur-recolte-des-500-parrainages" },
-  { d: "24 nov.", k: "mesure", t: "Édouard Philippe veut rendre obligatoire la vaccination contre les papillomavirus, pour « éradiquer » le cancer du col de l’utérus.", s: "LCP", u: "https://lcp.fr/actualites/eradiquer-le-cancer-du-col-de-l-uterus-edouard-philippe-veut-rendre-obligatoire-la" },
-  { d: "À venir", k: "agenda", t: "10 au 13 déc. : vote des Écologistes sur leur candidature · 18 avril : premier tour · 2 mai : second tour, maintenu à cette date par le gouvernement.", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-malgre-les-critiques-le-gouvernement-maintient-a-ce-stade-le-second" },
+  { d: "À venir", k: "agenda", t: "5 déc. : meeting de Jean-Luc Mélenchon au Havre · 6 déc. : premier meeting de Raphaël Glucksmann, à Paris · 10 au 13 déc. : vote des Écologistes.", s: "Sites des candidats", u: "https://glucks2027.fr/meeting/" },
 ];
 
-var NEWS_MAJ = "29 novembre 2026";
+var NEWS_MAJ = "30 novembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1353,6 +1353,7 @@ var FETES = [
   { id: "radio", from: "12-12", to: "12-12", emo: "📻", anim: ["clignote"], fete: "12 déc. 1901 : premier signal radio transatlantique", tip: "Guglielmo Marconi capte à Terre-Neuve un signal émis d’Angleterre" },
   { id: "sainte-lucie", from: "12-13", to: "12-13", emo: "✨", anim: ["clignote"], q: "#ca8a04", fete: "Sainte-Lucie, fête de la lumière en Scandinavie", tip: "Couronnes de bougies et chants pour la Sainte-Lucie" },
   { id: "amundsen", from: "12-14", to: "12-14", emo: "🧭", anim: ["rebond"], q: "#0284c7", fete: "14 déc. 1911 : Amundsen atteint le pôle Sud", tip: "Roald Amundsen et son équipe, premiers au pôle Sud" },
+  { id: "esperanto", from: "12-15", to: "12-15", emo: "🌍", anim: ["rebond"], q: "#15803d", fete: "15 déc. : journée de l’espéranto", tip: "Ludwig Zamenhof, créateur de l’espéranto, est né le 15 décembre 1859" },
   { id: "noel", from: "12-01", to: "12-26", draw: "bonnet", q: "#0b7a3e", fete: "🎄 Joyeuses fêtes", tip: "Joyeux Noël !" },
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
