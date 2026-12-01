@@ -1649,7 +1649,7 @@ body.playing .ticker { display: none; }
 </footer>
 
 <script>
-/* Données : candidats, sources et mesures. État au 30 novembre 2026. */
+/* Données : candidats, sources et mesures. État au 1er décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -2963,15 +2963,15 @@ var POLLS_MAJ = "29 novembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "30 nov.", k: "declare", t: "Marine Tondelier annonce un accord avec LFI : les Écologistes feront campagne « pour que Jean-Luc Mélenchon gagne ». Vote des adhérents du 10 au 13 déc.", s: "20 Minutes avec AFP", u: "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-l%C3%A9gislatives-ukraine-qu-024844079.html" },
+  { d: "30 nov.", k: "debat", t: "Pas d’accord au dîner organisé par Gérard Larcher avec Attal, Lisnard, Philippe et Retailleau : « les divergences demeurent » sur le départage.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/presidentielle-les-divergences-demeurent-deplore-larcher-hote-des-candidats-de-la-droite-et-du-centre" },
   { d: "29 nov.", k: "declare", t: "Pour sa première interview de candidat, au 20 h de France 2, Teddy Riner présente sa candidature comme une réponse à « un monde dangereux ».", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-teddy-riner-accorde-sa-premiere-interview-en-tant-que-candidat-a-laurent-delahousse-au-20-h-de-france-2-74d8cf6a-ec20-11f1-8e4e-f44a9b15a834" },
-  { d: "28 nov.", k: "declare", t: "À Verdun, Gabriel Attal demande que les « modalités de départage » entre candidats de la droite et du centre soient fixées avant Noël.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-a-defaut-dune-primaire-gabriel-attal-veut-que-les-modalites-de-departage-soient-fixees-avant-noel-4f14c36a-eb71-11f1-8e4e-f44a9b15a834" },
   { d: "28 nov.", k: "declare", t: "Un porte-parole PS dit que Raphaël Glucksmann soutiendrait François Hollande s’il « monte à 15 % », puis précise : « Raphaël Glucksmann est notre candidat ».", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-romain-eskenazi-ps-affirme-que-raphael-glucksmann-soutiendra-francois-hollande-sil-se-presente-en-recours-415774e6-eb3c-11f1-bb2d-c71dc7920c2a" },
   { d: "27 nov.", k: "programme", t: "Marine Le Pen présente son programme pour les outre-mer : loi-programme sur 12 ans, ministère d’État et près de 3 Md€ de plus d’ici 2032.", s: "Outremers360", u: "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime" },
-  { d: "26 nov.", k: "declare", t: "Réélu la veille à la tête de l’Association des maires de France, David Lisnard reçoit le soutien de huit députés LR, dans une tribune publiée par Paris Match.", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-candidat-de-l-automne-ou-ascension-durable-445996" },
-  { d: "À venir", k: "agenda", t: "5 déc. : meeting de Jean-Luc Mélenchon au Havre · 6 déc. : premier meeting de Raphaël Glucksmann, à Paris · 10 au 13 déc. : vote des Écologistes.", s: "Sites des candidats", u: "https://glucks2027.fr/meeting/" },
+  { d: "À venir", k: "agenda", t: "5 déc. : meeting de Jean-Luc Mélenchon au Havre · 6 déc. : premier meeting de Raphaël Glucksmann, à Paris · 10-13 déc. : vote des Écologistes sur l’accord.", s: "Sites des candidats", u: "https://glucks2027.fr/meeting/" },
 ];
 
-var NEWS_MAJ = "30 novembre 2026";
+var NEWS_MAJ = "1er décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -3005,6 +3005,7 @@ var FETES = [
   { id: "sainte-lucie", from: "12-13", to: "12-13", emo: "✨", anim: ["clignote"], q: "#ca8a04", fete: "Sainte-Lucie, fête de la lumière en Scandinavie", tip: "Couronnes de bougies et chants pour la Sainte-Lucie" },
   { id: "amundsen", from: "12-14", to: "12-14", emo: "🧭", anim: ["rebond"], q: "#0284c7", fete: "14 déc. 1911 : Amundsen atteint le pôle Sud", tip: "Roald Amundsen et son équipe, premiers au pôle Sud" },
   { id: "esperanto", from: "12-15", to: "12-15", emo: "🌍", anim: ["rebond"], q: "#15803d", fete: "15 déc. : journée de l’espéranto", tip: "Ludwig Zamenhof, créateur de l’espéranto, est né le 15 décembre 1859" },
+  { id: "austen", from: "12-16", to: "12-16", emo: "📖", q: "#7c3aed", fete: "16 déc. 1775 : naissance de Jane Austen", tip: "Romancière anglaise, autrice d’« Orgueil et Préjugés »" },
   { id: "noel", from: "12-01", to: "12-26", draw: "bonnet", q: "#0b7a3e", fete: "🎄 Joyeuses fêtes", tip: "Joyeux Noël !" },
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
