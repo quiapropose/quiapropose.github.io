@@ -1649,7 +1649,7 @@ body.playing .ticker { display: none; }
 </footer>
 
 <script>
-/* Données : candidats, sources et mesures. État au 1er décembre 2026. */
+/* Données : candidats, sources et mesures. État au 2 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -2939,6 +2939,13 @@ var POLLS = [
   { inst: "OpinionWay", pour: "CNews", terrain: "25 et 26 novembre 2026", n: "1 020 personnes, dont 912 inscrites sur les listes électorales", marge: "± 1,7 à 3,8 points selon le score", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
     u: "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf", hyps: [
     { nom: "Liste testée (Karim Bouamrane, PS : moins de 1 %)", r: [["lepen",33],["melenchon",16],["lisnard",12],["glucksmann",10],["philippe",8],["attal",4],["retailleau",4],["zemmour",3],["roussel",2],["villepin",2],["riner",2],["dupont",2],["arthaud",1],["tondelier",1]] } ] },
+  { inst: "Cluster17", pour: "Politico", terrain: "24 au 26 novembre 2026", n: "1 640 personnes, dont 1 534 inscrites sur les listes électorales", marge: "± 3,1 points au maximum", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
+    u: "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf", hyps: [
+    { nom: "Hypothèse large (avec Teddy Riner)", r: [["lepen",28.5],["melenchon",20],["lisnard",10],["glucksmann",9],["philippe",8],["retailleau",5],["villepin",3],["attal",2.5],["roussel",2],["tondelier",2],["polony",2],["riner",2],["dupont",2],["zemmour",2],["asselineau",1.5],["arthaud",0.5]] },
+    { nom: "Avec Attal, Lisnard, Philippe et Retailleau", r: [["lepen",29],["melenchon",21],["lisnard",11],["glucksmann",10],["philippe",8.5],["retailleau",5.5],["villepin",3],["attal",2.5],["dupont",2.5],["zemmour",2.5],["roussel",2],["tondelier",2],["arthaud",0.5]] },
+    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",31],["melenchon",21],["lisnard",14],["philippe",12],["glucksmann",11],["dupont",3],["zemmour",3],["tondelier",2.5],["roussel",2],["arthaud",0.5]] },
+    { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",35],["melenchon",22],["philippe",15.5],["glucksmann",13],["zemmour",5.5],["dupont",3.5],["roussel",2.5],["tondelier",2.5],["arthaud",0.5]] },
+    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",33],["melenchon",22],["lisnard",18],["glucksmann",15],["dupont",3],["zemmour",3],["roussel",2.5],["tondelier",2.5],["arthaud",1]] } ] },
   { inst: "Toluna Harris Interactive", pour: "M6, RTL et L’Express", terrain: "18 et 19 novembre 2026", n: "2 378 personnes, dont 2 088 inscrites sur les listes électorales", marge: "± 1,4 à 3 points selon le score", methode: "Questionnaire en ligne, méthode des quotas",
     u: "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf", hyps: [
     { nom: "Avec Édouard Philippe", r: [["lepen",31],["melenchon",19],["glucksmann",11],["lisnard",11],["philippe",10],["retailleau",4],["zemmour",4],["riner",4],["villepin",2],["arthaud",1],["roussel",1],["tondelier",1],["dupont",1]] },
@@ -2951,27 +2958,21 @@ var POLLS = [
     { nom: "Avec Gabriel Attal et Édouard Philippe", r: [["lepen",33],["melenchon",17.5],["glucksmann",13],["philippe",12],["retailleau",6],["attal",5.5],["zemmour",4],["tondelier",3.5],["dupont",3],["roussel",2],["arthaud",0.5]] },
     { nom: "Avec Gabriel Attal, David Lisnard et François Ruffin", r: [["lepen",32],["melenchon",17.5],["glucksmann",14],["lisnard",10.5],["attal",8.5],["retailleau",6],["zemmour",4],["ruffin",3],["dupont",2.5],["roussel",1.5],["arthaud",0.5]] },
     { nom: "Avec Édouard Philippe et David Lisnard", r: [["lepen",32.5],["melenchon",18.5],["glucksmann",13.5],["philippe",13],["lisnard",9],["retailleau",4],["zemmour",3.5],["dupont",3],["roussel",2.5],["arthaud",0.5]] },
-    { nom: "Hypothèse large (avec Teddy Riner)", r: [["lepen",31],["melenchon",17],["glucksmann",10.5],["philippe",9.5],["lisnard",8],["riner",4.5],["attal",4],["retailleau",4],["tondelier",3],["zemmour",3],["dupont",2],["polony",1.5],["roussel",1.5],["arthaud",0.5]] } ] },
-  { inst: "Cluster17", pour: "Politico", terrain: "9 et 10 novembre 2026", n: "1 242 personnes, dont 1 164 inscrites sur les listes électorales", marge: "± 2,7 points au maximum", methode: "Questionnaire en ligne, méthode des quotas",
-    u: "https://www.commission-des-sondages.fr/notices/", hyps: [
-    { nom: "Avec Édouard Philippe", r: [["lepen",30.5],["melenchon",20],["philippe",13.5],["glucksmann",11],["lisnard",10],["retailleau",5],["dupont",3],["zemmour",3],["roussel",2],["tondelier",1.5],["arthaud",0.5]] },
-    { nom: "Avec Gabriel Attal", r: [["lepen",31],["melenchon",20.5],["glucksmann",11.5],["attal",11],["lisnard",10],["retailleau",6],["dupont",3],["zemmour",3],["roussel",2],["tondelier",1.5],["arthaud",0.5]] },
-    { nom: "Avec Christine Lagarde", r: [["lepen",30.5],["melenchon",20.5],["Christine Lagarde",14],["glucksmann",10],["lisnard",10],["retailleau",5.5],["zemmour",3],["roussel",2.5],["dupont",2],["tondelier",1.5],["arthaud",0.5]] },
-    { nom: "Hypothèse large (avec Teddy Riner)", r: [["lepen",27],["melenchon",19],["glucksmann",8],["philippe",8],["lisnard",8],["Christine Lagarde",8],["retailleau",5],["polony",2.5],["attal",2],["dupont",2],["zemmour",2],["riner",2],["roussel",1.5],["ruffin",1.5],["tondelier",1],["asselineau",1],["villepin",1],["arthaud",0.5]] } ] }
+    { nom: "Hypothèse large (avec Teddy Riner)", r: [["lepen",31],["melenchon",17],["glucksmann",10.5],["philippe",9.5],["lisnard",8],["riner",4.5],["attal",4],["retailleau",4],["tondelier",3],["zemmour",3],["dupont",2],["polony",1.5],["roussel",1.5],["arthaud",0.5]] } ] }
 ];
-var POLLS_MAJ = "29 novembre 2026";
+var POLLS_MAJ = "2 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "2 déc.", k: "programme", t: "Gabriel Attal, qui exclut tout retrait (« Pas du tout »), présente ce mercredi à Paris sa « vision pour la France » : école, salaires, frontières et IA.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-les-dilemmes-de-gabriel-attal-00ae5d55365cf6d853ab00b3a7de0b46" },
   { d: "30 nov.", k: "declare", t: "Marine Tondelier annonce un accord avec LFI : les Écologistes feront campagne « pour que Jean-Luc Mélenchon gagne ». Vote des adhérents du 10 au 13 déc.", s: "20 Minutes avec AFP", u: "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-l%C3%A9gislatives-ukraine-qu-024844079.html" },
   { d: "30 nov.", k: "debat", t: "Pas d’accord au dîner organisé par Gérard Larcher avec Attal, Lisnard, Philippe et Retailleau : « les divergences demeurent » sur le départage.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/presidentielle-les-divergences-demeurent-deplore-larcher-hote-des-candidats-de-la-droite-et-du-centre" },
   { d: "29 nov.", k: "declare", t: "Pour sa première interview de candidat, au 20 h de France 2, Teddy Riner présente sa candidature comme une réponse à « un monde dangereux ».", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-teddy-riner-accorde-sa-premiere-interview-en-tant-que-candidat-a-laurent-delahousse-au-20-h-de-france-2-74d8cf6a-ec20-11f1-8e4e-f44a9b15a834" },
   { d: "28 nov.", k: "declare", t: "Un porte-parole PS dit que Raphaël Glucksmann soutiendrait François Hollande s’il « monte à 15 % », puis précise : « Raphaël Glucksmann est notre candidat ».", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-romain-eskenazi-ps-affirme-que-raphael-glucksmann-soutiendra-francois-hollande-sil-se-presente-en-recours-415774e6-eb3c-11f1-bb2d-c71dc7920c2a" },
-  { d: "27 nov.", k: "programme", t: "Marine Le Pen présente son programme pour les outre-mer : loi-programme sur 12 ans, ministère d’État et près de 3 Md€ de plus d’ici 2032.", s: "Outremers360", u: "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime" },
-  { d: "À venir", k: "agenda", t: "5 déc. : meeting de Jean-Luc Mélenchon au Havre · 6 déc. : premier meeting de Raphaël Glucksmann, à Paris · 10-13 déc. : vote des Écologistes sur l’accord.", s: "Sites des candidats", u: "https://glucks2027.fr/meeting/" },
+  { d: "À venir", k: "agenda", t: "5 déc. : meeting de Jean-Luc Mélenchon au Havre · 6 déc. : premier meeting de Raphaël Glucksmann, à Paris · 13 déc. : meeting de David Lisnard à Lyon.", s: "Sites des candidats et AFP", u: "https://glucks2027.fr/meeting/" },
 ];
 
-var NEWS_MAJ = "1er décembre 2026";
+var NEWS_MAJ = "2 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -3006,6 +3007,7 @@ var FETES = [
   { id: "amundsen", from: "12-14", to: "12-14", emo: "🧭", anim: ["rebond"], q: "#0284c7", fete: "14 déc. 1911 : Amundsen atteint le pôle Sud", tip: "Roald Amundsen et son équipe, premiers au pôle Sud" },
   { id: "esperanto", from: "12-15", to: "12-15", emo: "🌍", anim: ["rebond"], q: "#15803d", fete: "15 déc. : journée de l’espéranto", tip: "Ludwig Zamenhof, créateur de l’espéranto, est né le 15 décembre 1859" },
   { id: "austen", from: "12-16", to: "12-16", emo: "📖", q: "#7c3aed", fete: "16 déc. 1775 : naissance de Jane Austen", tip: "Romancière anglaise, autrice d’« Orgueil et Préjugés »" },
+  { id: "wright", from: "12-17", to: "12-17", emo: "🛩️", anim: ["rebond"], q: "#0369a1", fete: "17 déc. 1903 : premier vol des frères Wright", tip: "Orville et Wilbur Wright volent 12 secondes à Kitty Hawk" },
   { id: "noel", from: "12-01", to: "12-26", draw: "bonnet", q: "#0b7a3e", fete: "🎄 Joyeuses fêtes", tip: "Joyeux Noël !" },
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
