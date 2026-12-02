@@ -19,7 +19,7 @@ var C = [
   { id: "retailleau", name: "Bruno Retailleau", ini: "BR", party: "Les Républicains", main: true },
   { id: "roussel", name: "Fabien Roussel", ini: "FR", party: "Parti communiste" },
   { id: "ruffin", name: "François Ruffin", ini: "FRu", party: "Debout !", out: "21 novembre 2026" },
-  { id: "tondelier", name: "Marine Tondelier", ini: "MT", party: "Les Écologistes", main: true },
+  { id: "tondelier", name: "Marine Tondelier", ini: "MT", party: "Les Écologistes", out: "30 novembre 2026, sous réserve du vote des adhérents (10-13 déc.)" },
   { id: "villepin", name: "Dominique de Villepin", ini: "DV", party: "La France humaniste" },
   { id: "zemmour", name: "Éric Zemmour", ini: "EZ", party: "Reconquête" }
 ];
@@ -1314,7 +1314,7 @@ var POLLS_MAJ = "2 décembre 2026";
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
   { d: "2 déc.", k: "programme", t: "Gabriel Attal, qui exclut tout retrait (« Pas du tout »), présente ce mercredi à Paris sa « vision pour la France » : école, salaires, frontières et IA.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-les-dilemmes-de-gabriel-attal-00ae5d55365cf6d853ab00b3a7de0b46" },
-  { d: "30 nov.", k: "declare", t: "Marine Tondelier annonce un accord avec LFI : les Écologistes feront campagne « pour que Jean-Luc Mélenchon gagne ». Vote des adhérents du 10 au 13 déc.", s: "20 Minutes avec AFP", u: "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-l%C3%A9gislatives-ukraine-qu-024844079.html" },
+  { d: "30 nov.", k: "declare", t: "Marine Tondelier renonce à être candidate : accord avec LFI pour faire campagne « pour que Jean-Luc Mélenchon gagne ». Vote des adhérents du 10 au 13 déc.", s: "20 Minutes avec AFP", u: "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-l%C3%A9gislatives-ukraine-qu-024844079.html" },
   { d: "30 nov.", k: "debat", t: "Pas d’accord au dîner organisé par Gérard Larcher avec Attal, Lisnard, Philippe et Retailleau : « les divergences demeurent » sur le départage.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/presidentielle-les-divergences-demeurent-deplore-larcher-hote-des-candidats-de-la-droite-et-du-centre" },
   { d: "29 nov.", k: "declare", t: "Pour sa première interview de candidat, au 20 h de France 2, Teddy Riner présente sa candidature comme une réponse à « un monde dangereux ».", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-teddy-riner-accorde-sa-premiere-interview-en-tant-que-candidat-a-laurent-delahousse-au-20-h-de-france-2-74d8cf6a-ec20-11f1-8e4e-f44a9b15a834" },
   { d: "28 nov.", k: "declare", t: "Un porte-parole PS dit que Raphaël Glucksmann soutiendrait François Hollande s’il « monte à 15 % », puis précise : « Raphaël Glucksmann est notre candidat ».", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-romain-eskenazi-ps-affirme-que-raphael-glucksmann-soutiendra-francois-hollande-sil-se-presente-en-recours-415774e6-eb3c-11f1-bb2d-c71dc7920c2a" },
