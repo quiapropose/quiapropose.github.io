@@ -1649,7 +1649,7 @@ body.playing .ticker { display: none; }
 </footer>
 
 <script>
-/* Données : candidats, sources et mesures. État au 2 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 3 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -1712,6 +1712,7 @@ var S = {
   phSite: { s: "Programme d’Édouard Philippe (via Votons 2027)", d: "2026", u: "https://www.edouardphilippe.fr/" },
   atPs: { s: "Public Sénat", d: "30 sept. 2026", u: "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites" },
   atSite: { s: "Programme de Gabriel Attal (via Votons 2027)", d: "2026", u: "https://attalpresident.fr/programme" },
+  atProg: { s: "Programme de Gabriel Attal, « Mes chantiers capitaux »", d: "déc. 2026", u: "https://attalpresident.fr/programme" },
   atMv: { s: "MonVote2027 (sources : Europe 1, franceinfo, JDD)", d: "2025-2026", u: "https://monvote2027.fr/candidat/attal" },
   atMvx: { s: "Moneyvox", d: "30 juin 2025", u: "https://www.moneyvox.fr/retraite/actualites/104059/une-reforme-sans-age-legal-de-depart-dans-les-cartons-de-gabriel-attal" },
   glPs: { s: "Public Sénat", d: "août 2026", u: "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann" },
@@ -2079,6 +2080,11 @@ var RAW = [
   ["attal","Sécurité","Interconnecter complètement les fichiers de la police, de la gendarmerie, de la justice et de l’Éducation nationale.","atSite"],
   ["attal","Social","Écrire à chaque Français éligible pour qu’aucun ne passe à côté des aides auxquelles il a droit.","atSite"],
   ["attal","Société","Mieux encadrer la vente d’animaux sur les plateformes en ligne.","atSite"],
+  ["attal","Travail","Réformer l’assurance chômage pour réaliser 5 milliards d’euros d’économies.","atProg"],
+  ["attal","Sécurité","Imposer au juge de statuer sous 48 heures sur une demande d’évacuation de gens du voyage.","atProg"],
+  ["attal","Écologie","Réparer les 500 réseaux d’eau les plus vétustes.","atProg"],
+  ["attal","Transports","Financer la moitié du prix des boîtiers de conversion au superéthanol E85 pour les voitures.","atProg"],
+  ["attal","Jeunesse","Instaurer un mois d’engagement civique pour chaque jeune avant 25 ans.","atProg"],
 
   // ---------- Raphaël Glucksmann ----------
   ["glucksmann","Fiscalité","Taxer les « méga-héritages » (le 1 % des plus grosses successions) pour reverser environ 15 milliards d’euros sur la fiche de paie.","glPs"],
@@ -2964,15 +2970,15 @@ var POLLS_MAJ = "2 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
-  { d: "2 déc.", k: "programme", t: "Gabriel Attal, qui exclut tout retrait (« Pas du tout »), présente ce mercredi à Paris sa « vision pour la France » : école, salaires, frontières et IA.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-les-dilemmes-de-gabriel-attal-00ae5d55365cf6d853ab00b3a7de0b46" },
+  { d: "2 déc.", k: "programme", t: "Gabriel Attal présente ses 74 engagements à Paris et se donne « jusqu’à Noël » pour décider d’un départage, sinon réunion des candidats en janvier.", s: "LCP", u: "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne" },
+  { d: "2 déc.", k: "declare", t: "Teddy Riner dément les rumeurs de retrait : « Je n’ai jamais renoncé à un combat, et j’irai jusqu’au bout de cette campagne ».", s: "CNews", u: "https://www.cnews.fr/france/2026-12-02/jirai-jusquau-bout-teddy-riner-met-fin-aux-rumeurs-sur-un-retrait-de-sa" },
   { d: "30 nov.", k: "declare", t: "Marine Tondelier renonce à être candidate : accord avec LFI pour faire campagne « pour que Jean-Luc Mélenchon gagne ». Vote des adhérents du 10 au 13 déc.", s: "20 Minutes avec AFP", u: "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-l%C3%A9gislatives-ukraine-qu-024844079.html" },
   { d: "30 nov.", k: "debat", t: "Pas d’accord au dîner organisé par Gérard Larcher avec Attal, Lisnard, Philippe et Retailleau : « les divergences demeurent » sur le départage.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/presidentielle-les-divergences-demeurent-deplore-larcher-hote-des-candidats-de-la-droite-et-du-centre" },
-  { d: "29 nov.", k: "declare", t: "Pour sa première interview de candidat, au 20 h de France 2, Teddy Riner présente sa candidature comme une réponse à « un monde dangereux ».", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-teddy-riner-accorde-sa-premiere-interview-en-tant-que-candidat-a-laurent-delahousse-au-20-h-de-france-2-74d8cf6a-ec20-11f1-8e4e-f44a9b15a834" },
   { d: "28 nov.", k: "declare", t: "Un porte-parole PS dit que Raphaël Glucksmann soutiendrait François Hollande s’il « monte à 15 % », puis précise : « Raphaël Glucksmann est notre candidat ».", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-romain-eskenazi-ps-affirme-que-raphael-glucksmann-soutiendra-francois-hollande-sil-se-presente-en-recours-415774e6-eb3c-11f1-bb2d-c71dc7920c2a" },
   { d: "À venir", k: "agenda", t: "5 déc. : meeting de Jean-Luc Mélenchon au Havre · 6 déc. : premier meeting de Raphaël Glucksmann, à Paris · 13 déc. : meeting de David Lisnard à Lyon.", s: "Sites des candidats et AFP", u: "https://glucks2027.fr/meeting/" },
 ];
 
-var NEWS_MAJ = "2 décembre 2026";
+var NEWS_MAJ = "3 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -3008,6 +3014,7 @@ var FETES = [
   { id: "esperanto", from: "12-15", to: "12-15", emo: "🌍", anim: ["rebond"], q: "#15803d", fete: "15 déc. : journée de l’espéranto", tip: "Ludwig Zamenhof, créateur de l’espéranto, est né le 15 décembre 1859" },
   { id: "austen", from: "12-16", to: "12-16", emo: "📖", q: "#7c3aed", fete: "16 déc. 1775 : naissance de Jane Austen", tip: "Romancière anglaise, autrice d’« Orgueil et Préjugés »" },
   { id: "wright", from: "12-17", to: "12-17", emo: "🛩️", anim: ["rebond"], q: "#0369a1", fete: "17 déc. 1903 : premier vol des frères Wright", tip: "Orville et Wilbur Wright volent 12 secondes à Kitty Hawk" },
+  { id: "casse-noisette", from: "12-18", to: "12-18", emo: "🩰", anim: ["rebond"], q: "#be185d", fete: "18 déc. 1892 : première de « Casse-Noisette »", tip: "Le ballet de Tchaïkovski, créé à Saint-Pétersbourg" },
   { id: "noel", from: "12-01", to: "12-26", draw: "bonnet", q: "#0b7a3e", fete: "🎄 Joyeuses fêtes", tip: "Joyeux Noël !" },
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
@@ -3054,6 +3061,11 @@ var REVE_PANEL = [
 /* « En clair » : explication de chaque mesure, affichée par le bouton i.
    Clé = texte exact de la mesure (RAW ou SHARED). Ne jamais nommer ni suggérer le candidat ou son camp. */
 var EXPL = {
+  "Réformer l’assurance chômage pour réaliser 5 milliards d’euros d’économies.": "L’assurance chômage, gérée par l’Unédic, verse une allocation aux salariés qui ont perdu leur emploi, selon leur durée de travail et leur ancien salaire. La mesure changerait ses règles (durée, montant ou conditions d’accès) pour réduire ses dépenses de 5 milliards d’euros.",
+  "Imposer au juge de statuer sous 48 heures sur une demande d’évacuation de gens du voyage.": "Pour faire évacuer un terrain occupé sans autorisation par des gens du voyage, le maire ou le propriétaire passe par le préfet ou, sur un terrain privé, par le juge, sans délai fixe dans ce dernier cas. La mesure imposerait au juge de se prononcer en 48 heures.",
+  "Réparer les 500 réseaux d’eau les plus vétustes.": "En France, environ un litre d’eau potable sur cinq se perd dans les fuites des canalisations, dont l’entretien relève des communes et des intercommunalités. La mesure cible les 500 réseaux les plus anciens pour les réparer.",
+  "Financer la moitié du prix des boîtiers de conversion au superéthanol E85 pour les voitures.": "Un boîtier E85 permet à une voiture à essence de rouler au superéthanol, un carburant moins cher fait en grande partie d’alcool tiré de betteraves ou de céréales. Son installation coûte plusieurs centaines d’euros, que certaines régions aident déjà à payer. L’État en financerait la moitié.",
+  "Instaurer un mois d’engagement civique pour chaque jeune avant 25 ans.": "Aujourd’hui, l’engagement des jeunes repose sur le volontariat, par exemple le service civique, indemnisé et d’une durée de six à douze mois. La mesure prévoirait pour chaque jeune un mois d’engagement civique avant ses 25 ans, dont les modalités restent à préciser.",
   "Privatiser France Travail.": "France Travail (ex-Pôle emploi) est l’établissement public qui inscrit les demandeurs d’emploi, verse les allocations chômage pour le compte de l’Unédic et les accompagne. Le privatiser signifierait confier tout ou partie de ces missions à des acteurs privés.",
   "Supprimer le Conseil économique, social et environnemental (Cese).": "Le Cese est la troisième assemblée prévue par la Constitution, avec l’Assemblée nationale et le Sénat. Il réunit syndicats, patronat et associations, qui rendent des avis consultatifs. Le supprimer demande une révision de la Constitution.",
   "Réserver le statut de fonctionnaire aux fonctions régaliennes et aux enseignants, et recruter les autres agents publics sous contrat de droit privé.": "Aujourd’hui, la plupart des emplois permanents de l’État, des collectivités et des hôpitaux sont occupés par des fonctionnaires recrutés par concours et protégés par un statut. La mesure ferait du contrat de droit privé la règle ailleurs, les collectivités gardant le choix.",
@@ -4152,6 +4164,7 @@ var CONSTIT = {
 /* « Combien ça coûte ? » : estimations SOURCÉES uniquement (chiffrage indépendant ou chiffre annoncé par le candidat).
    Clé = texte exact de la mesure ; valeur = [estimation, auteur de l'estimation (sans nommer le candidat ni son parti), titre de la source, date, URL]. */
 var COUT = {
+  "Réformer l’assurance chômage pour réaliser 5 milliards d’euros d’économies.": ["5 milliards d’euros d’économies", "Chiffrage annoncé par le candidat lui-même, non vérifié de façon indépendante", "Programme « Mes chantiers capitaux »", "déc. 2026", "https://attalpresident.fr/programme"],
   "Faire voter dès le début du mandat une loi-programme pour les outre-mer sur douze ans.": ["près de 3 milliards d’euros supplémentaires d’ici 2032 (effort de l’État relevé de 10 %)", "Chiffrage annoncé par la campagne du candidat, non vérifié de façon indépendante", "Outremers360 (présentation du programme pour les outre-mer)", "nov. 2026", "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime"],
   "Limiter l’octroi de mer aux produits qui concurrencent la production locale, en compensant intégralement la perte de recettes des collectivités.": ["environ 1,8 milliard d’euros de recettes à compenser aux collectivités", "Chiffrage annoncé par la campagne du candidat, non vérifié de façon indépendante", "Outremers360 (présentation du programme pour les outre-mer)", "nov. 2026", "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime"],
   "Investir 1 milliard d’euros dans la sécurité civile dès juin 2027 et créer un fonds qui avance l’indemnisation des sinistrés.": ["1 milliard d’euros d’investissement à partir de juin 2027 (hors fonds d’indemnisation)", "Chiffrage annoncé par le candidat lui-même, non vérifié de façon indépendante", "Livret « Une révolution pour sortir des énergies fossiles – Les premiers 100 jours »", "nov. 2026", "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf"],
@@ -4211,6 +4224,10 @@ var COUT = {
    Effet annuel en régime de croisière sur les finances publiques. [sens, classe, base]
    sens : cout | gain | mixte | nc (non chiffrable) ; classe : 0 < 100 M€, 1 = 0,1-1 Md€, 2 = 1-5 Md€, 3 = 5-20 Md€, 4 > 20 Md€ par an (null si nc). */
 var EST = {
+  "Imposer au juge de statuer sous 48 heures sur une demande d’évacuation de gens du voyage.": ["nc", null, "Mesure de procédure ; son coût se limite à l’organisation des audiences en urgence."],
+  "Réparer les 500 réseaux d’eau les plus vétustes.": ["cout", 1, "Programme de travaux étalé sur plusieurs années ; le coût dépend de l’état des réseaux et de la part prise par l’État plutôt que par les collectivités."],
+  "Financer la moitié du prix des boîtiers de conversion au superéthanol E85 pour les voitures.": ["cout", 1, "Aide de quelques centaines d’euros par véhicule, multipliée par un nombre de conversions de l’ordre de centaines de milliers par an."],
+  "Instaurer un mois d’engagement civique pour chaque jeune avant 25 ans.": ["cout", 2, "Environ 800 000 jeunes par classe d’âge, avec l’encadrement, l’hébergement ou l’indemnisation d’un mois chacun."],
   "Privatiser France Travail.": ["nc", null, "Effet budgétaire incertain : il dépend du périmètre confié au privé et des contrats passés avec l’État."],
   "Supprimer le Conseil économique, social et environnemental (Cese).": ["gain", 0, "Économie limitée au fonctionnement de l’institution, de l’ordre de quelques dizaines de millions d’euros par an."],
   "Réserver le statut de fonctionnaire aux fonctions régaliennes et aux enseignants, et recruter les autres agents publics sous contrat de droit privé.": ["nc", null, "Effet progressif et difficile à chiffrer : il dépend des salaires et des cotisations des nouveaux contrats."],

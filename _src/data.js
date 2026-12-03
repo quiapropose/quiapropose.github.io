@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 2 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 3 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -61,6 +61,7 @@ var S = {
   phSite: { s: "Programme d’Édouard Philippe (via Votons 2027)", d: "2026", u: "https://www.edouardphilippe.fr/" },
   atPs: { s: "Public Sénat", d: "30 sept. 2026", u: "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites" },
   atSite: { s: "Programme de Gabriel Attal (via Votons 2027)", d: "2026", u: "https://attalpresident.fr/programme" },
+  atProg: { s: "Programme de Gabriel Attal, « Mes chantiers capitaux »", d: "déc. 2026", u: "https://attalpresident.fr/programme" },
   atMv: { s: "MonVote2027 (sources : Europe 1, franceinfo, JDD)", d: "2025-2026", u: "https://monvote2027.fr/candidat/attal" },
   atMvx: { s: "Moneyvox", d: "30 juin 2025", u: "https://www.moneyvox.fr/retraite/actualites/104059/une-reforme-sans-age-legal-de-depart-dans-les-cartons-de-gabriel-attal" },
   glPs: { s: "Public Sénat", d: "août 2026", u: "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann" },
@@ -428,6 +429,11 @@ var RAW = [
   ["attal","Sécurité","Interconnecter complètement les fichiers de la police, de la gendarmerie, de la justice et de l’Éducation nationale.","atSite"],
   ["attal","Social","Écrire à chaque Français éligible pour qu’aucun ne passe à côté des aides auxquelles il a droit.","atSite"],
   ["attal","Société","Mieux encadrer la vente d’animaux sur les plateformes en ligne.","atSite"],
+  ["attal","Travail","Réformer l’assurance chômage pour réaliser 5 milliards d’euros d’économies.","atProg"],
+  ["attal","Sécurité","Imposer au juge de statuer sous 48 heures sur une demande d’évacuation de gens du voyage.","atProg"],
+  ["attal","Écologie","Réparer les 500 réseaux d’eau les plus vétustes.","atProg"],
+  ["attal","Transports","Financer la moitié du prix des boîtiers de conversion au superéthanol E85 pour les voitures.","atProg"],
+  ["attal","Jeunesse","Instaurer un mois d’engagement civique pour chaque jeune avant 25 ans.","atProg"],
 
   // ---------- Raphaël Glucksmann ----------
   ["glucksmann","Fiscalité","Taxer les « méga-héritages » (le 1 % des plus grosses successions) pour reverser environ 15 milliards d’euros sur la fiche de paie.","glPs"],
@@ -1313,15 +1319,15 @@ var POLLS_MAJ = "2 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
-  { d: "2 déc.", k: "programme", t: "Gabriel Attal, qui exclut tout retrait (« Pas du tout »), présente ce mercredi à Paris sa « vision pour la France » : école, salaires, frontières et IA.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-les-dilemmes-de-gabriel-attal-00ae5d55365cf6d853ab00b3a7de0b46" },
+  { d: "2 déc.", k: "programme", t: "Gabriel Attal présente ses 74 engagements à Paris et se donne « jusqu’à Noël » pour décider d’un départage, sinon réunion des candidats en janvier.", s: "LCP", u: "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne" },
+  { d: "2 déc.", k: "declare", t: "Teddy Riner dément les rumeurs de retrait : « Je n’ai jamais renoncé à un combat, et j’irai jusqu’au bout de cette campagne ».", s: "CNews", u: "https://www.cnews.fr/france/2026-12-02/jirai-jusquau-bout-teddy-riner-met-fin-aux-rumeurs-sur-un-retrait-de-sa" },
   { d: "30 nov.", k: "declare", t: "Marine Tondelier renonce à être candidate : accord avec LFI pour faire campagne « pour que Jean-Luc Mélenchon gagne ». Vote des adhérents du 10 au 13 déc.", s: "20 Minutes avec AFP", u: "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-l%C3%A9gislatives-ukraine-qu-024844079.html" },
   { d: "30 nov.", k: "debat", t: "Pas d’accord au dîner organisé par Gérard Larcher avec Attal, Lisnard, Philippe et Retailleau : « les divergences demeurent » sur le départage.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/presidentielle-les-divergences-demeurent-deplore-larcher-hote-des-candidats-de-la-droite-et-du-centre" },
-  { d: "29 nov.", k: "declare", t: "Pour sa première interview de candidat, au 20 h de France 2, Teddy Riner présente sa candidature comme une réponse à « un monde dangereux ».", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-teddy-riner-accorde-sa-premiere-interview-en-tant-que-candidat-a-laurent-delahousse-au-20-h-de-france-2-74d8cf6a-ec20-11f1-8e4e-f44a9b15a834" },
   { d: "28 nov.", k: "declare", t: "Un porte-parole PS dit que Raphaël Glucksmann soutiendrait François Hollande s’il « monte à 15 % », puis précise : « Raphaël Glucksmann est notre candidat ».", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-romain-eskenazi-ps-affirme-que-raphael-glucksmann-soutiendra-francois-hollande-sil-se-presente-en-recours-415774e6-eb3c-11f1-bb2d-c71dc7920c2a" },
   { d: "À venir", k: "agenda", t: "5 déc. : meeting de Jean-Luc Mélenchon au Havre · 6 déc. : premier meeting de Raphaël Glucksmann, à Paris · 13 déc. : meeting de David Lisnard à Lyon.", s: "Sites des candidats et AFP", u: "https://glucks2027.fr/meeting/" },
 ];
 
-var NEWS_MAJ = "2 décembre 2026";
+var NEWS_MAJ = "3 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1357,6 +1363,7 @@ var FETES = [
   { id: "esperanto", from: "12-15", to: "12-15", emo: "🌍", anim: ["rebond"], q: "#15803d", fete: "15 déc. : journée de l’espéranto", tip: "Ludwig Zamenhof, créateur de l’espéranto, est né le 15 décembre 1859" },
   { id: "austen", from: "12-16", to: "12-16", emo: "📖", q: "#7c3aed", fete: "16 déc. 1775 : naissance de Jane Austen", tip: "Romancière anglaise, autrice d’« Orgueil et Préjugés »" },
   { id: "wright", from: "12-17", to: "12-17", emo: "🛩️", anim: ["rebond"], q: "#0369a1", fete: "17 déc. 1903 : premier vol des frères Wright", tip: "Orville et Wilbur Wright volent 12 secondes à Kitty Hawk" },
+  { id: "casse-noisette", from: "12-18", to: "12-18", emo: "🩰", anim: ["rebond"], q: "#be185d", fete: "18 déc. 1892 : première de « Casse-Noisette »", tip: "Le ballet de Tchaïkovski, créé à Saint-Pétersbourg" },
   { id: "noel", from: "12-01", to: "12-26", draw: "bonnet", q: "#0b7a3e", fete: "🎄 Joyeuses fêtes", tip: "Joyeux Noël !" },
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
