@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 3 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 4 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -120,7 +120,8 @@ var S = {
   phLcp: { s: "LCP (présentation du « volume 1 » de son programme)", d: "18 nov. 2026", u: "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa" },
   phHpv: { s: "LCP (Convention nationale des centres de lutte contre le cancer)", d: "24 nov. 2026", u: "https://lcp.fr/actualites/eradiquer-le-cancer-du-col-de-l-uterus-edouard-philippe-veut-rendre-obligatoire-la" },
   lpSec: { s: "AFP via DH (conférence de presse au siège du RN)", d: "27 nov. 2026", u: "https://www.dhnet.be/dernieres-depeches/2026/11/27/bardella-moutouh-face-aux-revelations-le-pen-attaque-la-presse-5HNQB5QTRVFG5AI4ST5MIT364A/" },
-  lpOM: { s: "Outremers360 (présentation du programme pour les outre-mer, au siège du RN)", d: "27 nov. 2026", u: "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime" }
+  lpOM: { s: "Outremers360 (présentation du programme pour les outre-mer, au siège du RN)", d: "27 nov. 2026", u: "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime" },
+  lpPal: { s: "LCP, avec AFP (échange avec l’Association de la presse diplomatique)", d: "3 déc. 2026", u: "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -1161,7 +1162,8 @@ var RAW = [
   ["lepen","Économie","Faire voter dès le début du mandat une loi-programme pour les outre-mer sur douze ans.","lpOM"],
   ["lepen","Fiscalité","Limiter l’octroi de mer aux produits qui concurrencent la production locale, en compensant intégralement la perte de recettes des collectivités.","lpOM"],
   ["lepen","Transports","Garantir à chaque habitant des outre-mer un aller-retour par an vers l’Hexagone à un prix de continuité territoriale.","lpOM"],
-  ["lepen","Défense","Créer une base interarmées renforcée à Nouméa.","lpOM"]
+  ["lepen","Défense","Créer une base interarmées renforcée à Nouméa.","lpOM"],
+  ["lepen","International","Revenir sur la reconnaissance de l’État de Palestine par la France, tant que le Hamas y garde la main.","lpPal"]
 ];
 
 
@@ -1291,6 +1293,15 @@ var IMPOSS = [
 /* Derniers sondages d'intentions de vote au 1er tour (en % des suffrages exprimés).
    Chiffres recoupés : notice de la Commission des sondages et/ou rapport de l'institut, et relevés observatoire2027.fr. */
 var POLLS = [
+  { inst: "Ifop", pour: "LCI, Le Figaro et Sud Radio", terrain: "27 au 30 novembre 2026", n: "1 820 personnes, dont 1 694 inscrites sur les listes électorales", marge: "± 1,3 à 3 points selon le score", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
+    u: "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf", hyps: [
+    { nom: "Offre élargie (avec Natacha Polony et Teddy Riner)", r: [["lepen",34],["melenchon",17],["lisnard",15],["glucksmann",8],["philippe",8],["attal",3],["retailleau",3],["tondelier",2],["villepin",2],["zemmour",2],["roussel",1.5],["dupont",1.5],["riner",1.5],["polony",1],["arthaud",0.5]] },
+    { nom: "Avec Attal, Lisnard, Philippe et Retailleau", r: [["lepen",35],["melenchon",17.5],["lisnard",15],["glucksmann",8],["philippe",8],["attal",3.5],["retailleau",3],["roussel",2],["tondelier",2],["villepin",2],["zemmour",2],["dupont",1.5],["arthaud",0.5]] },
+    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",36],["melenchon",17.5],["lisnard",16.5],["philippe",10],["glucksmann",9.5],["tondelier",2.5],["roussel",2],["villepin",2],["zemmour",2],["dupont",1.5],["arthaud",0.5]] },
+    { nom: "Gabriel Attal seul à droite et au centre", r: [["lepen",39],["melenchon",20],["glucksmann",16],["attal",13],["zemmour",4],["roussel",3.5],["dupont",3],["arthaud",1.5]] },
+    { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",36],["melenchon",20],["philippe",19],["glucksmann",13],["zemmour",4.5],["dupont",3.5],["roussel",3],["arthaud",1]] },
+    { nom: "Bruno Retailleau seul à droite et au centre", r: [["lepen",37],["melenchon",21],["glucksmann",17],["retailleau",13],["zemmour",4],["roussel",3.5],["dupont",3.5],["arthaud",1]] },
+    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",34],["lisnard",22],["melenchon",20],["glucksmann",14],["zemmour",3.5],["roussel",3],["dupont",2.5],["arthaud",1]] } ] },
   { inst: "OpinionWay", pour: "CNews", terrain: "25 et 26 novembre 2026", n: "1 020 personnes, dont 912 inscrites sur les listes électorales", marge: "± 1,7 à 3,8 points selon le score", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
     u: "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf", hyps: [
     { nom: "Liste testée (Karim Bouamrane, PS : moins de 1 %)", r: [["lepen",33],["melenchon",16],["lisnard",12],["glucksmann",10],["philippe",8],["attal",4],["retailleau",4],["zemmour",3],["roussel",2],["villepin",2],["riner",2],["dupont",2],["arthaud",1],["tondelier",1]] } ] },
@@ -1305,29 +1316,21 @@ var POLLS = [
     u: "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf", hyps: [
     { nom: "Avec Édouard Philippe", r: [["lepen",31],["melenchon",19],["glucksmann",11],["lisnard",11],["philippe",10],["retailleau",4],["zemmour",4],["riner",4],["villepin",2],["arthaud",1],["roussel",1],["tondelier",1],["dupont",1]] },
     { nom: "Avec Gabriel Attal", r: [["lepen",30],["melenchon",19],["lisnard",12],["glucksmann",11],["attal",7],["retailleau",5],["riner",5],["zemmour",4],["tondelier",2],["villepin",2],["arthaud",1],["roussel",1],["dupont",1]] },
-    { nom: "Avec Gabriel Attal et Édouard Philippe", r: [["lepen",31],["melenchon",18],["glucksmann",11],["lisnard",11],["philippe",9],["attal",4],["retailleau",4],["riner",4],["zemmour",3],["arthaud",1],["roussel",1],["tondelier",1],["villepin",1],["dupont",1]] } ] },
-  { inst: "Elabe", pour: "BFMTV et La Tribune Dimanche", terrain: "12 et 13 novembre 2026", n: "1 500 personnes, dont 1 391 inscrites sur les listes électorales", marge: "± 3,5 points au maximum", methode: "Questionnaire en ligne, méthode des quotas",
-    u: "https://elabe.fr/presidentielle-2027-novembre/", hyps: [
-    { nom: "Avec Édouard Philippe et Dominique de Villepin", r: [["lepen",33],["melenchon",17],["philippe",15],["glucksmann",13.5],["retailleau",6],["zemmour",4.5],["tondelier",3],["dupont",3],["villepin",2.5],["roussel",2],["arthaud",0.5]] },
-    { nom: "Avec Gabriel Attal et Dominique de Villepin", r: [["lepen",33],["melenchon",17.5],["glucksmann",14],["attal",10],["retailleau",9],["zemmour",4.5],["tondelier",3],["villepin",3],["roussel",2.5],["dupont",2.5],["arthaud",1]] },
-    { nom: "Avec Gabriel Attal et Édouard Philippe", r: [["lepen",33],["melenchon",17.5],["glucksmann",13],["philippe",12],["retailleau",6],["attal",5.5],["zemmour",4],["tondelier",3.5],["dupont",3],["roussel",2],["arthaud",0.5]] },
-    { nom: "Avec Gabriel Attal, David Lisnard et François Ruffin", r: [["lepen",32],["melenchon",17.5],["glucksmann",14],["lisnard",10.5],["attal",8.5],["retailleau",6],["zemmour",4],["ruffin",3],["dupont",2.5],["roussel",1.5],["arthaud",0.5]] },
-    { nom: "Avec Édouard Philippe et David Lisnard", r: [["lepen",32.5],["melenchon",18.5],["glucksmann",13.5],["philippe",13],["lisnard",9],["retailleau",4],["zemmour",3.5],["dupont",3],["roussel",2.5],["arthaud",0.5]] },
-    { nom: "Hypothèse large (avec Teddy Riner)", r: [["lepen",31],["melenchon",17],["glucksmann",10.5],["philippe",9.5],["lisnard",8],["riner",4.5],["attal",4],["retailleau",4],["tondelier",3],["zemmour",3],["dupont",2],["polony",1.5],["roussel",1.5],["arthaud",0.5]] } ] }
+    { nom: "Avec Gabriel Attal et Édouard Philippe", r: [["lepen",31],["melenchon",18],["glucksmann",11],["lisnard",11],["philippe",9],["attal",4],["retailleau",4],["riner",4],["zemmour",3],["arthaud",1],["roussel",1],["tondelier",1],["villepin",1],["dupont",1]] } ] }
 ];
-var POLLS_MAJ = "2 décembre 2026";
+var POLLS_MAJ = "4 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "3 déc.", k: "mesure", t: "Devant la presse diplomatique, Marine Le Pen promet de revenir sur la reconnaissance de l’État de Palestine, tout en défendant « l’existence de deux États ».", s: "LCP avec AFP", u: "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d" },
+  { d: "3 déc.", k: "declare", t: "Sur France 2, Fabien Roussel assure qu’il sera candidat « quoi qu’il arrive » : « Un candidat unique de la gauche, ça ne permet pas de gagner ».", s: "franceinfo", u: "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html" },
   { d: "2 déc.", k: "programme", t: "Gabriel Attal présente ses 74 engagements à Paris et se donne « jusqu’à Noël » pour décider d’un départage, sinon réunion des candidats en janvier.", s: "LCP", u: "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne" },
   { d: "2 déc.", k: "declare", t: "Teddy Riner dément les rumeurs de retrait : « Je n’ai jamais renoncé à un combat, et j’irai jusqu’au bout de cette campagne ».", s: "CNews", u: "https://www.cnews.fr/france/2026-12-02/jirai-jusquau-bout-teddy-riner-met-fin-aux-rumeurs-sur-un-retrait-de-sa" },
   { d: "30 nov.", k: "declare", t: "Marine Tondelier renonce à être candidate : accord avec LFI pour faire campagne « pour que Jean-Luc Mélenchon gagne ». Vote des adhérents du 10 au 13 déc.", s: "20 Minutes avec AFP", u: "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-l%C3%A9gislatives-ukraine-qu-024844079.html" },
-  { d: "30 nov.", k: "debat", t: "Pas d’accord au dîner organisé par Gérard Larcher avec Attal, Lisnard, Philippe et Retailleau : « les divergences demeurent » sur le départage.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/presidentielle-les-divergences-demeurent-deplore-larcher-hote-des-candidats-de-la-droite-et-du-centre" },
-  { d: "28 nov.", k: "declare", t: "Un porte-parole PS dit que Raphaël Glucksmann soutiendrait François Hollande s’il « monte à 15 % », puis précise : « Raphaël Glucksmann est notre candidat ».", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-romain-eskenazi-ps-affirme-que-raphael-glucksmann-soutiendra-francois-hollande-sil-se-presente-en-recours-415774e6-eb3c-11f1-bb2d-c71dc7920c2a" },
   { d: "À venir", k: "agenda", t: "5 déc. : meeting de Jean-Luc Mélenchon au Havre · 6 déc. : premier meeting de Raphaël Glucksmann, à Paris · 13 déc. : meeting de David Lisnard à Lyon.", s: "Sites des candidats et AFP", u: "https://glucks2027.fr/meeting/" },
 ];
 
-var NEWS_MAJ = "3 décembre 2026";
+var NEWS_MAJ = "4 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1364,6 +1367,7 @@ var FETES = [
   { id: "austen", from: "12-16", to: "12-16", emo: "📖", q: "#7c3aed", fete: "16 déc. 1775 : naissance de Jane Austen", tip: "Romancière anglaise, autrice d’« Orgueil et Préjugés »" },
   { id: "wright", from: "12-17", to: "12-17", emo: "🛩️", anim: ["rebond"], q: "#0369a1", fete: "17 déc. 1903 : premier vol des frères Wright", tip: "Orville et Wilbur Wright volent 12 secondes à Kitty Hawk" },
   { id: "casse-noisette", from: "12-18", to: "12-18", emo: "🩰", anim: ["rebond"], q: "#be185d", fete: "18 déc. 1892 : première de « Casse-Noisette »", tip: "Le ballet de Tchaïkovski, créé à Saint-Pétersbourg" },
+  { id: "dickens", from: "12-19", to: "12-19", emo: "📕", anim: ["clignote"], q: "#b91c1c", fete: "19 déc. 1843 : Dickens publie « Un chant de Noël »", tip: "Le conte de Charles Dickens, avec l’avare Ebenezer Scrooge" },
   { id: "noel", from: "12-01", to: "12-26", draw: "bonnet", q: "#0b7a3e", fete: "🎄 Joyeuses fêtes", tip: "Joyeux Noël !" },
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
