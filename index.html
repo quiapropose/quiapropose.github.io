@@ -1649,7 +1649,7 @@ body.playing .ticker { display: none; }
 </footer>
 
 <script>
-/* Données : candidats, sources et mesures. État au 5 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 6 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -1746,6 +1746,7 @@ var S = {
   glRfi: { s: "RFI (via Dakaractu)", d: "9 nov. 2026", u: "https://www.dakaractu.com/Presidentielle-en-France-Raphael-Glucksmann-presente-son-projet-de-revolution-ecologique_a278006.html" },
   reAp: { s: "Acteurs publics (présentation à Station F)", d: "8 juil. 2026", u: "https://acteurspublics.fr/articles/presidentielle-bruno-retailleau-souhaite-redeployer-125-000-fonctionnaires-sur-le-terrain-grace-a-lia/" },
   toTn: { s: "Terre-net (livret santé environnementale)", d: "30 mai 2026", u: "https://www.terre-net.fr/politique/article/899196/tondelier-devoile-ses-mesures-pour-la-sante-environnementale" },
+  liProv: { s: "Nouvelle Énergie, « Quel candidat veut remplacer les départements et les régions ? »", d: "mis à jour le 27 nov. 2026", u: "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-remplacer-les-departements-et-les-regions/" },
   liEu1: { s: "Europe 1 (entretien avec Laurence Ferrari)", d: "2026", u: "https://www.europe1.fr/politique/aujourdhui-en-france-on-depouille-les-actifs-au-profit-des-inactifs-denonce-david-lisnard-938960" },
   riLcp: { s: "LCP (entretien au Parisien)", d: "10 nov. 2026", u: "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935" },
   atAp: { s: "Acteurs publics (entretien au Parisien)", d: "3 juil. 2026", u: "https://acteurspublics.fr/articles/gabriel-attal-propose-100-000-fonctionnaires-en-moins-et-limpunite-zero-pour-les-ministres-depensiers/" },
@@ -2746,6 +2747,7 @@ var RAW = [
   ["lisnard","Santé","Ouvrir une maison de santé pluridisciplinaire dans chaque canton.","liProg"],
   ["lisnard","Santé","Garantir la liberté d’installation des médecins avec un conventionnement différencié selon les zones.","liProg"],
   ["lisnard","Économie","Faire 80 milliards d’euros d’économies dès la première année pour augmenter les salaires nets.","liEu1"],
+  ["lisnard","Institutions","Remplacer les régions et les départements par une cinquantaine de provinces, après un référendum.","liProv"],
   ["riner","Travail","Réduire l’écart entre le salaire brut et le salaire net.","riLcp"],
   ["riner","Économie","Alléger les charges des entreprises pour qu’elles créent des emplois.","riLcp"],
   ["riner","Travail","Laisser les volontaires travailler plus que 35 heures pour gagner plus, sans supprimer les 35 heures.","riLcp"],
@@ -2973,15 +2975,15 @@ var POLLS_MAJ = "4 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "5 déc.", k: "debat", t: "Au Havre, ville d’Édouard Philippe, Jean-Luc Mélenchon appelle LFI à « impérativement élargir » sa base et à « entrer en état d’alerte électorale ».", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/presidentielle-lfi-doit-imperativement-elargir-sa-base-electorale-lance-melenchon-en-meeting" },
+  { d: "5 déc.", k: "debat", t: "Sur LCI, Marine Le Pen assure n’avoir « pas particulièrement peur » de David Lisnard, en hausse dans les sondages.", s: "franceinfo", u: "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html" },
   { d: "3 déc.", k: "mesure", t: "Devant la presse diplomatique, Marine Le Pen promet de revenir sur la reconnaissance de l’État de Palestine, tout en défendant « l’existence de deux États ».", s: "LCP avec AFP", u: "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d" },
   { d: "3 déc.", k: "declare", t: "Sur France 2, Fabien Roussel assure qu’il sera candidat « quoi qu’il arrive » : « Un candidat unique de la gauche, ça ne permet pas de gagner ».", s: "franceinfo", u: "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html" },
   { d: "2 déc.", k: "programme", t: "Gabriel Attal présente ses 74 engagements à Paris et se donne « jusqu’à Noël » pour décider d’un départage, sinon réunion des candidats en janvier.", s: "LCP", u: "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne" },
-  { d: "2 déc.", k: "declare", t: "Teddy Riner dément les rumeurs de retrait : « Je n’ai jamais renoncé à un combat, et j’irai jusqu’au bout de cette campagne ».", s: "CNews", u: "https://www.cnews.fr/france/2026-12-02/jirai-jusquau-bout-teddy-riner-met-fin-aux-rumeurs-sur-un-retrait-de-sa" },
-  { d: "30 nov.", k: "declare", t: "Marine Tondelier renonce à être candidate : accord avec LFI pour faire campagne « pour que Jean-Luc Mélenchon gagne ». Vote des adhérents du 10 au 13 déc.", s: "20 Minutes avec AFP", u: "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-l%C3%A9gislatives-ukraine-qu-024844079.html" },
-  { d: "À venir", k: "agenda", t: "5 déc. : Jean-Luc Mélenchon au Havre · 6 déc. : premier meeting de Raphaël Glucksmann, à Paris · 13 déc. : David Lisnard à Lyon, Mélenchon en Martinique.", s: "Sites des candidats et AFP", u: "https://melenchon2027.fr/agenda-de-campagne/" },
+  { d: "À venir", k: "agenda", t: "6 déc. : premier meeting de Raphaël Glucksmann, à Paris · 10-13 déc. : vote des Écologistes sur l’accord avec LFI · 13 déc. : David Lisnard à Lyon.", s: "Sites des candidats et AFP", u: "https://glucks2027.fr/meeting/" },
 ];
 
-var NEWS_MAJ = "5 décembre 2026";
+var NEWS_MAJ = "6 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -3020,6 +3022,7 @@ var FETES = [
   { id: "casse-noisette", from: "12-18", to: "12-18", emo: "🩰", anim: ["rebond"], q: "#be185d", fete: "18 déc. 1892 : première de « Casse-Noisette »", tip: "Le ballet de Tchaïkovski, créé à Saint-Pétersbourg" },
   { id: "dickens", from: "12-19", to: "12-19", emo: "📕", anim: ["clignote"], q: "#b91c1c", fete: "19 déc. 1843 : Dickens publie « Un chant de Noël »", tip: "Le conte de Charles Dickens, avec l’avare Ebenezer Scrooge" },
   { id: "solidarite", from: "12-20", to: "12-20", emo: "🤲", anim: ["rebond"], q: "#0f766e", fete: "Journée internationale de la solidarité humaine", tip: "Journée proclamée par l’ONU, chaque 20 décembre" },
+  { id: "solstice", from: "12-21", to: "12-21", emo: "❄️", anim: ["clignote"], q: "#0e7490", fete: "Solstice d’hiver : la nuit la plus longue de l’année", tip: "L’hiver commence dans l’hémisphère Nord" },
   { id: "noel", from: "12-01", to: "12-26", draw: "bonnet", q: "#0b7a3e", fete: "🎄 Joyeuses fêtes", tip: "Joyeux Noël !" },
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
@@ -3766,6 +3769,7 @@ var EXPL = {
   "Revenir au septennat, avec un référendum révocatoire d’initiative citoyenne à mi-mandat.": "Le mandat présidentiel passerait de cinq à sept ans, comme avant la réforme de 2000. À mi-mandat, les citoyens pourraient lancer un référendum pour décider si le président doit rester ou partir. Aujourd’hui, aucune procédure de ce type n’existe.",
   "Inscrire l’argent liquide dans la Constitution pour garantir l’anonymat des dépenses.": "Il s’agirait de garantir dans la Constitution le droit de payer en espèces, qui permet de dépenser sans laisser de trace. Aujourd’hui, le paiement en liquide à un professionnel est limité à 1 000 euros pour les résidents en France.",
   "Supprimer les régions et répartir leurs compétences entre départements et État.": "Les régions (13 en métropole depuis 2016) gèrent notamment les lycées, les trains régionaux et l’aide aux entreprises. Elles disparaîtraient et leurs missions seraient partagées entre les départements et l’État.",
+  "Remplacer les régions et les départements par une cinquantaine de provinces, après un référendum.": "La France compte aujourd’hui 13 régions et 101 départements, qui se partagent lycées, collèges, trains régionaux ou aide sociale. Ces deux niveaux seraient fusionnés en une cinquantaine de grandes collectivités, dont le découpage reste à définir.",
   "Recruter 10 000 policiers et gendarmes supplémentaires en cinq ans.": "Il s’agirait d’augmenter les effectifs de police et de gendarmerie de 10 000 agents sur la durée du quinquennat, en plus des remplacements des départs à la retraite.",
   "Soumettre à référendum le rétablissement de la peine de mort pour les meurtres d’enfants.": "La peine de mort a été abolie en France en 1981, et son interdiction est inscrite dans la Constitution depuis 2007. Il s’agirait de demander aux Français, par référendum, s’ils veulent la rétablir pour les meurtres d’enfants.",
   "Abaisser la majorité pénale à 16 ans.": "La majorité pénale est l’âge à partir duquel on est jugé comme un adulte. Aujourd’hui, elle est de 18 ans : avant, les mineurs relèvent d’une justice spécialisée et ont des peines réduites. Elle serait abaissée à 16 ans.",
@@ -4149,6 +4153,7 @@ var CONSTIT = {
   "Supprimer l’article 49.3 de la Constitution.": ["C’est une révision de la Constitution", REV, "const"],
   "Soumettre à référendum le rétablissement de la peine de mort pour les meurtres d’enfants.": ["Il faut réviser la Constitution", "L’article 66-1, ajouté en 2007, dispose que « nul ne peut être condamné à la peine de mort ». La France est aussi liée par des traités internationaux qui l’interdisent.", "const"],
   "Supprimer les régions et répartir leurs compétences entre départements et État.": ["Il faut réviser la Constitution", "L’article 72 cite les régions parmi les collectivités de la République : les supprimer demande de modifier cet article.", "const"],
+  "Remplacer les régions et les départements par une cinquantaine de provinces, après un référendum.": ["Il faut réviser la Constitution", "L’article 72 cite les départements et les régions parmi les collectivités de la République : les remplacer demande de modifier cet article.", "const"],
   "Supprimer les conseils régionaux.": ["Il faut réviser la Constitution", "L’article 72 cite les régions parmi les collectivités de la République, administrées par des conseils élus : les supprimer demande de modifier cet article.", "const"],
   "Donner le droit de vote aux travailleurs immigrés.": ["Il faut réviser la Constitution", "L’article 3 réserve le droit de vote aux « nationaux français majeurs » ; seul l’article 88-3 l’ouvre aux citoyens européens, pour les municipales.", "const"],
   "Abaisser la majorité pénale à 16 ans.": ["Risque de censure", "Adapter la réponse pénale à l’âge des mineurs est un principe à valeur constitutionnelle, rappelé par le Conseil constitutionnel en juin 2025.", "min2025"],
@@ -4901,6 +4906,7 @@ var EST = {
   "Revenir au septennat, avec un référendum révocatoire d’initiative citoyenne à mi-mandat.": ["nc", null, "Réforme constitutionnelle de la durée du mandat, sans effet budgétaire direct notable."],
   "Inscrire l’argent liquide dans la Constitution pour garantir l’anonymat des dépenses.": ["nc", null, "Garantie juridique inscrite dans la Constitution, sans dépense ni recette publique directe."],
   "Supprimer les régions et répartir leurs compétences entre départements et État.": ["nc", null, "Compétences et budgets transférés aux départements et à l’État ; économies éventuelles dépendantes de la réorganisation."],
+  "Remplacer les régions et les départements par une cinquantaine de provinces, après un référendum.": ["nc", null, "Fusion de collectivités existantes ; économies ou surcoûts dépendants de la réorganisation, non chiffrables à ce stade."],
   "Recruter 10 000 policiers et gendarmes supplémentaires en cinq ans.": ["cout", 1, "10 000 agents à environ 55 000 € par an chargés, soit de l’ordre de 500 à 600 millions par an une fois recrutés."],
   "Soumettre à référendum le rétablissement de la peine de mort pour les meurtres d’enfants.": ["nc", null, "Organisation d’un référendum ; pas d’effet budgétaire durable notable."],
   "Abaisser la majorité pénale à 16 ans.": ["nc", null, "Mesure de droit pénal ; effets sur la justice et les prisons trop dépendants de la pratique pour être chiffrés."],
