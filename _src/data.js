@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 6 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 7 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -106,6 +106,7 @@ var S = {
   reCarb: { s: "LesVoitures.fr, « Présidentielle 2027 et automobile »", d: "2026", u: "https://lesvoitures.fr/presidentielle-2027-automobile/" },
   poSite: { s: "Site de Natacha Polony (via Votons 2027)", d: "2026", u: "https://natachapolony2027.fr/natacha-polony/ma-vision" },
   psSP: { s: "Public Sénat (grand oral de franceinfo sur les services publics)", d: "12 nov. 2026", u: "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics" },
+  glMeet: { s: "Public Sénat (premier meeting de campagne, au Paris Event Center)", d: "6 déc. 2026", u: "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne" },
   glLiv: { s: "Livret « Une révolution pour sortir des énergies fossiles – Les premiers 100 jours » (glucks2027.fr)", d: "9 nov. 2026", u: "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf" },
   qzZe: { s: "Quartz (entretien à franceinfo)", d: "12 nov. 2026", u: "https://fr.qz.com/eric-zemmour-800000-postes-fonction-publique-111226" },
   phConf: { s: "franceinfo (conférence de presse sur son projet « à date »)", d: "18 nov. 2026", u: "https://www.franceinfo.fr/politique/edouard-philippe/priorite-donnee-a-l-ecole-retablissement-des-comptes-publics-edouard-philippe-met-en-lumiere-plusieurs-mesures-de-son-programme-presidentiel_8287970.html" },
@@ -1067,6 +1068,7 @@ var RAW = [
   ["glucksmann","Éducation","Rénover 4 000 écoles primaires par an, ainsi que plus de 2 800 collèges et lycées, en commençant par ceux fermés pendant les canicules.","glLiv"],
   ["glucksmann","Sécurité","Investir 1 milliard d’euros dans la sécurité civile dès juin 2027 et créer un fonds qui avance l’indemnisation des sinistrés.","glLiv"],
   ["glucksmann","Économie","Passer les véhicules de l’État à l’électrique, en achetant en priorité des modèles fabriqués en France ou en Europe.","glLiv"],
+  ["glucksmann","Travail","Augmenter jusqu’à 150 euros net par mois, dès septembre 2027, les salaires inférieurs à 4 000 euros nets, par une baisse de la CSG.","glMeet"],
   ["glucksmann","Écologie","Lancer avec les collectivités un plan national « droit à la fraîcheur » : ombrage, refuges climatiques, toitures fraîches.","glLiv"],
   ["retailleau","Numérique","Consacrer un plan de 5 milliards d’euros à l’intelligence artificielle sur le quinquennat.","reAp"],
   ["retailleau","Numérique","Nommer un « CTO de l’État », un directeur technique aux pouvoirs réels sur l’informatique publique.","reAp"],
@@ -1324,15 +1326,15 @@ var POLLS_MAJ = "4 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "6 déc.", k: "programme", t: "Premier meeting de Raphaël Glucksmann à Paris : 12 000 personnes selon son équipe. Il promet jusqu’à 150 € net de plus par mois aux salaires sous 4 000 €.", s: "Public Sénat", u: "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne" },
+  { d: "6 déc.", k: "debat", t: "À Rome, après avoir rencontré Giorgia Meloni, Marine Le Pen prône une alliance avec l’Italie et l’Espagne pour « une grande réforme politique » de l’UE.", s: "franceinfo", u: "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html" },
   { d: "5 déc.", k: "debat", t: "Au Havre, ville d’Édouard Philippe, Jean-Luc Mélenchon appelle LFI à « impérativement élargir » sa base et à « entrer en état d’alerte électorale ».", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/presidentielle-lfi-doit-imperativement-elargir-sa-base-electorale-lance-melenchon-en-meeting" },
-  { d: "5 déc.", k: "debat", t: "Sur LCI, Marine Le Pen assure n’avoir « pas particulièrement peur » de David Lisnard, en hausse dans les sondages.", s: "franceinfo", u: "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html" },
-  { d: "3 déc.", k: "mesure", t: "Devant la presse diplomatique, Marine Le Pen promet de revenir sur la reconnaissance de l’État de Palestine, tout en défendant « l’existence de deux États ».", s: "LCP avec AFP", u: "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d" },
   { d: "3 déc.", k: "declare", t: "Sur France 2, Fabien Roussel assure qu’il sera candidat « quoi qu’il arrive » : « Un candidat unique de la gauche, ça ne permet pas de gagner ».", s: "franceinfo", u: "https://www.franceinfo.fr/elections/presidentielle-2027-un-candidat-unique-a-gauche-ne-permet-pas-de-gagner-affirme-fabien-roussel-qui-promet-d-etre-sur-la-ligne-de-depart-en-avril_8313291.html" },
   { d: "2 déc.", k: "programme", t: "Gabriel Attal présente ses 74 engagements à Paris et se donne « jusqu’à Noël » pour décider d’un départage, sinon réunion des candidats en janvier.", s: "LCP", u: "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne" },
-  { d: "À venir", k: "agenda", t: "6 déc. : premier meeting de Raphaël Glucksmann, à Paris · 10-13 déc. : vote des Écologistes sur l’accord avec LFI · 13 déc. : David Lisnard à Lyon.", s: "Sites des candidats et AFP", u: "https://glucks2027.fr/meeting/" },
+  { d: "À venir", k: "agenda", t: "7 déc. : grand oral de huit candidats devant la presse · 10-13 déc. : vote des Écologistes sur l’accord avec LFI · 13 déc. : David Lisnard à Lyon.", s: "Public Sénat et sites des candidats", u: "https://pro.publicsenat.fr/actualites/presidentielle-2027-une-matinee-de-debats-avec-les-candidats-et-l-app-lundi-7-decembre-en-direct-sur-les-chaines-parlementaires-1156e-02e48.html" },
 ];
 
-var NEWS_MAJ = "6 décembre 2026";
+var NEWS_MAJ = "7 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;

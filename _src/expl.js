@@ -1,6 +1,7 @@
 /* « En clair » : explication de chaque mesure, affichée par le bouton i.
    Clé = texte exact de la mesure (RAW ou SHARED). Ne jamais nommer ni suggérer le candidat ou son camp. */
 var EXPL = {
+  "Augmenter jusqu’à 150 euros net par mois, dès septembre 2027, les salaires inférieurs à 4 000 euros nets, par une baisse de la CSG.": "La CSG est un prélèvement sur les revenus qui finance la Sécurité sociale ; sur les salaires, son taux est aujourd’hui de 9,2 %. La baisser pour les salaires inférieurs à 4 000 € nets augmenterait directement leur salaire net, sans coût pour l’employeur.",
   "Réformer l’assurance chômage pour réaliser 5 milliards d’euros d’économies.": "L’assurance chômage, gérée par l’Unédic, verse une allocation aux salariés qui ont perdu leur emploi, selon leur durée de travail et leur ancien salaire. La mesure changerait ses règles (durée, montant ou conditions d’accès) pour réduire ses dépenses de 5 milliards d’euros.",
   "Imposer au juge de statuer sous 48 heures sur une demande d’évacuation de gens du voyage.": "Pour faire évacuer un terrain occupé sans autorisation par des gens du voyage, le maire ou le propriétaire passe par le préfet ou, sur un terrain privé, par le juge, sans délai fixe dans ce dernier cas. La mesure imposerait au juge de se prononcer en 48 heures.",
   "Réparer les 500 réseaux d’eau les plus vétustes.": "En France, environ un litre d’eau potable sur cinq se perd dans les fuites des canalisations, dont l’entretien relève des communes et des intercommunalités. La mesure cible les 500 réseaux les plus anciens pour les réparer.",
@@ -1167,6 +1168,7 @@ var COUT = {
    Effet annuel en régime de croisière sur les finances publiques. [sens, classe, base]
    sens : cout | gain | mixte | nc (non chiffrable) ; classe : 0 < 100 M€, 1 = 0,1-1 Md€, 2 = 1-5 Md€, 3 = 5-20 Md€, 4 > 20 Md€ par an (null si nc). */
 var EST = {
+  "Augmenter jusqu’à 150 euros net par mois, dès septembre 2027, les salaires inférieurs à 4 000 euros nets, par une baisse de la CSG.": ["nc", null, "Baisse de CSG sur une large part des salaires ; le coût dépend du barème exact et du nombre de bénéficiaires, non précisés. Financement annoncé par une taxe sur les grosses successions."],
   "Imposer au juge de statuer sous 48 heures sur une demande d’évacuation de gens du voyage.": ["nc", null, "Mesure de procédure ; son coût se limite à l’organisation des audiences en urgence."],
   "Réparer les 500 réseaux d’eau les plus vétustes.": ["cout", 1, "Programme de travaux étalé sur plusieurs années ; le coût dépend de l’état des réseaux et de la part prise par l’État plutôt que par les collectivités."],
   "Financer la moitié du prix des boîtiers de conversion au superéthanol E85 pour les voitures.": ["cout", 1, "Aide de quelques centaines d’euros par véhicule, multipliée par un nombre de conversions de l’ordre de centaines de milliers par an."],
