@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 8 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 9 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -124,6 +124,7 @@ var S = {
   phHpv: { s: "LCP (Convention nationale des centres de lutte contre le cancer)", d: "24 nov. 2026", u: "https://lcp.fr/actualites/eradiquer-le-cancer-du-col-de-l-uterus-edouard-philippe-veut-rendre-obligatoire-la" },
   lpSec: { s: "AFP via DH (conférence de presse au siège du RN)", d: "27 nov. 2026", u: "https://www.dhnet.be/dernieres-depeches/2026/11/27/bardella-moutouh-face-aux-revelations-le-pen-attaque-la-presse-5HNQB5QTRVFG5AI4ST5MIT364A/" },
   lpOM: { s: "Outremers360 (présentation du programme pour les outre-mer, au siège du RN)", d: "27 nov. 2026", u: "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime" },
+  glLcp: { s: "LCP (premier meeting de campagne, à Paris)", d: "7 déc. 2026", u: "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l" },
   lpPal: { s: "LCP, avec AFP (échange avec l’Association de la presse diplomatique)", d: "3 déc. 2026", u: "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d" }
 };
 
@@ -1069,6 +1070,9 @@ var RAW = [
   ["glucksmann","Sécurité","Investir 1 milliard d’euros dans la sécurité civile dès juin 2027 et créer un fonds qui avance l’indemnisation des sinistrés.","glLiv"],
   ["glucksmann","Économie","Passer les véhicules de l’État à l’électrique, en achetant en priorité des modèles fabriqués en France ou en Europe.","glLiv"],
   ["glucksmann","Travail","Augmenter jusqu’à 150 euros net par mois, dès septembre 2027, les salaires inférieurs à 4 000 euros nets, par une baisse de la CSG.","glMeet"],
+  ["glucksmann","Institutions","Faire voter la proportionnelle aux législatives dès son élection, avant toute dissolution de l’Assemblée nationale.","glLcp"],
+  ["glucksmann","Institutions","Rendre obligatoire, par une révision de la Constitution, le vote de confiance de l’Assemblée nationale au gouvernement.","glLcp"],
+  ["glucksmann","Institutions","Instaurer une motion de censure « constructive », qui ne renverse le gouvernement que si une majorité de rechange est prête, et supprimer le 49.3.","glLcp"],
   ["glucksmann","Écologie","Lancer avec les collectivités un plan national « droit à la fraîcheur » : ombrage, refuges climatiques, toitures fraîches.","glLiv"],
   ["retailleau","Numérique","Consacrer un plan de 5 milliards d’euros à l’intelligence artificielle sur le quinquennat.","reAp"],
   ["retailleau","Numérique","Nommer un « CTO de l’État », un directeur technique aux pouvoirs réels sur l’informatique publique.","reAp"],
@@ -1298,6 +1302,11 @@ var IMPOSS = [
 /* Derniers sondages d'intentions de vote au 1er tour (en % des suffrages exprimés).
    Chiffres recoupés : notice de la Commission des sondages et/ou rapport de l'institut, et relevés observatoire2027.fr. */
 var POLLS = [
+  { inst: "Odoxa", pour: "Public Sénat, la presse régionale et Le Nouvel Obs", terrain: "2 et 3 décembre 2026", n: "1 302 personnes, dont 1 202 inscrites sur les listes électorales", marge: "± 1,4 à 3,3 points selon le score", methode: "Questionnaire en ligne, méthode des quotas",
+    u: "https://www.publicsenat.fr/actualites/politique/sondage-exclusif-david-lisnard-donne-gagnant-au-second-tour-a-53-des-voix-contre-47-pour-marine-le-pen", hyps: [
+    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",30.5],["melenchon",19.5],["lisnard",17.5],["glucksmann",11.5],["philippe",9],["zemmour",3.5],["riner",3],["tondelier",2],["dupont",2],["roussel",1],["arthaud",0.5]] },
+    { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",37],["melenchon",21],["philippe",15.5],["glucksmann",13],["zemmour",5],["riner",3],["dupont",2],["tondelier",1.5],["roussel",1],["arthaud",1]] },
+    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",31.5],["melenchon",21],["lisnard",20],["glucksmann",14],["zemmour",4.5],["riner",3.5],["dupont",2],["tondelier",1.5],["roussel",1],["arthaud",1]] } ] },
   { inst: "Toluna Harris Interactive", pour: "M6, RTL et L’Express", terrain: "2 et 3 décembre 2026", n: "2 435 personnes, dont 2 103 inscrites sur les listes électorales", marge: "± 1,4 à 2,9 points selon le score", methode: "Questionnaire en ligne, méthode des quotas",
     u: "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf", hyps: [
     { nom: "Avec Gabriel Attal, Édouard Philippe et Marine Tondelier", r: [["lepen",31],["melenchon",17],["lisnard",16],["glucksmann",9],["philippe",6],["attal",5],["zemmour",5],["retailleau",4],["villepin",2],["arthaud",1],["roussel",1],["tondelier",1],["dupont",1],["riner",1]] },
@@ -1318,28 +1327,21 @@ var POLLS = [
     { nom: "Gabriel Attal seul à droite et au centre", r: [["lepen",39],["melenchon",20],["glucksmann",16],["attal",13],["zemmour",4],["roussel",3.5],["dupont",3],["arthaud",1.5]] },
     { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",36],["melenchon",20],["philippe",19],["glucksmann",13],["zemmour",4.5],["dupont",3.5],["roussel",3],["arthaud",1]] },
     { nom: "Bruno Retailleau seul à droite et au centre", r: [["lepen",37],["melenchon",21],["glucksmann",17],["retailleau",13],["zemmour",4],["roussel",3.5],["dupont",3.5],["arthaud",1]] },
-    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",34],["lisnard",22],["melenchon",20],["glucksmann",14],["zemmour",3.5],["roussel",3],["dupont",2.5],["arthaud",1]] } ] },
-  { inst: "Cluster17", pour: "Politico", terrain: "24 au 26 novembre 2026", n: "1 640 personnes, dont 1 534 inscrites sur les listes électorales", marge: "± 3,1 points au maximum", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
-    u: "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf", hyps: [
-    { nom: "Hypothèse large (avec Teddy Riner)", r: [["lepen",28.5],["melenchon",20],["lisnard",10],["glucksmann",9],["philippe",8],["retailleau",5],["villepin",3],["attal",2.5],["roussel",2],["tondelier",2],["polony",2],["riner",2],["dupont",2],["zemmour",2],["asselineau",1.5],["arthaud",0.5]] },
-    { nom: "Avec Attal, Lisnard, Philippe et Retailleau", r: [["lepen",29],["melenchon",21],["lisnard",11],["glucksmann",10],["philippe",8.5],["retailleau",5.5],["villepin",3],["attal",2.5],["dupont",2.5],["zemmour",2.5],["roussel",2],["tondelier",2],["arthaud",0.5]] },
-    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",31],["melenchon",21],["lisnard",14],["philippe",12],["glucksmann",11],["dupont",3],["zemmour",3],["tondelier",2.5],["roussel",2],["arthaud",0.5]] },
-    { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",35],["melenchon",22],["philippe",15.5],["glucksmann",13],["zemmour",5.5],["dupont",3.5],["roussel",2.5],["tondelier",2.5],["arthaud",0.5]] },
-    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",33],["melenchon",22],["lisnard",18],["glucksmann",15],["dupont",3],["zemmour",3],["roussel",2.5],["tondelier",2.5],["arthaud",1]] } ] }
+    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",34],["lisnard",22],["melenchon",20],["glucksmann",14],["zemmour",3.5],["roussel",3],["dupont",2.5],["arthaud",1]] } ] }
 ];
-var POLLS_MAJ = "8 décembre 2026";
+var POLLS_MAJ = "9 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "9 déc.", k: "programme", t: "Édouard Philippe publie « Le Pari de la vérité » (JC Lattès), livre de campagne sur le rétablissement de l’ordre dans la rue et dans les comptes publics.", s: "Sud Radio", u: "https://www.sudradio.fr/sud-radio/presidentielle-2027-edouard-philippe-mise-t-il-sur-son-livre-programme-pour-relancer-sa-campagne" },
   { d: "7 déc.", k: "debat", t: "Devant l’Association de la presse présidentielle, huit candidats exposent leur rapport aux médias : conférences de presse, audiovisuel public…", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/politique/rapport-a-la-presse-liberte-dinformer-huit-candidats-a-lelysee-sur-le-gril" },
   { d: "6 déc.", k: "programme", t: "Premier meeting de Raphaël Glucksmann à Paris : 12 000 personnes selon son équipe. Il promet jusqu’à 150 € net de plus par mois aux salaires sous 4 000 €.", s: "Public Sénat", u: "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne" },
   { d: "6 déc.", k: "declare", t: "À Avion (Pas-de-Calais), Fabien Roussel lance sa campagne devant au moins 2 000 militants : « J’y serai jusqu’au bout ».", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/on-ira-jusquau-bout-au-meeting-de-fabien-roussel-le-camp-communiste-determine-a-garder-son-candidat" },
   { d: "6 déc.", k: "debat", t: "Édouard Philippe, Gabriel Attal et Bruno Retailleau acceptent un débat devant 187 parlementaires, envisagé le 12 janvier ; David Lisnard n’a pas répondu.", s: "ICI", u: "https://www.ici.fr/infos/politique/presidentielle-edouard-philippe-gabriel-attal-et-bruno-retailleau-d-accord-pour-un-debat-silence-de-david-lisnard-9001068" },
-  { d: "6 déc.", k: "debat", t: "À Rome, après avoir rencontré Giorgia Meloni, Marine Le Pen prône une alliance avec l’Italie et l’Espagne pour « une grande réforme politique » de l’UE.", s: "franceinfo", u: "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html" },
   { d: "À venir", k: "agenda", t: "10-13 déc. : vote des Écologistes sur l’accord avec LFI · 13 déc. : David Lisnard à Lyon (Eurexpo), Jean-Luc Mélenchon en Martinique.", s: "Sites des candidats", u: "https://melenchon2027.fr/agenda-de-campagne/" },
 ];
 
-var NEWS_MAJ = "8 décembre 2026";
+var NEWS_MAJ = "9 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
