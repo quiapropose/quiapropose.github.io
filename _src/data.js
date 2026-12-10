@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 9 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 10 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -125,7 +125,9 @@ var S = {
   lpSec: { s: "AFP via DH (conférence de presse au siège du RN)", d: "27 nov. 2026", u: "https://www.dhnet.be/dernieres-depeches/2026/11/27/bardella-moutouh-face-aux-revelations-le-pen-attaque-la-presse-5HNQB5QTRVFG5AI4ST5MIT364A/" },
   lpOM: { s: "Outremers360 (présentation du programme pour les outre-mer, au siège du RN)", d: "27 nov. 2026", u: "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime" },
   glLcp: { s: "LCP (premier meeting de campagne, à Paris)", d: "7 déc. 2026", u: "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l" },
-  lpPal: { s: "LCP, avec AFP (échange avec l’Association de la presse diplomatique)", d: "3 déc. 2026", u: "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d" }
+  lpPal: { s: "LCP, avec AFP (échange avec l’Association de la presse diplomatique)", d: "3 déc. 2026", u: "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d" },
+  phPari: { s: "AFP via Sud Radio (sortie du livre « Le Pari de la vérité »)", d: "9 déc. 2026", u: "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir" },
+  liAfp9: { s: "AFP via Boursorama (« le libéral David Lisnard attendu au tournant sur son programme »)", d: "9 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-2027-en-vogue-dans-les-sondages-le-liberal-david-lisnard-attendu-au-tournant-sur-son-programme-8cf1bb46e99a028783d8994076457aeb" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -1171,7 +1173,10 @@ var RAW = [
   ["lepen","Fiscalité","Limiter l’octroi de mer aux produits qui concurrencent la production locale, en compensant intégralement la perte de recettes des collectivités.","lpOM"],
   ["lepen","Transports","Garantir à chaque habitant des outre-mer un aller-retour par an vers l’Hexagone à un prix de continuité territoriale.","lpOM"],
   ["lepen","Défense","Créer une base interarmées renforcée à Nouméa.","lpOM"],
-  ["lepen","International","Revenir sur la reconnaissance de l’État de Palestine par la France, tant que le Hamas y garde la main.","lpPal"]
+  ["lepen","International","Revenir sur la reconnaissance de l’État de Palestine par la France, tant que le Hamas y garde la main.","lpPal"],
+  ["philippe","Travail","Sortir des 35 heures en ouvrant la durée du travail à la négociation collective.","phPari"],
+  ["philippe","Institutions","Organiser chaque année des votations sur de grandes orientations.","phPari"],
+  ["lisnard","Budget","Réduire les dépenses publiques de près de 200 milliards d’euros sur le quinquennat.","liAfp9"]
 ];
 
 
@@ -1333,15 +1338,15 @@ var POLLS_MAJ = "9 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
-  { d: "9 déc.", k: "programme", t: "Édouard Philippe publie « Le Pari de la vérité » (JC Lattès), livre de campagne sur le rétablissement de l’ordre dans la rue et dans les comptes publics.", s: "Sud Radio", u: "https://www.sudradio.fr/sud-radio/presidentielle-2027-edouard-philippe-mise-t-il-sur-son-livre-programme-pour-relancer-sa-campagne" },
-  { d: "7 déc.", k: "debat", t: "Devant l’Association de la presse présidentielle, huit candidats exposent leur rapport aux médias : conférences de presse, audiovisuel public…", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/politique/rapport-a-la-presse-liberte-dinformer-huit-candidats-a-lelysee-sur-le-gril" },
+  { d: "10 déc.", k: "declare", t: "Les Écologistes votent jusqu’à dimanche 9 h sur l’accord avec LFI : retrait de Marine Tondelier pour Jean-Luc Mélenchon, 95 circonscriptions aux législatives.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/les-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi-a12bff4cc95445029983ba3b25cf3abf" },
+  { d: "9 déc.", k: "debat", t: "Dates de l’élection : le gouvernement rouvre les consultations sur un scrutin les 11 et 25 avril au lieu des 18 avril et 2 mai. Décision fin janvier.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/le-gouvernement-ouvre-la-voie-a-une-modification-des-dates-de-la-presidentielle" },
+  { d: "9 déc.", k: "programme", t: "Édouard Philippe publie « Le Pari de la vérité » : sortie des 35 heures, retraite à 65 ans, règle d’or budgétaire et votations annuelles.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir" },
   { d: "6 déc.", k: "programme", t: "Premier meeting de Raphaël Glucksmann à Paris : 12 000 personnes selon son équipe. Il promet jusqu’à 150 € net de plus par mois aux salaires sous 4 000 €.", s: "Public Sénat", u: "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne" },
   { d: "6 déc.", k: "declare", t: "À Avion (Pas-de-Calais), Fabien Roussel lance sa campagne devant au moins 2 000 militants : « J’y serai jusqu’au bout ».", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/on-ira-jusquau-bout-au-meeting-de-fabien-roussel-le-camp-communiste-determine-a-garder-son-candidat" },
-  { d: "6 déc.", k: "debat", t: "Édouard Philippe, Gabriel Attal et Bruno Retailleau acceptent un débat devant 187 parlementaires, envisagé le 12 janvier ; David Lisnard n’a pas répondu.", s: "ICI", u: "https://www.ici.fr/infos/politique/presidentielle-edouard-philippe-gabriel-attal-et-bruno-retailleau-d-accord-pour-un-debat-silence-de-david-lisnard-9001068" },
-  { d: "À venir", k: "agenda", t: "10-13 déc. : vote des Écologistes sur l’accord avec LFI · 13 déc. : David Lisnard à Lyon (Eurexpo), Jean-Luc Mélenchon en Martinique.", s: "Sites des candidats", u: "https://melenchon2027.fr/agenda-de-campagne/" },
+  { d: "À venir", k: "agenda", t: "10 déc. : David Lisnard dans « L’heure de vérité » (France 2) · 13 déc. : fin du vote des Écologistes, David Lisnard à Lyon, Jean-Luc Mélenchon en Martinique.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-2027-en-vogue-dans-les-sondages-le-liberal-david-lisnard-attendu-au-tournant-sur-son-programme-8cf1bb46e99a028783d8994076457aeb" },
 ];
 
-var NEWS_MAJ = "9 décembre 2026";
+var NEWS_MAJ = "10 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1383,6 +1388,7 @@ var FETES = [
   { id: "solstice", from: "12-21", to: "12-21", emo: "❄️", anim: ["clignote"], q: "#0e7490", fete: "Solstice d’hiver : la nuit la plus longue de l’année", tip: "L’hiver commence dans l’hémisphère Nord" },
   { id: "beethoven", from: "12-22", to: "12-22", emo: "🎼", anim: ["rebond"], q: "#7c2d12", fete: "22 déc. 1808 : création de la 5e symphonie de Beethoven", tip: "Création à Vienne, au Theater an der Wien, avec la 6e « Pastorale »" },
   { id: "transistor", from: "12-23", to: "12-23", emo: "💻", anim: ["clignote"], q: "#1e40af", fete: "23 déc. 1947 : premier transistor présenté", tip: "Démonstration aux laboratoires Bell, aux États-Unis : l’ancêtre de nos puces" },
+  { id: "reveillon", from: "12-24", to: "12-25", emo: "🎅", anim: ["rebond", "clignote"], q: "#b91c1c", fete: "🎄 Joyeux Noël !", tip: "Joyeux réveillon et joyeux Noël à tous !" },
   { id: "noel", from: "12-01", to: "12-26", draw: "bonnet", q: "#0b7a3e", fete: "🎄 Joyeuses fêtes", tip: "Joyeux Noël !" },
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
