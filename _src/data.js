@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 10 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 11 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -127,7 +127,8 @@ var S = {
   glLcp: { s: "LCP (premier meeting de campagne, à Paris)", d: "7 déc. 2026", u: "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l" },
   lpPal: { s: "LCP, avec AFP (échange avec l’Association de la presse diplomatique)", d: "3 déc. 2026", u: "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d" },
   phPari: { s: "AFP via Sud Radio (sortie du livre « Le Pari de la vérité »)", d: "9 déc. 2026", u: "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir" },
-  liAfp9: { s: "AFP via Boursorama (« le libéral David Lisnard attendu au tournant sur son programme »)", d: "9 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-2027-en-vogue-dans-les-sondages-le-liberal-david-lisnard-attendu-au-tournant-sur-son-programme-8cf1bb46e99a028783d8994076457aeb" }
+  liAfp9: { s: "AFP via Boursorama (« le libéral David Lisnard attendu au tournant sur son programme »)", d: "9 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-2027-en-vogue-dans-les-sondages-le-liberal-david-lisnard-attendu-au-tournant-sur-son-programme-8cf1bb46e99a028783d8994076457aeb" },
+  liHdv: { s: "AFP via Boursorama (« L’Heure de vérité », France 2)", d: "10 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-c493e21ab5c26280ceb33eda650c3465" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -1176,7 +1177,9 @@ var RAW = [
   ["lepen","International","Revenir sur la reconnaissance de l’État de Palestine par la France, tant que le Hamas y garde la main.","lpPal"],
   ["philippe","Travail","Sortir des 35 heures en ouvrant la durée du travail à la négociation collective.","phPari"],
   ["philippe","Institutions","Organiser chaque année des votations sur de grandes orientations.","phPari"],
-  ["lisnard","Budget","Réduire les dépenses publiques de près de 200 milliards d’euros sur le quinquennat.","liAfp9"]
+  ["lisnard","Budget","Réduire les dépenses publiques de près de 200 milliards d’euros sur le quinquennat.","liAfp9"],
+  ["lisnard","Retraites","Désindexer partiellement et provisoirement de l’inflation les retraites supérieures à 2 200 euros.","liHdv"],
+  ["lisnard","Immigration","Retirer la nationalité française aux binationaux récemment naturalisés auteurs de délits graves et répétés.","liHdv"]
 ];
 
 
@@ -1338,15 +1341,15 @@ var POLLS_MAJ = "9 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "10 déc.", k: "mesure", t: "Sur France 2, David Lisnard se pose en « meilleur antidote » aux extrêmes : 100 000 titres de séjour par an, retraites au-delà de 2 200 € désindexées.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-c493e21ab5c26280ceb33eda650c3465" },
   { d: "10 déc.", k: "declare", t: "Les Écologistes votent jusqu’à dimanche 9 h sur l’accord avec LFI : retrait de Marine Tondelier pour Jean-Luc Mélenchon, 95 circonscriptions aux législatives.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/les-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi-a12bff4cc95445029983ba3b25cf3abf" },
   { d: "9 déc.", k: "debat", t: "Dates de l’élection : le gouvernement rouvre les consultations sur un scrutin les 11 et 25 avril au lieu des 18 avril et 2 mai. Décision fin janvier.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/le-gouvernement-ouvre-la-voie-a-une-modification-des-dates-de-la-presidentielle" },
   { d: "9 déc.", k: "programme", t: "Édouard Philippe publie « Le Pari de la vérité » : sortie des 35 heures, retraite à 65 ans, règle d’or budgétaire et votations annuelles.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir" },
   { d: "6 déc.", k: "programme", t: "Premier meeting de Raphaël Glucksmann à Paris : 12 000 personnes selon son équipe. Il promet jusqu’à 150 € net de plus par mois aux salaires sous 4 000 €.", s: "Public Sénat", u: "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne" },
-  { d: "6 déc.", k: "declare", t: "À Avion (Pas-de-Calais), Fabien Roussel lance sa campagne devant au moins 2 000 militants : « J’y serai jusqu’au bout ».", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/on-ira-jusquau-bout-au-meeting-de-fabien-roussel-le-camp-communiste-determine-a-garder-son-candidat" },
-  { d: "À venir", k: "agenda", t: "10 déc. : David Lisnard dans « L’heure de vérité » (France 2) · 13 déc. : fin du vote des Écologistes, David Lisnard à Lyon, Jean-Luc Mélenchon en Martinique.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-2027-en-vogue-dans-les-sondages-le-liberal-david-lisnard-attendu-au-tournant-sur-son-programme-8cf1bb46e99a028783d8994076457aeb" },
+  { d: "À venir", k: "agenda", t: "13 déc. : résultat du vote des Écologistes, David Lisnard en meeting à Lyon, Jean-Luc Mélenchon en Martinique · fin janvier : choix des dates du scrutin.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-c493e21ab5c26280ceb33eda650c3465" },
 ];
 
-var NEWS_MAJ = "10 décembre 2026";
+var NEWS_MAJ = "11 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
