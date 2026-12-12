@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 11 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 12 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -128,7 +128,8 @@ var S = {
   lpPal: { s: "LCP, avec AFP (échange avec l’Association de la presse diplomatique)", d: "3 déc. 2026", u: "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d" },
   phPari: { s: "AFP via Sud Radio (sortie du livre « Le Pari de la vérité »)", d: "9 déc. 2026", u: "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir" },
   liAfp9: { s: "AFP via Boursorama (« le libéral David Lisnard attendu au tournant sur son programme »)", d: "9 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-2027-en-vogue-dans-les-sondages-le-liberal-david-lisnard-attendu-au-tournant-sur-son-programme-8cf1bb46e99a028783d8994076457aeb" },
-  liHdv: { s: "AFP via Boursorama (« L’Heure de vérité », France 2)", d: "10 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-c493e21ab5c26280ceb33eda650c3465" }
+  liHdv: { s: "AFP via Boursorama (« L’Heure de vérité », France 2)", d: "10 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-c493e21ab5c26280ceb33eda650c3465" },
+  melMart: { s: "AFP via La Libre (arrivée en Martinique pour une semaine aux Antilles)", d: "12 déc. 2026", u: "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -1179,7 +1180,8 @@ var RAW = [
   ["philippe","Institutions","Organiser chaque année des votations sur de grandes orientations.","phPari"],
   ["lisnard","Budget","Réduire les dépenses publiques de près de 200 milliards d’euros sur le quinquennat.","liAfp9"],
   ["lisnard","Retraites","Désindexer partiellement et provisoirement de l’inflation les retraites supérieures à 2 200 euros.","liHdv"],
-  ["lisnard","Immigration","Retirer la nationalité française aux binationaux récemment naturalisés auteurs de délits graves et répétés.","liHdv"]
+  ["lisnard","Immigration","Retirer la nationalité française aux binationaux récemment naturalisés auteurs de délits graves et répétés.","liHdv"],
+  ["melenchon","Santé","Indemniser toutes les victimes du chlordécone, le pesticide des bananeraies antillaises.","melMart"]
 ];
 
 
@@ -1320,36 +1322,32 @@ var POLLS = [
     { nom: "Avec Gabriel Attal, Édouard Philippe et Marine Tondelier", r: [["lepen",31],["melenchon",17],["lisnard",16],["glucksmann",9],["philippe",6],["attal",5],["zemmour",5],["retailleau",4],["villepin",2],["arthaud",1],["roussel",1],["tondelier",1],["dupont",1],["riner",1]] },
     { nom: "Avec Édouard Philippe, sans Gabriel Attal", r: [["lepen",32],["melenchon",18],["lisnard",17],["glucksmann",10],["philippe",8],["retailleau",4],["zemmour",4],["roussel",2],["villepin",2],["arthaud",1],["dupont",1],["riner",1]] },
     { nom: "Avec Gabriel Attal, sans Édouard Philippe", r: [["lepen",33],["melenchon",18],["lisnard",17],["glucksmann",11],["attal",6],["retailleau",4],["zemmour",4],["roussel",2],["villepin",2],["arthaud",1],["dupont",1],["riner",1]] } ] },
-  { inst: "Ipsos bva", pour: "Le Monde, le Cevipof, la Fondation Jean-Jaurès et l’Institut Montaigne, avec CESI École d’ingénieurs", terrain: "26 novembre au 3 décembre 2026", n: "12 490 personnes inscrites sur les listes électorales", marge: "± 0,8 à 1 point selon le score (environ 9 300 exprimés)", methode: "Questionnaire en ligne (Access Panel Ipsos), méthode des quotas",
-    u: "https://www.ipsos.com/sites/default/files/ct/news/documents/2026-12/enquete-electorale-francaise-2026-vague-4-rapport-complet-web.pdf", hyps: [
-    { nom: "Avec Attal, Lisnard, Philippe et Retailleau (et Natacha Polony)", r: [["lepen",29.5],["melenchon",17.5],["lisnard",13.5],["glucksmann",11],["philippe",7.5],["attal",3],["retailleau",3],["zemmour",3],["tondelier",2.5],["villepin",2.5],["roussel",2],["dupont",2],["riner",1.5],["polony",1],["arthaud",0.5]] },
-    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",30],["melenchon",17.5],["lisnard",15.5],["glucksmann",12],["philippe",9.5],["zemmour",3],["tondelier",3],["villepin",3],["roussel",2],["dupont",2],["riner",2],["arthaud",0.5]] },
-    { nom: "Avec David Lisnard et Gabriel Attal", r: [["lepen",30.5],["melenchon",17.5],["lisnard",17],["glucksmann",13],["attal",6],["villepin",3.5],["zemmour",3],["tondelier",3],["roussel",2],["dupont",2],["riner",2],["arthaud",0.5]] },
-    { nom: "Avec Édouard Philippe et Bruno Retailleau", r: [["lepen",33.5],["melenchon",17.5],["glucksmann",13],["philippe",12],["retailleau",7],["zemmour",3.5],["villepin",3.5],["tondelier",3],["riner",2.5],["roussel",2],["dupont",2],["arthaud",0.5]] },
-    { nom: "Avec Gabriel Attal et Bruno Retailleau", r: [["lepen",34],["melenchon",17.5],["glucksmann",14],["retailleau",9],["attal",7.5],["villepin",4],["zemmour",3.5],["tondelier",3],["riner",3],["roussel",2],["dupont",2],["arthaud",0.5]] } ] },
-  { inst: "Ifop", pour: "LCI, Le Figaro et Sud Radio", terrain: "27 au 30 novembre 2026", n: "1 820 personnes, dont 1 694 inscrites sur les listes électorales", marge: "± 1,3 à 3 points selon le score", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
-    u: "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf", hyps: [
-    { nom: "Offre élargie (avec Natacha Polony et Teddy Riner)", r: [["lepen",34],["melenchon",17],["lisnard",15],["glucksmann",8],["philippe",8],["attal",3],["retailleau",3],["tondelier",2],["villepin",2],["zemmour",2],["roussel",1.5],["dupont",1.5],["riner",1.5],["polony",1],["arthaud",0.5]] },
-    { nom: "Avec Attal, Lisnard, Philippe et Retailleau", r: [["lepen",35],["melenchon",17.5],["lisnard",15],["glucksmann",8],["philippe",8],["attal",3.5],["retailleau",3],["roussel",2],["tondelier",2],["villepin",2],["zemmour",2],["dupont",1.5],["arthaud",0.5]] },
-    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",36],["melenchon",17.5],["lisnard",16.5],["philippe",10],["glucksmann",9.5],["tondelier",2.5],["roussel",2],["villepin",2],["zemmour",2],["dupont",1.5],["arthaud",0.5]] },
-    { nom: "Gabriel Attal seul à droite et au centre", r: [["lepen",39],["melenchon",20],["glucksmann",16],["attal",13],["zemmour",4],["roussel",3.5],["dupont",3],["arthaud",1.5]] },
-    { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",36],["melenchon",20],["philippe",19],["glucksmann",13],["zemmour",4.5],["dupont",3.5],["roussel",3],["arthaud",1]] },
-    { nom: "Bruno Retailleau seul à droite et au centre", r: [["lepen",37],["melenchon",21],["glucksmann",17],["retailleau",13],["zemmour",4],["roussel",3.5],["dupont",3.5],["arthaud",1]] },
-    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",34],["lisnard",22],["melenchon",20],["glucksmann",14],["zemmour",3.5],["roussel",3],["dupont",2.5],["arthaud",1]] } ] }
+  { inst: "Ifop-Fiducial", pour: "LCI et Sud Radio", terrain: "7 au 9 décembre 2026", n: "2 020 personnes, dont 1 884 inscrites sur les listes électorales", marge: "± 0,4 à 2,8 points selon le score", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
+    u: "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf", hyps: [
+    { nom: "Offre élargie (avec Natacha Polony et Teddy Riner)", r: [["lepen",31],["melenchon",18],["lisnard",17],["glucksmann",10],["philippe",7],["attal",3],["zemmour",3],["roussel",2],["retailleau",2],["tondelier",1.5],["villepin",1.5],["dupont",1.5],["riner",1.5],["polony",1]] },
+    { nom: "Avec Attal, Lisnard, Philippe et Retailleau", r: [["lepen",32],["melenchon",18.5],["lisnard",18],["glucksmann",11],["philippe",7],["attal",3],["zemmour",3],["roussel",2],["villepin",2],["retailleau",2],["dupont",1],["arthaud",0.5]] },
+    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",32],["lisnard",19],["melenchon",18.5],["glucksmann",12],["philippe",9],["villepin",3],["zemmour",3],["roussel",2],["dupont",1],["arthaud",0.5]] },
+    { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",35],["melenchon",20],["philippe",17],["glucksmann",15.5],["zemmour",5],["roussel",3.5],["dupont",3],["arthaud",1]] },
+    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",32],["lisnard",23],["melenchon",21],["glucksmann",15],["zemmour",3.5],["roussel",3],["dupont",2],["arthaud",0.5]] } ] },
+  { inst: "OpinionWay", pour: "Les Échos et Radio Classique (Présitrack, vague 5)", terrain: "8 et 9 décembre 2026", n: "1 014 personnes, dont 945 inscrites sur les listes électorales", marge: "± 1,7 à 3,8 points selon le score", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
+    u: "https://www.opinion-way.com/fr/publications/presitrack-2027-vague-5-2026-25017/", hyps: [
+    { nom: "Avec Attal, Lisnard, Philippe et Retailleau", r: [["lepen",34],["melenchon",18],["lisnard",16],["glucksmann",12],["philippe",7],["retailleau",3],["zemmour",3],["attal",2],["arthaud",1],["roussel",1],["tondelier",1],["villepin",1],["dupont",1]] },
+    { nom: "Avec Édouard Philippe, sans Gabriel Attal", r: [["lepen",34],["melenchon",17],["lisnard",16],["glucksmann",12],["philippe",9],["retailleau",3],["zemmour",3],["villepin",2],["arthaud",1],["roussel",1],["tondelier",1],["dupont",1]] },
+    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",35],["lisnard",18],["melenchon",18],["glucksmann",12],["philippe",8],["zemmour",3],["roussel",2],["villepin",2],["arthaud",1],["dupont",1]] } ] }
 ];
-var POLLS_MAJ = "9 décembre 2026";
+var POLLS_MAJ = "12 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "11 déc.", k: "mesure", t: "Arrivé en Martinique pour une semaine aux Antilles, Jean-Luc Mélenchon promet d’indemniser toutes les victimes du chlordécone.", s: "AFP via La Libre", u: "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/" },
   { d: "10 déc.", k: "mesure", t: "Sur France 2, David Lisnard se pose en « meilleur antidote » aux extrêmes : 100 000 titres de séjour par an, retraites au-delà de 2 200 € désindexées.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-c493e21ab5c26280ceb33eda650c3465" },
   { d: "10 déc.", k: "declare", t: "Les Écologistes votent jusqu’à dimanche 9 h sur l’accord avec LFI : retrait de Marine Tondelier pour Jean-Luc Mélenchon, 95 circonscriptions aux législatives.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/les-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi-a12bff4cc95445029983ba3b25cf3abf" },
   { d: "9 déc.", k: "debat", t: "Dates de l’élection : le gouvernement rouvre les consultations sur un scrutin les 11 et 25 avril au lieu des 18 avril et 2 mai. Décision fin janvier.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/le-gouvernement-ouvre-la-voie-a-une-modification-des-dates-de-la-presidentielle" },
   { d: "9 déc.", k: "programme", t: "Édouard Philippe publie « Le Pari de la vérité » : sortie des 35 heures, retraite à 65 ans, règle d’or budgétaire et votations annuelles.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir" },
-  { d: "6 déc.", k: "programme", t: "Premier meeting de Raphaël Glucksmann à Paris : 12 000 personnes selon son équipe. Il promet jusqu’à 150 € net de plus par mois aux salaires sous 4 000 €.", s: "Public Sénat", u: "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne" },
-  { d: "À venir", k: "agenda", t: "13 déc. : résultat du vote des Écologistes, David Lisnard en meeting à Lyon, Jean-Luc Mélenchon en Martinique · fin janvier : choix des dates du scrutin.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-c493e21ab5c26280ceb33eda650c3465" },
+  { d: "À venir", k: "agenda", t: "13 déc. : vote des Écologistes, Lisnard à Lyon, Mélenchon au Robert (Martinique) · semaine prochaine : Le Pen à Mayotte · fin janvier : dates du scrutin.", s: "AFP via La Libre", u: "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/" },
 ];
 
-var NEWS_MAJ = "11 décembre 2026";
+var NEWS_MAJ = "12 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1393,6 +1391,8 @@ var FETES = [
   { id: "transistor", from: "12-23", to: "12-23", emo: "💻", anim: ["clignote"], q: "#1e40af", fete: "23 déc. 1947 : premier transistor présenté", tip: "Démonstration aux laboratoires Bell, aux États-Unis : l’ancêtre de nos puces" },
   { id: "reveillon", from: "12-24", to: "12-25", emo: "🎅", anim: ["rebond", "clignote"], q: "#b91c1c", fete: "🎄 Joyeux Noël !", tip: "Joyeux réveillon et joyeux Noël à tous !" },
   { id: "noel", from: "12-01", to: "12-26", draw: "bonnet", q: "#0b7a3e", fete: "🎄 Joyeuses fêtes", tip: "Joyeux Noël !" },
+  { id: "pasteur", from: "12-27", to: "12-27", emo: "🔬", anim: ["rebond"], q: "#0f766e", fete: "27 déc. 1822 : naissance de Louis Pasteur", tip: "Le savant de la pasteurisation et du vaccin contre la rage" },
+  { id: "cinema", from: "12-28", to: "12-28", emo: "🎬", anim: ["clignote"], q: "#7c2d12", fete: "28 déc. 1895 : première séance publique du cinéma", tip: "Les frères Lumière projettent leurs films au Grand Café, à Paris" },
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
