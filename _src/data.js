@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 12 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 13 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -129,7 +129,8 @@ var S = {
   phPari: { s: "AFP via Sud Radio (sortie du livre « Le Pari de la vérité »)", d: "9 déc. 2026", u: "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir" },
   liAfp9: { s: "AFP via Boursorama (« le libéral David Lisnard attendu au tournant sur son programme »)", d: "9 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-2027-en-vogue-dans-les-sondages-le-liberal-david-lisnard-attendu-au-tournant-sur-son-programme-8cf1bb46e99a028783d8994076457aeb" },
   liHdv: { s: "AFP via Boursorama (« L’Heure de vérité », France 2)", d: "10 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-c493e21ab5c26280ceb33eda650c3465" },
-  melMart: { s: "AFP via La Libre (arrivée en Martinique pour une semaine aux Antilles)", d: "12 déc. 2026", u: "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/" }
+  melMart: { s: "AFP via La Libre (arrivée en Martinique pour une semaine aux Antilles)", d: "12 déc. 2026", u: "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/" },
+  poMes: { s: "Site officiel de Natacha Polony, « 15 mesures pour changer la France »", d: "12 déc. 2026", u: "https://www.npolony.fr/projet/mesures" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -638,6 +639,16 @@ var RAW = [
   ["polony","Éducation","Augmenter de 20 à 30 % le salaire des enseignants en comptant d’autres tâches que les heures de cours.","poSite"],
   ["polony","Institutions","Ouvrir un grand chantier contre la corruption et encadrer strictement le pantouflage.","poSite"],
   ["polony","Institutions","Consulter régulièrement le peuple par référendum.","poSite"],
+  // Ajouts du 13 décembre 2026 (premier meeting, 15 mesures)
+  ["polony","Travail","Augmenter les salaires nets de 250 € par mois jusqu’à 4 500 € brut, en basculant une partie des cotisations vers une CSG élargie.","poMes"],
+  ["polony","Économie","Créer un fonds souverain d’au moins 400 milliards d’euros, alimenté par l’épargne des Français, pour un million d’emplois industriels d’ici 2040.","poMes"],
+  ["polony","Logement","Plafonner les loyers par un barème national à points et geler pendant cinq ans les loyers plafonnés.","poMes"],
+  ["polony","Économie","Créer une contribution sur les gains de l’intelligence artificielle et de la robotisation pour financer les retraites.","poMes"],
+  ["polony","Éducation","Recréer les Écoles normales pour former les professeurs, avec 100 heures de formation par an.","poMes"],
+  ["polony","Éducation","Instaurer des certifications nationales anonymes du niveau des élèves, de la sixième à la terminale.","poMes"],
+  ["polony","Justice","Prononcer des peines de prison ferme immédiates dès la première condamnation pour violence ou narcotrafic.","poMes"],
+  ["polony","Santé","Imposer aux nouveaux médecins des spécialités en manque un service territorial obligatoire de trois ans dans les déserts médicaux.","poMes"],
+  ["polony","Famille","Créer un droit opposable à une solution de garde pour chaque enfant dès 6 mois, avec 200 000 places de plus d’ici 2032.","poMes"],
   ["batho","Agriculture","Réserver d’ici la fin du quinquennat les aides agricoles au bio et à l’agroécologie régénérative.","baSite"],
   ["batho","Écologie","Créer des conseils citoyens de l’eau dans les territoires pour veiller sur l’eau potable.","baSite"],
   ["batho","Énergie","Développer massivement la géothermie et l’autoconsommation collective d’électricité.","baSite"],
@@ -1190,7 +1201,7 @@ var SHARED = [
   [["lepen","zemmour"],"Culture","Privatiser l’audiovisuel public.",{lepen:"lp22",zemmour:"zeApp"},0],
   [["attal","retailleau"],"Logement","Donner la priorité aux personnes qui travaillent dans l’attribution des logements sociaux.",{attal:"dbAfp",retailleau:"dbLcp"},0],
   [["lepen","melenchon","tondelier"],"Retraites","Abroger la réforme de 2023 et revenir à un âge légal de départ de 62 ans.",{lepen:"psRetr",melenchon:"psRetr",tondelier:"toMv"},1],
-  [["lepen","dupont","philippot","tondelier"],"Institutions","Instaurer le référendum d’initiative citoyenne (RIC).",{lepen:"lp22",dupont:"ndDlf",philippot:"ptSite",tondelier:"toMv"},1],
+  [["lepen","dupont","philippot","tondelier","polony"],"Institutions","Instaurer le référendum d’initiative citoyenne (RIC).",{lepen:"lp22",dupont:"ndDlf",philippot:"ptSite",tondelier:"toMv",polony:"poMes"},1],
   [["lepen","melenchon","glucksmann","tondelier"],"Institutions","Élire l’Assemblée nationale à la proportionnelle.",{lepen:"lp22",melenchon:"melR1",glucksmann:"glActe",tondelier:"toMv"},1],
   [["lepen","melenchon","tondelier","roussel","villepin"],"Transports","Renationaliser les autoroutes.",{lepen:"lp22",melenchon:"melB3",tondelier:"toMv",roussel:"roMv",villepin:"viProg"},1],
   [["philippe","melenchon"],"Écologie","Fabriquer en France des avions bombardiers d’eau pour lutter contre les feux de forêt.",{philippe:"phSite",melenchon:"melB2"},1],
@@ -1339,15 +1350,15 @@ var POLLS_MAJ = "12 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "12 déc.", k: "programme", t: "Premier meeting de Natacha Polony, à Paris. Son projet en 15 mesures : +250 € net par mois, 20 000 médecins dans les déserts médicaux, RIC.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2026-piques-contre-david-lisnard-et-jean-luc-melenchon-premieres-mesures-natacha-polony-a-realise-son-premier-meeting-b1389b7e-f644-11f1-a42a-9e0dd52ecb90" },
+  { d: "12 déc.", k: "debat", t: "Arrivée à Mayotte, Marine Le Pen centre son discours sur l’immigration et accuse Jean-Luc Mélenchon de vouloir « larguer » les outre-mer.", s: "AFP via L’essentiel", u: "https://lessentiel.lu/fr/story/france-marine-le-pen-accuse-melenchon-de-vouloir-larguer-l-outre-mer-103684157" },
   { d: "11 déc.", k: "mesure", t: "Arrivé en Martinique pour une semaine aux Antilles, Jean-Luc Mélenchon promet d’indemniser toutes les victimes du chlordécone.", s: "AFP via La Libre", u: "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/" },
   { d: "10 déc.", k: "mesure", t: "Sur France 2, David Lisnard se pose en « meilleur antidote » aux extrêmes : 100 000 titres de séjour par an, retraites au-delà de 2 200 € désindexées.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-c493e21ab5c26280ceb33eda650c3465" },
   { d: "10 déc.", k: "declare", t: "Les Écologistes votent jusqu’à dimanche 9 h sur l’accord avec LFI : retrait de Marine Tondelier pour Jean-Luc Mélenchon, 95 circonscriptions aux législatives.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/les-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi-a12bff4cc95445029983ba3b25cf3abf" },
-  { d: "9 déc.", k: "debat", t: "Dates de l’élection : le gouvernement rouvre les consultations sur un scrutin les 11 et 25 avril au lieu des 18 avril et 2 mai. Décision fin janvier.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/le-gouvernement-ouvre-la-voie-a-une-modification-des-dates-de-la-presidentielle" },
-  { d: "9 déc.", k: "programme", t: "Édouard Philippe publie « Le Pari de la vérité » : sortie des 35 heures, retraite à 65 ans, règle d’or budgétaire et votations annuelles.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/presidentielle-edouard-philippe-le-pari-de-la-verite-livre-pour-rebondir" },
-  { d: "À venir", k: "agenda", t: "13 déc. : vote des Écologistes, Lisnard à Lyon, Mélenchon au Robert (Martinique) · semaine prochaine : Le Pen à Mayotte · fin janvier : dates du scrutin.", s: "AFP via La Libre", u: "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/" },
+  { d: "À venir", k: "agenda", t: "13 déc. : vote des Écologistes, Lisnard à Eurexpo (Lyon), Mélenchon au Robert, Le Pen en réunion publique à Mayotte · fin janvier : dates du scrutin.", s: "AFP via L’essentiel", u: "https://lessentiel.lu/fr/story/france-marine-le-pen-accuse-melenchon-de-vouloir-larguer-l-outre-mer-103684157" },
 ];
 
-var NEWS_MAJ = "12 décembre 2026";
+var NEWS_MAJ = "13 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
