@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 13 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 14 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -19,7 +19,7 @@ var C = [
   { id: "retailleau", name: "Bruno Retailleau", ini: "BR", party: "Les Républicains", main: true },
   { id: "roussel", name: "Fabien Roussel", ini: "FR", party: "Parti communiste" },
   { id: "ruffin", name: "François Ruffin", ini: "FRu", party: "Debout !", out: "21 novembre 2026" },
-  { id: "tondelier", name: "Marine Tondelier", ini: "MT", party: "Les Écologistes", out: "30 novembre 2026, sous réserve du vote des adhérents (10-13 déc.)" },
+  { id: "tondelier", name: "Marine Tondelier", ini: "MT", party: "Les Écologistes", out: "30 novembre 2026, confirmé par le vote des adhérents écologistes le 13 décembre" },
   { id: "villepin", name: "Dominique de Villepin", ini: "DV", party: "La France humaniste" },
   { id: "zemmour", name: "Éric Zemmour", ini: "EZ", party: "Reconquête" }
 ];
@@ -130,7 +130,8 @@ var S = {
   liAfp9: { s: "AFP via Boursorama (« le libéral David Lisnard attendu au tournant sur son programme »)", d: "9 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-2027-en-vogue-dans-les-sondages-le-liberal-david-lisnard-attendu-au-tournant-sur-son-programme-8cf1bb46e99a028783d8994076457aeb" },
   liHdv: { s: "AFP via Boursorama (« L’Heure de vérité », France 2)", d: "10 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-c493e21ab5c26280ceb33eda650c3465" },
   melMart: { s: "AFP via La Libre (arrivée en Martinique pour une semaine aux Antilles)", d: "12 déc. 2026", u: "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/" },
-  poMes: { s: "Site officiel de Natacha Polony, « 15 mesures pour changer la France »", d: "12 déc. 2026", u: "https://www.npolony.fr/projet/mesures" }
+  poMes: { s: "Site officiel de Natacha Polony, « 15 mesures pour changer la France »", d: "12 déc. 2026", u: "https://www.npolony.fr/projet/mesures" },
+  liLyon: { s: "Reuters via Boursorama (premier grand meeting, à Eurexpo Lyon)", d: "13 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -1192,7 +1193,10 @@ var RAW = [
   ["lisnard","Budget","Réduire les dépenses publiques de près de 200 milliards d’euros sur le quinquennat.","liAfp9"],
   ["lisnard","Retraites","Désindexer partiellement et provisoirement de l’inflation les retraites supérieures à 2 200 euros.","liHdv"],
   ["lisnard","Immigration","Retirer la nationalité française aux binationaux récemment naturalisés auteurs de délits graves et répétés.","liHdv"],
-  ["melenchon","Santé","Indemniser toutes les victimes du chlordécone, le pesticide des bananeraies antillaises.","melMart"]
+  ["melenchon","Santé","Indemniser toutes les victimes du chlordécone, le pesticide des bananeraies antillaises.","melMart"],
+  ["lisnard","Travail","Baisser de trois points la CSG de tous les actifs pour augmenter leur revenu net.","liLyon"],
+  ["lisnard","Fiscalité","Diviser par deux les impôts de production en supprimant la CVAE et la C3S.","liLyon"],
+  ["lisnard","Économie","Exonérer les jeunes entrepreneurs de cotisations sociales pendant douze mois.","liLyon"]
 ];
 
 
@@ -1350,15 +1354,15 @@ var POLLS_MAJ = "12 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "13 déc.", k: "declare", t: "Les adhérents écologistes approuvent à 67 % (75 % de participation) l’accord avec LFI : Marine Tondelier se retire au profit de Jean-Luc Mélenchon.", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france" },
+  { d: "13 déc.", k: "programme", t: "Devant environ 15 000 personnes à Eurexpo (Lyon), David Lisnard promet 3 points de CSG en moins pour les actifs et des impôts de production divisés par deux.", s: "Reuters via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54" },
+  { d: "13 déc.", k: "mesure", t: "En réunion publique à Bouéni (Mayotte), Marine Le Pen promet un référendum constitutionnel sur l’immigration dès son élection et la fin du droit du sol.", s: "Europe 1", u: "https://www.europe1.fr/politique/marine-le-pen-a-mayotte-face-a-une-situation-securitaire-catastrophique-marine-le-pen-promet-aux-mahorais-une-tolerance-zero-1257203" },
   { d: "12 déc.", k: "programme", t: "Premier meeting de Natacha Polony, à Paris. Son projet en 15 mesures : +250 € net par mois, 20 000 médecins dans les déserts médicaux, RIC.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2026-piques-contre-david-lisnard-et-jean-luc-melenchon-premieres-mesures-natacha-polony-a-realise-son-premier-meeting-b1389b7e-f644-11f1-a42a-9e0dd52ecb90" },
-  { d: "12 déc.", k: "debat", t: "Arrivée à Mayotte, Marine Le Pen centre son discours sur l’immigration et accuse Jean-Luc Mélenchon de vouloir « larguer » les outre-mer.", s: "AFP via L’essentiel", u: "https://lessentiel.lu/fr/story/france-marine-le-pen-accuse-melenchon-de-vouloir-larguer-l-outre-mer-103684157" },
   { d: "11 déc.", k: "mesure", t: "Arrivé en Martinique pour une semaine aux Antilles, Jean-Luc Mélenchon promet d’indemniser toutes les victimes du chlordécone.", s: "AFP via La Libre", u: "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/" },
-  { d: "10 déc.", k: "mesure", t: "Sur France 2, David Lisnard se pose en « meilleur antidote » aux extrêmes : 100 000 titres de séjour par an, retraites au-delà de 2 200 € désindexées.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-c493e21ab5c26280ceb33eda650c3465" },
-  { d: "10 déc.", k: "declare", t: "Les Écologistes votent jusqu’à dimanche 9 h sur l’accord avec LFI : retrait de Marine Tondelier pour Jean-Luc Mélenchon, 95 circonscriptions aux législatives.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/les-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi-a12bff4cc95445029983ba3b25cf3abf" },
-  { d: "À venir", k: "agenda", t: "13 déc. : vote des Écologistes, Lisnard à Eurexpo (Lyon), Mélenchon au Robert, Le Pen en réunion publique à Mayotte · fin janvier : dates du scrutin.", s: "AFP via L’essentiel", u: "https://lessentiel.lu/fr/story/france-marine-le-pen-accuse-melenchon-de-vouloir-larguer-l-outre-mer-103684157" },
+  { d: "À venir", k: "agenda", t: "15 déc. : consultation des partis sur les dates du scrutin (18 ou 11 avril ?) · 17 déc. : Mélenchon en meeting à Capesterre-Belle-Eau (Guadeloupe).", s: "AFP via Europe 1", u: "https://www.europe1.fr/politique/election-presidentielle-2027-laurent-nunez-recevra-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-1257278" },
 ];
 
-var NEWS_MAJ = "13 décembre 2026";
+var NEWS_MAJ = "14 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1404,6 +1408,7 @@ var FETES = [
   { id: "noel", from: "12-01", to: "12-26", draw: "bonnet", q: "#0b7a3e", fete: "🎄 Joyeuses fêtes", tip: "Joyeux Noël !" },
   { id: "pasteur", from: "12-27", to: "12-27", emo: "🔬", anim: ["rebond"], q: "#0f766e", fete: "27 déc. 1822 : naissance de Louis Pasteur", tip: "Le savant de la pasteurisation et du vaccin contre la rage" },
   { id: "cinema", from: "12-28", to: "12-28", emo: "🎬", anim: ["clignote"], q: "#7c2d12", fete: "28 déc. 1895 : première séance publique du cinéma", tip: "Les frères Lumière projettent leurs films au Grand Café, à Paris" },
+  { id: "casals", from: "12-29", to: "12-29", emo: "🎻", anim: ["rebond"], q: "#92400e", fete: "29 déc. 1876 : naissance de Pablo Casals", tip: "Il y a 150 ans naissait le grand violoncelliste catalan" },
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
