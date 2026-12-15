@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 14 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 15 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -131,7 +131,11 @@ var S = {
   liHdv: { s: "AFP via Boursorama (« L’Heure de vérité », France 2)", d: "10 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-lisnard-se-pose-en-meilleur-antidote-contre-les-extremes-c493e21ab5c26280ceb33eda650c3465" },
   melMart: { s: "AFP via La Libre (arrivée en Martinique pour une semaine aux Antilles)", d: "12 déc. 2026", u: "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/" },
   poMes: { s: "Site officiel de Natacha Polony, « 15 mesures pour changer la France »", d: "12 déc. 2026", u: "https://www.npolony.fr/projet/mesures" },
-  liLyon: { s: "Reuters via Boursorama (premier grand meeting, à Eurexpo Lyon)", d: "13 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54" }
+  liLyon: { s: "Reuters via Boursorama (premier grand meeting, à Eurexpo Lyon)", d: "13 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54" },
+  liLcp: { s: "LCP (« Retraites, immigration, santé… Que propose David Lisnard ? »)", d: "14 déc. 2026", u: "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793" },
+  reGc: { s: "Le Grand Continent (entretien sur les institutions)", d: "14 déc. 2026", u: "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/" },
+  lpTaxe: { s: "Public Sénat (contre-budget du RN)", d: "9 oct. 2026", u: "https://www.publicsenat.fr/actualites/politique/preference-nationale-la-proposition-du-rn-de-taxer-lembauche-de-travailleurs-etrangers-inquiete-les-entrepreneurs" },
+  lpFonds: { s: "L’Express via Orange (les candidats et l’épargne)", d: "27 oct. 2026", u: "https://actu.orange.fr/politique/presidentielle-2027-votre-epargne-ce-magot-que-tous-les-candidats-convoitent-l-express-CNT000002tpgmq.html" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -905,7 +909,7 @@ var RAW = [
   ["tondelier","Justice","Instaurer un numerus clausus dans les prisons contre la surpopulation.","toProg"],
   ["tondelier","Société","Légaliser et encadrer la production, la vente et la consommation de cannabis.","toProg"],
   ["lisnard","Immigration","Supprimer l’AME et la remplacer par une aide d’urgence.","liProg"],
-  ["lisnard","Social","Réserver les prestations non contributives aux étrangers résidant en France depuis au moins cinq ans.","liProg"],
+  ["lisnard","Social","Réserver les prestations non contributives aux étrangers résidant régulièrement en France depuis au moins dix ans.","liLcp"],
   ["lisnard","Institutions","Remplacer le principe de précaution par un « principe de responsabilité » dans la Constitution.","liProg"],
   ["lisnard","Institutions","Nommer un gouvernement de douze ministres seulement.","liProg"],
   ["lisnard","Économie","Supprimer deux normes pour chaque nouvelle norme créée.","liProg"],
@@ -1196,7 +1200,16 @@ var RAW = [
   ["melenchon","Santé","Indemniser toutes les victimes du chlordécone, le pesticide des bananeraies antillaises.","melMart"],
   ["lisnard","Travail","Baisser de trois points la CSG de tous les actifs pour augmenter leur revenu net.","liLyon"],
   ["lisnard","Fiscalité","Diviser par deux les impôts de production en supprimant la CVAE et la C3S.","liLyon"],
-  ["lisnard","Économie","Exonérer les jeunes entrepreneurs de cotisations sociales pendant douze mois.","liLyon"]
+  ["lisnard","Économie","Exonérer les jeunes entrepreneurs de cotisations sociales pendant douze mois.","liLyon"],
+  ["lisnard","Budget","Supprimer 450 000 postes d’agents publics d’ici la fin du quinquennat.","liLcp"],
+  ["lisnard","Justice","Construire 20 000 places de prison.","liLcp"],
+  ["lisnard","Justice","Doubler les effectifs des juridictions correctionnelles.","liLcp"],
+  ["lisnard","Immigration","Retirer leur titre de séjour aux étrangers après six mois de chômage.","liLcp"],
+  ["retailleau","Institutions","Permettre au président de soumettre au référendum tout projet de loi, sauf les lois constitutionnelles.","reGc"],
+  ["retailleau","Institutions","Ne plus faire siéger les anciens présidents de la République au Conseil constitutionnel.","reGc"],
+  ["retailleau","Numérique","Supprimer l’Arcep, l’autorité de régulation des télécoms, au profit d’une régulation de droit commun.","reGc"],
+  ["lepen","Travail","Taxer les employeurs de 1 000 euros par an pour chaque salarié extra-européen embauché, tant que le plein emploi n’est pas atteint.","lpTaxe"],
+  ["lepen","Économie","Créer un fonds souverain ouvert à l’épargne des Français, avec un rendement minimum de 2 % par an pour un placement d’au moins quatre ans.","lpFonds"]
 ];
 
 
@@ -1327,16 +1340,18 @@ var IMPOSS = [
 /* Derniers sondages d'intentions de vote au 1er tour (en % des suffrages exprimés).
    Chiffres recoupés : notice de la Commission des sondages et/ou rapport de l'institut, et relevés observatoire2027.fr. */
 var POLLS = [
+  { inst: "Elabe", pour: "BFMTV et La Tribune Dimanche", terrain: "10 et 11 décembre 2026", n: "1 506 personnes, dont 1 420 inscrites sur les listes électorales", marge: "± 1,1 à 3,4 points selon le score", methode: "Questionnaire en ligne, méthode des quotas",
+    u: "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf", hyps: [
+    { nom: "Offre élargie (avec Natacha Polony et Teddy Riner)", r: [["lepen",30],["melenchon",17],["lisnard",14.5],["glucksmann",11.5],["philippe",6.5],["attal",3],["dupont",3],["zemmour",3],["retailleau",2.5],["villepin",2],["roussel",1.5],["tondelier",1.5],["polony",1.5],["riner",1.5],["arthaud",1]] },
+    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",31],["melenchon",18.5],["lisnard",18],["glucksmann",13],["philippe",9.5],["zemmour",3.5],["dupont",3],["roussel",2],["arthaud",1.5]] },
+    { nom: "Avec François Hollande à la place de Raphaël Glucksmann", r: [["lepen",32],["melenchon",20],["lisnard",19.5],["philippe",10.5],["François Hollande",8],["dupont",3],["zemmour",3],["roussel",3],["arthaud",1]] },
+    { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",38.5],["melenchon",19],["glucksmann",15.5],["philippe",15.5],["zemmour",4],["dupont",3.5],["roussel",3],["arthaud",1]] },
+    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",33],["lisnard",21],["melenchon",19],["glucksmann",17],["dupont",3.5],["zemmour",3],["roussel",2.5],["arthaud",1]] } ] },
   { inst: "Odoxa", pour: "Public Sénat, la presse régionale et Le Nouvel Obs", terrain: "2 et 3 décembre 2026", n: "1 302 personnes, dont 1 202 inscrites sur les listes électorales", marge: "± 1,4 à 3,3 points selon le score", methode: "Questionnaire en ligne, méthode des quotas",
     u: "https://www.publicsenat.fr/actualites/politique/sondage-exclusif-david-lisnard-donne-gagnant-au-second-tour-a-53-des-voix-contre-47-pour-marine-le-pen", hyps: [
     { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",30.5],["melenchon",19.5],["lisnard",17.5],["glucksmann",11.5],["philippe",9],["zemmour",3.5],["riner",3],["tondelier",2],["dupont",2],["roussel",1],["arthaud",0.5]] },
     { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",37],["melenchon",21],["philippe",15.5],["glucksmann",13],["zemmour",5],["riner",3],["dupont",2],["tondelier",1.5],["roussel",1],["arthaud",1]] },
     { nom: "David Lisnard seul à droite et au centre", r: [["lepen",31.5],["melenchon",21],["lisnard",20],["glucksmann",14],["zemmour",4.5],["riner",3.5],["dupont",2],["tondelier",1.5],["roussel",1],["arthaud",1]] } ] },
-  { inst: "Toluna Harris Interactive", pour: "M6, RTL et L’Express", terrain: "2 et 3 décembre 2026", n: "2 435 personnes, dont 2 103 inscrites sur les listes électorales", marge: "± 1,4 à 2,9 points selon le score", methode: "Questionnaire en ligne, méthode des quotas",
-    u: "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf", hyps: [
-    { nom: "Avec Gabriel Attal, Édouard Philippe et Marine Tondelier", r: [["lepen",31],["melenchon",17],["lisnard",16],["glucksmann",9],["philippe",6],["attal",5],["zemmour",5],["retailleau",4],["villepin",2],["arthaud",1],["roussel",1],["tondelier",1],["dupont",1],["riner",1]] },
-    { nom: "Avec Édouard Philippe, sans Gabriel Attal", r: [["lepen",32],["melenchon",18],["lisnard",17],["glucksmann",10],["philippe",8],["retailleau",4],["zemmour",4],["roussel",2],["villepin",2],["arthaud",1],["dupont",1],["riner",1]] },
-    { nom: "Avec Gabriel Attal, sans Édouard Philippe", r: [["lepen",33],["melenchon",18],["lisnard",17],["glucksmann",11],["attal",6],["retailleau",4],["zemmour",4],["roussel",2],["villepin",2],["arthaud",1],["dupont",1],["riner",1]] } ] },
   { inst: "Ifop-Fiducial", pour: "LCI et Sud Radio", terrain: "7 au 9 décembre 2026", n: "2 020 personnes, dont 1 884 inscrites sur les listes électorales", marge: "± 0,4 à 2,8 points selon le score", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
     u: "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf", hyps: [
     { nom: "Offre élargie (avec Natacha Polony et Teddy Riner)", r: [["lepen",31],["melenchon",18],["lisnard",17],["glucksmann",10],["philippe",7],["attal",3],["zemmour",3],["roussel",2],["retailleau",2],["tondelier",1.5],["villepin",1.5],["dupont",1.5],["riner",1.5],["polony",1]] },
@@ -1350,19 +1365,19 @@ var POLLS = [
     { nom: "Avec Édouard Philippe, sans Gabriel Attal", r: [["lepen",34],["melenchon",17],["lisnard",16],["glucksmann",12],["philippe",9],["retailleau",3],["zemmour",3],["villepin",2],["arthaud",1],["roussel",1],["tondelier",1],["dupont",1]] },
     { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",35],["lisnard",18],["melenchon",18],["glucksmann",12],["philippe",8],["zemmour",3],["roussel",2],["villepin",2],["arthaud",1],["dupont",1]] } ] }
 ];
-var POLLS_MAJ = "12 décembre 2026";
+var POLLS_MAJ = "15 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "14 déc.", k: "declare", t: "Dans Le Figaro, Gabriel Attal acte l’absence de primaire à droite et au centre, maintient sa candidature et exclut un ralliement à Édouard Philippe.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-attal-prend-acte-de-l-absence-de-primaire-et-entend-maintenir-sa-candidature-04accabce7be9456e4e4c225d7beb133" },
+  { d: "14 déc.", k: "programme", t: "Dans Le Grand Continent, Bruno Retailleau détaille son calendrier s’il est élu : législatives les 6 et 13 juin, référendum constitutionnel le 3 octobre.", s: "Le Grand Continent", u: "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/" },
+  { d: "14 déc.", k: "mesure", t: "À La Réunion après Mayotte, Marine Le Pen défend devant des entrepreneurs un fonds souverain, moins de normes et une réforme de l’octroi de mer.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/a-la-reunion-le-pen-en-approche-du-monde-economique-et-a-distance-de-ses-opposants-e8bd4edd04048845109fefd0655c6abf" },
   { d: "13 déc.", k: "declare", t: "Les adhérents écologistes approuvent à 67 % (75 % de participation) l’accord avec LFI : Marine Tondelier se retire au profit de Jean-Luc Mélenchon.", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france" },
   { d: "13 déc.", k: "programme", t: "Devant environ 15 000 personnes à Eurexpo (Lyon), David Lisnard promet 3 points de CSG en moins pour les actifs et des impôts de production divisés par deux.", s: "Reuters via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54" },
-  { d: "13 déc.", k: "mesure", t: "En réunion publique à Bouéni (Mayotte), Marine Le Pen promet un référendum constitutionnel sur l’immigration dès son élection et la fin du droit du sol.", s: "Europe 1", u: "https://www.europe1.fr/politique/marine-le-pen-a-mayotte-face-a-une-situation-securitaire-catastrophique-marine-le-pen-promet-aux-mahorais-une-tolerance-zero-1257203" },
-  { d: "12 déc.", k: "programme", t: "Premier meeting de Natacha Polony, à Paris. Son projet en 15 mesures : +250 € net par mois, 20 000 médecins dans les déserts médicaux, RIC.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2026-piques-contre-david-lisnard-et-jean-luc-melenchon-premieres-mesures-natacha-polony-a-realise-son-premier-meeting-b1389b7e-f644-11f1-a42a-9e0dd52ecb90" },
-  { d: "11 déc.", k: "mesure", t: "Arrivé en Martinique pour une semaine aux Antilles, Jean-Luc Mélenchon promet d’indemniser toutes les victimes du chlordécone.", s: "AFP via La Libre", u: "https://www.lalibre.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/" },
-  { d: "À venir", k: "agenda", t: "15 déc. : consultation des partis sur les dates du scrutin (18 ou 11 avril ?) · 17 déc. : Mélenchon en meeting à Capesterre-Belle-Eau (Guadeloupe).", s: "AFP via Europe 1", u: "https://www.europe1.fr/politique/election-presidentielle-2027-laurent-nunez-recevra-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-1257278" },
+  { d: "À venir", k: "agenda", t: "15 déc. : les partis consultés sur les dates du scrutin (18 ou 11 avril ?) · 16 déc. : Philippe à Pessac · 17 déc. : Mélenchon à Capesterre-Belle-Eau.", s: "AFP via Europe 1", u: "https://www.europe1.fr/politique/election-presidentielle-2027-laurent-nunez-recevra-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-1257278" },
 ];
 
-var NEWS_MAJ = "14 décembre 2026";
+var NEWS_MAJ = "15 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1409,6 +1424,7 @@ var FETES = [
   { id: "pasteur", from: "12-27", to: "12-27", emo: "🔬", anim: ["rebond"], q: "#0f766e", fete: "27 déc. 1822 : naissance de Louis Pasteur", tip: "Le savant de la pasteurisation et du vaccin contre la rage" },
   { id: "cinema", from: "12-28", to: "12-28", emo: "🎬", anim: ["clignote"], q: "#7c2d12", fete: "28 déc. 1895 : première séance publique du cinéma", tip: "Les frères Lumière projettent leurs films au Grand Café, à Paris" },
   { id: "casals", from: "12-29", to: "12-29", emo: "🎻", anim: ["rebond"], q: "#92400e", fete: "29 déc. 1876 : naissance de Pablo Casals", tip: "Il y a 150 ans naissait le grand violoncelliste catalan" },
+  { id: "saint-exupery", from: "12-30", to: "12-30", emo: "🏜️", anim: ["rebond"], q: "#b45309", fete: "30 déc. 1935 : Saint-Exupéry perdu dans le désert", tip: "Son avion s’écrase dans le désert ; secouru par un Bédouin, il le racontera dans « Terre des hommes »" },
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
