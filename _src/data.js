@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 15 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 16 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -135,7 +135,11 @@ var S = {
   liLcp: { s: "LCP (« Retraites, immigration, santé… Que propose David Lisnard ? »)", d: "14 déc. 2026", u: "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793" },
   reGc: { s: "Le Grand Continent (entretien sur les institutions)", d: "14 déc. 2026", u: "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/" },
   lpTaxe: { s: "Public Sénat (contre-budget du RN)", d: "9 oct. 2026", u: "https://www.publicsenat.fr/actualites/politique/preference-nationale-la-proposition-du-rn-de-taxer-lembauche-de-travailleurs-etrangers-inquiete-les-entrepreneurs" },
-  lpFonds: { s: "L’Express via Orange (les candidats et l’épargne)", d: "27 oct. 2026", u: "https://actu.orange.fr/politique/presidentielle-2027-votre-epargne-ce-magot-que-tous-les-candidats-convoitent-l-express-CNT000002tpgmq.html" }
+  lpFonds: { s: "L’Express via Orange (les candidats et l’épargne)", d: "27 oct. 2026", u: "https://actu.orange.fr/politique/presidentielle-2027-votre-epargne-ce-magot-que-tous-les-candidats-convoitent-l-express-CNT000002tpgmq.html" },
+  melOM: { s: "Plan thématique « Outre-mer » (melenchon2027.fr)", d: "10 déc. 2026", u: "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/" },
+  lpReu: { s: "Zinfos974 (rencontre avec des acteurs économiques à La Réunion)", d: "15 déc. 2026", u: "https://www.zinfos974.com/marine-le-pen-a-la-reunion-quelles-sont-ses-propositions-pour-relancer-leconomie-ultramarine/" },
+  lpOct: { s: "Zinfos974 (réforme de l’octroi de mer)", d: "15 déc. 2026", u: "https://www.zinfos974.com/octroi-de-mer-ce-que-marine-le-pen-veut-changer-dans-les-outre-mer/" },
+  reEnf: { s: "Ouest-France (conférence de presse sur la protection de l’enfance)", d: "15 déc. 2026", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-je-vais-faire-campagne-de-maniere-extremement-determinee-assure-edouard-philippe-bfd9d516-2405-4484-ac5a-d91c7120ad53" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -1209,7 +1213,16 @@ var RAW = [
   ["retailleau","Institutions","Ne plus faire siéger les anciens présidents de la République au Conseil constitutionnel.","reGc"],
   ["retailleau","Numérique","Supprimer l’Arcep, l’autorité de régulation des télécoms, au profit d’une régulation de droit commun.","reGc"],
   ["lepen","Travail","Taxer les employeurs de 1 000 euros par an pour chaque salarié extra-européen embauché, tant que le plein emploi n’est pas atteint.","lpTaxe"],
-  ["lepen","Économie","Créer un fonds souverain ouvert à l’épargne des Français, avec un rendement minimum de 2 % par an pour un placement d’au moins quatre ans.","lpFonds"]
+  ["lepen","Économie","Créer un fonds souverain ouvert à l’épargne des Français, avec un rendement minimum de 2 % par an pour un placement d’au moins quatre ans.","lpFonds"],
+  ["melenchon","Économie","Interdire aux groupes de distribution de détenir plus de 25 % de parts de marché dans les outre-mer.","melOM"],
+  ["melenchon","Budget","Investir 2 milliards d’euros par an dans les outre-mer, pour les réseaux d’eau, l’énergie, l’agriculture et les services publics.","melOM"],
+  ["melenchon","Économie","Aligner le prix des colis postaux envoyés vers les outre-mer sur le tarif de l’Hexagone.","melOM"],
+  ["lepen","Fiscalité","Instaurer un suramortissement de 150 % pour les investissements des entreprises dans la robotique, le numérique et les logiciels.","lpReu"],
+  ["lepen","Institutions","Créer une autorité administrative indépendante chargée de réguler la fiscalité dans les outre-mer.","lpOct"],
+  ["lepen","Travail","Limiter l’apprentissage aux formations allant jusqu’au niveau bac +3.","lpReu"],
+  ["retailleau","Numérique","Obliger les réseaux sociaux à désactiver d’office, pour les enfants, les fonctions conçues pour créer une dépendance.","reEnf"],
+  ["retailleau","Justice","Imposer un traitement de « castration chimique » aux délinquants sexuels les plus dangereux comme condition de sortie de prison.","reEnf"],
+  ["retailleau","Sécurité","Vérifier chaque année, dans un fichier national unique, les professionnels et les bénévoles qui travaillent avec des enfants.","reEnf"]
 ];
 
 
@@ -1268,7 +1281,7 @@ var SHARED = [
 
 /* Mode « Casier & polémiques » : faits judiciaires et polémiques publiques, formulés de façon neutre, avec leur statut exact à la date de mise à jour. Une procédure en cours n'est pas une condamnation. */
 var CASES = [
-  ["lepen","cond","2026","Affaire des assistants d’eurodéputés du FN (2004-2016) : condamnation en appel pour détournement de fonds publics à 3 ans de prison dont 2 avec sursis (1 an sous bracelet électronique), 100 000 € d’amende et 45 mois d’inéligibilité dont 30 avec sursis.","Non définitif : pourvoi en cassation en cours. La Cour de cassation examinera ses questions prioritaires de constitutionnalité le 16 décembre 2026 et doit statuer au plus tard début avril 2027. Elle conteste les faits et reste éligible.",{s:"Euronews, 7 juillet 2026",d:"arrêt de la cour d’appel de Paris",u:"https://fr.euronews.com/2026/07/07/marine-le-pen-condamnee-a-45-mois-dineligibilite-dont-30-mois-assortis-de-sursis"}],
+  ["lepen","cond","2026","Affaire des assistants d’eurodéputés du FN (2004-2016) : condamnation en appel pour détournement de fonds publics à 3 ans de prison dont 2 avec sursis (1 an sous bracelet électronique), 100 000 € d’amende et 45 mois d’inéligibilité dont 30 avec sursis.","Non définitif : pourvoi en cassation en cours. La Cour de cassation examine ses questions prioritaires de constitutionnalité le 16 décembre 2026. Si elles ne sont pas transmises : audience prévue le 4 mars 2027, décision environ quatre semaines plus tard ; sinon, pas d’audience avant juin 2027. Elle conteste les faits et reste éligible.",{s:"Euronews, 7 juillet 2026",d:"arrêt de la cour d’appel de Paris",u:"https://fr.euronews.com/2026/07/07/marine-le-pen-condamnee-a-45-mois-dineligibilite-dont-30-mois-assortis-de-sursis"}],
   ["lepen","pol","2017","Pour accepter une interview sur TF1 pendant la campagne présidentielle, a demandé que le drapeau européen prévu dans le décor soit retiré.","Polémique, sans suite judiciaire.",{s:"Public Sénat",d:"avril 2017",u:"https://www.publicsenat.fr/actualites/politique/philippot-qualifie-le-drapeau-europeen-de-torchon-oligarchique-58983"}],
   ["melenchon","cond","2019","Condamné par le tribunal correctionnel de Bobigny à 3 mois de prison avec sursis et 8 000 € d’amende pour rébellion et provocation lors de la perquisition agitée du siège de son mouvement en octobre 2018.","Définitif : il a annoncé ne pas faire appel.",{s:"Public Sénat",d:"9 décembre 2019",u:"https://www.publicsenat.fr/actualites/politique/melenchon-condamne-a-trois-mois-avec-sursis-pour-la-perquisition-houleuse-a-lfi"}],
   ["melenchon","pol","2026","Lors d’un rassemblement devant un tribunal parisien, a estimé que le caractère terroriste des massacres du 7 octobre 2023 pouvait être questionné.","Polémique, sans suite judiciaire connue.",{s:"La Gazette France (AFP)",d:"juin 2026",u:"https://www.lagazettefrance.fr/article/pour-melenchon-le-caractere-terroriste-du-7-octobre-peut-etre-questionne"}],
@@ -1369,15 +1382,15 @@ var POLLS_MAJ = "15 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
-  { d: "14 déc.", k: "declare", t: "Dans Le Figaro, Gabriel Attal acte l’absence de primaire à droite et au centre, maintient sa candidature et exclut un ralliement à Édouard Philippe.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-attal-prend-acte-de-l-absence-de-primaire-et-entend-maintenir-sa-candidature-04accabce7be9456e4e4c225d7beb133" },
-  { d: "14 déc.", k: "programme", t: "Dans Le Grand Continent, Bruno Retailleau détaille son calendrier s’il est élu : législatives les 6 et 13 juin, référendum constitutionnel le 3 octobre.", s: "Le Grand Continent", u: "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/" },
-  { d: "14 déc.", k: "mesure", t: "À La Réunion après Mayotte, Marine Le Pen défend devant des entrepreneurs un fonds souverain, moins de normes et une réforme de l’octroi de mer.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/a-la-reunion-le-pen-en-approche-du-monde-economique-et-a-distance-de-ses-opposants-e8bd4edd04048845109fefd0655c6abf" },
-  { d: "13 déc.", k: "declare", t: "Les adhérents écologistes approuvent à 67 % (75 % de participation) l’accord avec LFI : Marine Tondelier se retire au profit de Jean-Luc Mélenchon.", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france" },
-  { d: "13 déc.", k: "programme", t: "Devant environ 15 000 personnes à Eurexpo (Lyon), David Lisnard promet 3 points de CSG en moins pour les actifs et des impôts de production divisés par deux.", s: "Reuters via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54" },
-  { d: "À venir", k: "agenda", t: "15 déc. : les partis consultés sur les dates du scrutin (18 ou 11 avril ?) · 16 déc. : Philippe à Pessac · 17 déc. : Mélenchon à Capesterre-Belle-Eau.", s: "AFP via Europe 1", u: "https://www.europe1.fr/politique/election-presidentielle-2027-laurent-nunez-recevra-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-1257278" },
+  { d: "15 déc.", k: "agenda", t: "Les partis ont été consultés au ministère de l’Intérieur sur les dates du scrutin : 18 avril et 2 mai, ou 11 et 25 avril. Emmanuel Macron tranchera.", s: "franceinfo", u: "https://www.franceinfo.fr/elections/direct-presidentielle-le-ministre-de-l-interieur-recoit-mardi-les-formations-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8329734.html" },
+  { d: "15 déc.", k: "mesure", t: "Protection de l’enfance : Bruno Retailleau veut désactiver d’office les fonctions addictives des réseaux sociaux et vérifier chaque année les encadrants.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-je-vais-faire-campagne-de-maniere-extremement-determinee-assure-edouard-philippe-bfd9d516-2405-4484-ac5a-d91c7120ad53" },
+  { d: "15 déc.", k: "programme", t: "Outre-mer : Marine Le Pen présente ses mesures économiques à La Réunion ; Jean-Luc Mélenchon, en Guadeloupe, défend un plan de 10 milliards d’euros.", s: "Zinfos974 et melenchon2027.fr", u: "https://www.zinfos974.com/marine-le-pen-a-la-reunion-quelles-sont-ses-propositions-pour-relancer-leconomie-ultramarine/" },
+  { d: "15 déc.", k: "insolite", t: "Prix de l’humour politique : David Lisnard récompensé pour « Je vais voter pour moi ». Le Pen, Attal, Philippe et Ruffin figurent aussi au palmarès.", s: "Le HuffPost via Yahoo", u: "https://fr.news.yahoo.com/sport/lisnard-n-encore-gagne-presidentielle-194356526.html" },
+  { d: "14 déc.", k: "declare", t: "Sans primaire à droite et au centre, Gabriel Attal maintient sa candidature. Le lendemain, Édouard Philippe écarte lui aussi tout retrait.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-je-vais-faire-campagne-de-maniere-extremement-determinee-assure-edouard-philippe-bfd9d516-2405-4484-ac5a-d91c7120ad53" },
+  { d: "À venir", k: "agenda", t: "16 déc. : QPC de Marine Le Pen en Cassation ; Philippe en Gironde · 17 déc. : Mélenchon à Capesterre-Belle-Eau · 16 janv. : Le Pen à Vannes.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6" },
 ];
 
-var NEWS_MAJ = "15 décembre 2026";
+var NEWS_MAJ = "16 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
