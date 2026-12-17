@@ -1649,7 +1649,7 @@ body.playing .ticker { display: none; }
 </footer>
 
 <script>
-/* Données : candidats, sources et mesures. État au 16 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 17 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -1790,7 +1790,9 @@ var S = {
   melOM: { s: "Plan thématique « Outre-mer » (melenchon2027.fr)", d: "10 déc. 2026", u: "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/" },
   lpReu: { s: "Zinfos974 (rencontre avec des acteurs économiques à La Réunion)", d: "15 déc. 2026", u: "https://www.zinfos974.com/marine-le-pen-a-la-reunion-quelles-sont-ses-propositions-pour-relancer-leconomie-ultramarine/" },
   lpOct: { s: "Zinfos974 (réforme de l’octroi de mer)", d: "15 déc. 2026", u: "https://www.zinfos974.com/octroi-de-mer-ce-que-marine-le-pen-veut-changer-dans-les-outre-mer/" },
-  reEnf: { s: "Ouest-France (conférence de presse sur la protection de l’enfance)", d: "15 déc. 2026", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-je-vais-faire-campagne-de-maniere-extremement-determinee-assure-edouard-philippe-bfd9d516-2405-4484-ac5a-d91c7120ad53" }
+  reEnf: { s: "Ouest-France (conférence de presse sur la protection de l’enfance)", d: "15 déc. 2026", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-je-vais-faire-campagne-de-maniere-extremement-determinee-assure-edouard-philippe-bfd9d516-2405-4484-ac5a-d91c7120ad53" },
+  reAse: { s: "Enfance Jeunesse Infos (plan sur l’aide sociale à l’enfance)", d: "16 déc. 2026", u: "https://www.enfancejeunesseinfos.fr/aide-sociale-a-lenfance-bruno-retailleau-veut-en-finir-avec-une-loterie-territoriale/" },
+  riTls: { s: "AFP via Boursorama (déplacement à Toulouse sur l’industrie)", d: "16 déc. 2026", u: "https://www.boursorama.com/bourse/actualites/teddy-riner-reprend-sa-campagne-a-toulouse-apres-15-jours-discrets-41ad49c0f5aabf51170833950968ad8d" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -2873,7 +2875,9 @@ var RAW = [
   ["lepen","Travail","Limiter l’apprentissage aux formations allant jusqu’au niveau bac +3.","lpReu"],
   ["retailleau","Numérique","Obliger les réseaux sociaux à désactiver d’office, pour les enfants, les fonctions conçues pour créer une dépendance.","reEnf"],
   ["retailleau","Justice","Imposer un traitement de « castration chimique » aux délinquants sexuels les plus dangereux comme condition de sortie de prison.","reEnf"],
-  ["retailleau","Sécurité","Vérifier chaque année, dans un fichier national unique, les professionnels et les bénévoles qui travaillent avec des enfants.","reEnf"]
+  ["retailleau","Sécurité","Vérifier chaque année, dans un fichier national unique, les professionnels et les bénévoles qui travaillent avec des enfants.","reEnf"],
+  ["retailleau","Famille","Réduire de 15 %, en un quinquennat, le nombre de mineurs confiés à l’aide sociale à l’enfance, en misant sur la prévention.","reAse"],
+  ["riner","Économie","Conclure un pacte entre la jeunesse et l’industrie, avec des normes simplifiées et des charges patronales réduites.","riTls"]
 ];
 
 
@@ -2932,7 +2936,7 @@ var SHARED = [
 
 /* Mode « Casier & polémiques » : faits judiciaires et polémiques publiques, formulés de façon neutre, avec leur statut exact à la date de mise à jour. Une procédure en cours n'est pas une condamnation. */
 var CASES = [
-  ["lepen","cond","2026","Affaire des assistants d’eurodéputés du FN (2004-2016) : condamnation en appel pour détournement de fonds publics à 3 ans de prison dont 2 avec sursis (1 an sous bracelet électronique), 100 000 € d’amende et 45 mois d’inéligibilité dont 30 avec sursis.","Non définitif : pourvoi en cassation en cours. La Cour de cassation examine ses questions prioritaires de constitutionnalité le 16 décembre 2026. Si elles ne sont pas transmises : audience prévue le 4 mars 2027, décision environ quatre semaines plus tard ; sinon, pas d’audience avant juin 2027. Elle conteste les faits et reste éligible.",{s:"Euronews, 7 juillet 2026",d:"arrêt de la cour d’appel de Paris",u:"https://fr.euronews.com/2026/07/07/marine-le-pen-condamnee-a-45-mois-dineligibilite-dont-30-mois-assortis-de-sursis"}],
+  ["lepen","cond","2026","Affaire des assistants d’eurodéputés du FN (2004-2016) : condamnation en appel pour détournement de fonds publics à 3 ans de prison dont 2 avec sursis (1 an sous bracelet électronique), 100 000 € d’amende et 45 mois d’inéligibilité dont 30 avec sursis.","Non définitif : pourvoi en cassation en cours. Le 16 décembre 2026, la Cour de cassation a refusé de transmettre ses questions prioritaires de constitutionnalité. Audience prévue le 4 mars 2027, décision environ quatre semaines plus tard. Elle conteste les faits et reste éligible.",{s:"Euronews, 7 juillet 2026",d:"arrêt de la cour d’appel de Paris",u:"https://fr.euronews.com/2026/07/07/marine-le-pen-condamnee-a-45-mois-dineligibilite-dont-30-mois-assortis-de-sursis"}],
   ["lepen","pol","2017","Pour accepter une interview sur TF1 pendant la campagne présidentielle, a demandé que le drapeau européen prévu dans le décor soit retiré.","Polémique, sans suite judiciaire.",{s:"Public Sénat",d:"avril 2017",u:"https://www.publicsenat.fr/actualites/politique/philippot-qualifie-le-drapeau-europeen-de-torchon-oligarchique-58983"}],
   ["melenchon","cond","2019","Condamné par le tribunal correctionnel de Bobigny à 3 mois de prison avec sursis et 8 000 € d’amende pour rébellion et provocation lors de la perquisition agitée du siège de son mouvement en octobre 2018.","Définitif : il a annoncé ne pas faire appel.",{s:"Public Sénat",d:"9 décembre 2019",u:"https://www.publicsenat.fr/actualites/politique/melenchon-condamne-a-trois-mois-avec-sursis-pour-la-perquisition-houleuse-a-lfi"}],
   ["melenchon","pol","2026","Lors d’un rassemblement devant un tribunal parisien, a estimé que le caractère terroriste des massacres du 7 octobre 2023 pouvait être questionné.","Polémique, sans suite judiciaire connue.",{s:"La Gazette France (AFP)",d:"juin 2026",u:"https://www.lagazettefrance.fr/article/pour-melenchon-le-caractere-terroriste-du-7-octobre-peut-etre-questionne"}],
@@ -3004,6 +3008,9 @@ var IMPOSS = [
 /* Derniers sondages d'intentions de vote au 1er tour (en % des suffrages exprimés).
    Chiffres recoupés : notice de la Commission des sondages et/ou rapport de l'institut, et relevés observatoire2027.fr. */
 var POLLS = [
+  { inst: "OpinionWay", pour: "CNews", terrain: "14 et 15 décembre 2026", n: "1 032 personnes, dont 1 001 inscrites sur les listes électorales (résultats calculés sur les 757 certaines d’aller voter)", marge: "jusqu’à ± 3,6 points", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
+    u: "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf", hyps: [
+    { nom: "Avec Attal, Lisnard, Philippe, Retailleau et Teddy Riner", r: [["lepen",32],["melenchon",19],["lisnard",18],["glucksmann",12],["philippe",7],["retailleau",3],["attal",2],["villepin",2],["zemmour",2],["roussel",1],["dupont",1],["riner",1],["arthaud",0]] } ] },
   { inst: "Elabe", pour: "BFMTV et La Tribune Dimanche", terrain: "10 et 11 décembre 2026", n: "1 506 personnes, dont 1 420 inscrites sur les listes électorales", marge: "± 1,1 à 3,4 points selon le score", methode: "Questionnaire en ligne, méthode des quotas",
     u: "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf", hyps: [
     { nom: "Offre élargie (avec Natacha Polony et Teddy Riner)", r: [["lepen",30],["melenchon",17],["lisnard",14.5],["glucksmann",11.5],["philippe",6.5],["attal",3],["dupont",3],["zemmour",3],["retailleau",2.5],["villepin",2],["roussel",1.5],["tondelier",1.5],["polony",1.5],["riner",1.5],["arthaud",1]] },
@@ -3022,26 +3029,21 @@ var POLLS = [
     { nom: "Avec Attal, Lisnard, Philippe et Retailleau", r: [["lepen",32],["melenchon",18.5],["lisnard",18],["glucksmann",11],["philippe",7],["attal",3],["zemmour",3],["roussel",2],["villepin",2],["retailleau",2],["dupont",1],["arthaud",0.5]] },
     { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",32],["lisnard",19],["melenchon",18.5],["glucksmann",12],["philippe",9],["villepin",3],["zemmour",3],["roussel",2],["dupont",1],["arthaud",0.5]] },
     { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",35],["melenchon",20],["philippe",17],["glucksmann",15.5],["zemmour",5],["roussel",3.5],["dupont",3],["arthaud",1]] },
-    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",32],["lisnard",23],["melenchon",21],["glucksmann",15],["zemmour",3.5],["roussel",3],["dupont",2],["arthaud",0.5]] } ] },
-  { inst: "OpinionWay", pour: "Les Échos et Radio Classique (Présitrack, vague 5)", terrain: "8 et 9 décembre 2026", n: "1 014 personnes, dont 945 inscrites sur les listes électorales", marge: "± 1,7 à 3,8 points selon le score", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
-    u: "https://www.opinion-way.com/fr/publications/presitrack-2027-vague-5-2026-25017/", hyps: [
-    { nom: "Avec Attal, Lisnard, Philippe et Retailleau", r: [["lepen",34],["melenchon",18],["lisnard",16],["glucksmann",12],["philippe",7],["retailleau",3],["zemmour",3],["attal",2],["arthaud",1],["roussel",1],["tondelier",1],["villepin",1],["dupont",1]] },
-    { nom: "Avec Édouard Philippe, sans Gabriel Attal", r: [["lepen",34],["melenchon",17],["lisnard",16],["glucksmann",12],["philippe",9],["retailleau",3],["zemmour",3],["villepin",2],["arthaud",1],["roussel",1],["tondelier",1],["dupont",1]] },
-    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",35],["lisnard",18],["melenchon",18],["glucksmann",12],["philippe",8],["zemmour",3],["roussel",2],["villepin",2],["arthaud",1],["dupont",1]] } ] }
+    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",32],["lisnard",23],["melenchon",21],["glucksmann",15],["zemmour",3.5],["roussel",3],["dupont",2],["arthaud",0.5]] } ] }
 ];
-var POLLS_MAJ = "15 décembre 2026";
+var POLLS_MAJ = "17 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "16 déc.", k: "agenda", t: "La Cour de cassation refuse de transmettre les QPC de Marine Le Pen. Son pourvoi sera examiné le 4 mars, pour une décision environ quatre semaines plus tard.", s: "Public Sénat", u: "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite" },
+  { d: "16 déc.", k: "mesure", t: "David Lisnard veut étendre la déchéance de nationalité à des délinquants récemment naturalisés. Marine Le Pen et Raphaël Glucksmann critiquent l’idée.", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur" },
+  { d: "16 déc.", k: "debat", t: "Code du travail : face au projet de David Lisnard, Édouard Philippe appelle, en Gironde, à « ne pas jeter le bébé avec l’eau du bain ».", s: "AFP via France 24", u: "https://www.france24.com/fr/info-en-continu/20261216-code-du-travail-%C3%A0-la-broyeuse-philippe-appelle-%C3%A0-ne-pas-jeter-le-b%C3%A9b%C3%A9-avec-l-eau-du-bain" },
+  { d: "16 déc.", k: "programme", t: "De retour en campagne à Toulouse, Teddy Riner propose un « pacte jeunesse industrie » : normes simplifiées et charges patronales réduites.", s: "AFP via Boursorama", u: "https://www.boursorama.com/bourse/actualites/teddy-riner-reprend-sa-campagne-a-toulouse-apres-15-jours-discrets-41ad49c0f5aabf51170833950968ad8d" },
   { d: "15 déc.", k: "agenda", t: "Les partis ont été consultés au ministère de l’Intérieur sur les dates du scrutin : 18 avril et 2 mai, ou 11 et 25 avril. Emmanuel Macron tranchera.", s: "franceinfo", u: "https://www.franceinfo.fr/elections/direct-presidentielle-le-ministre-de-l-interieur-recoit-mardi-les-formations-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8329734.html" },
-  { d: "15 déc.", k: "mesure", t: "Protection de l’enfance : Bruno Retailleau veut désactiver d’office les fonctions addictives des réseaux sociaux et vérifier chaque année les encadrants.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-je-vais-faire-campagne-de-maniere-extremement-determinee-assure-edouard-philippe-bfd9d516-2405-4484-ac5a-d91c7120ad53" },
-  { d: "15 déc.", k: "programme", t: "Outre-mer : Marine Le Pen présente ses mesures économiques à La Réunion ; Jean-Luc Mélenchon, en Guadeloupe, défend un plan de 10 milliards d’euros.", s: "Zinfos974 et melenchon2027.fr", u: "https://www.zinfos974.com/marine-le-pen-a-la-reunion-quelles-sont-ses-propositions-pour-relancer-leconomie-ultramarine/" },
-  { d: "15 déc.", k: "insolite", t: "Prix de l’humour politique : David Lisnard récompensé pour « Je vais voter pour moi ». Le Pen, Attal, Philippe et Ruffin figurent aussi au palmarès.", s: "Le HuffPost via Yahoo", u: "https://fr.news.yahoo.com/sport/lisnard-n-encore-gagne-presidentielle-194356526.html" },
-  { d: "14 déc.", k: "declare", t: "Sans primaire à droite et au centre, Gabriel Attal maintient sa candidature. Le lendemain, Édouard Philippe écarte lui aussi tout retrait.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-je-vais-faire-campagne-de-maniere-extremement-determinee-assure-edouard-philippe-bfd9d516-2405-4484-ac5a-d91c7120ad53" },
-  { d: "À venir", k: "agenda", t: "16 déc. : QPC de Marine Le Pen en Cassation ; Philippe en Gironde · 17 déc. : Mélenchon à Capesterre-Belle-Eau · 16 janv. : Le Pen à Vannes.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-une-audience-judiciaire-importante-pour-marine-le-pen-de-nouvelles-motions-de-censure-examinees-a-lassemblee-216683b4-b696-4ce9-a63a-5e3e639aa2a6" },
+  { d: "À venir", k: "agenda", t: "17 déc. : Mélenchon à Capesterre-Belle-Eau · 18 déc. : Bernard Cazeneuve doit officialiser son soutien à Glucksmann · 16 janv. : Le Pen à Vannes.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67" },
 ];
 
-var NEWS_MAJ = "16 décembre 2026";
+var NEWS_MAJ = "17 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -4224,7 +4226,9 @@ var EXPL = {
   "Limiter l’apprentissage aux formations allant jusqu’au niveau bac +3.": "L’apprentissage alterne cours et travail en entreprise, avec des aides publiques. Aujourd’hui, il est possible jusqu’au niveau bac +5, par exemple en master ou en école d’ingénieurs. Il s’arrêterait à la licence.",
   "Obliger les réseaux sociaux à désactiver d’office, pour les enfants, les fonctions conçues pour créer une dépendance.": "Les plateformes qui refuseraient seraient sanctionnées. L’accès ne serait pas bloqué, mais l’algorithme serait freiné. Aujourd’hui, le règlement européen sur les services numériques leur demande déjà de protéger les mineurs.",
   "Imposer un traitement de « castration chimique » aux délinquants sexuels les plus dangereux comme condition de sortie de prison.": "Il s’agit de médicaments qui réduisent la libido, avec un effet réversible à l’arrêt. Aujourd’hui, un tel traitement peut être prescrit dans le cadre d’un suivi judiciaire, mais seulement avec l’accord de la personne.",
-  "Vérifier chaque année, dans un fichier national unique, les professionnels et les bénévoles qui travaillent avec des enfants.": "Un seul fichier serait consulté tous les ans. Aujourd’hui, les contrôles passent par le casier judiciaire et le fichier des auteurs d’infractions sexuelles (Fijais), avec des règles qui varient selon les secteurs."
+  "Vérifier chaque année, dans un fichier national unique, les professionnels et les bénévoles qui travaillent avec des enfants.": "Un seul fichier serait consulté tous les ans. Aujourd’hui, les contrôles passent par le casier judiciaire et le fichier des auteurs d’infractions sexuelles (Fijais), avec des règles qui varient selon les secteurs.",
+  "Réduire de 15 %, en un quinquennat, le nombre de mineurs confiés à l’aide sociale à l’enfance, en misant sur la prévention.": "L’aide sociale à l’enfance, gérée par les départements, protège les mineurs en danger. Les enfants qui lui sont confiés vivent surtout en foyer ou en famille d’accueil. L’objectif est d’intervenir plus tôt auprès des familles pour éviter des placements.",
+  "Conclure un pacte entre la jeunesse et l’industrie, avec des normes simplifiées et des charges patronales réduites.": "Les « charges patronales » sont les cotisations payées par l’employeur en plus du salaire ; les « normes », les règles à respecter pour produire. Les alléger vise à faciliter la création d’entreprises industrielles. Des allègements de cotisations existent déjà, surtout sur les bas salaires."
 };
 
 /* « Et la Constitution ? » : mesures qui demandent de réviser la Constitution, ou qui s'y heurtent en l'état.
@@ -5381,7 +5385,9 @@ var EST = {
   "Limiter l’apprentissage aux formations allant jusqu’au niveau bac +3.": ["nc", null, "Économie sur les aides aux formations de niveau supérieur, à mettre en regard d’une revalorisation annoncée des autres aides : effet net non précisé."],
   "Obliger les réseaux sociaux à désactiver d’office, pour les enfants, les fonctions conçues pour créer une dépendance.": ["nc", null, "Obligation imposée aux plateformes, sans dépense publique directe notable."],
   "Imposer un traitement de « castration chimique » aux délinquants sexuels les plus dangereux comme condition de sortie de prison.": ["nc", null, "Coût selon le nombre de personnes concernées et la durée des traitements et des détentions, non précisés."],
-  "Vérifier chaque année, dans un fichier national unique, les professionnels et les bénévoles qui travaillent avec des enfants.": ["nc", null, "Coût de création du fichier et des vérifications annuelles, non précisé."]
+  "Vérifier chaque année, dans un fichier national unique, les professionnels et les bénévoles qui travaillent avec des enfants.": ["nc", null, "Coût de création du fichier et des vérifications annuelles, non précisé."],
+  "Réduire de 15 %, en un quinquennat, le nombre de mineurs confiés à l’aide sociale à l’enfance, en misant sur la prévention.": ["nc", null, "Économie possible sur les placements, à mettre en regard du coût de la prévention : effet net non précisé."],
+  "Conclure un pacte entre la jeunesse et l’industrie, avec des normes simplifiées et des charges patronales réduites.": ["nc", null, "Ampleur des baisses de cotisations et entreprises concernées non précisées."]
 };
 
 </script>
