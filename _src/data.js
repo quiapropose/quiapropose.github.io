@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 17 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 18 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -141,7 +141,12 @@ var S = {
   lpOct: { s: "Zinfos974 (réforme de l’octroi de mer)", d: "15 déc. 2026", u: "https://www.zinfos974.com/octroi-de-mer-ce-que-marine-le-pen-veut-changer-dans-les-outre-mer/" },
   reEnf: { s: "Ouest-France (conférence de presse sur la protection de l’enfance)", d: "15 déc. 2026", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-je-vais-faire-campagne-de-maniere-extremement-determinee-assure-edouard-philippe-bfd9d516-2405-4484-ac5a-d91c7120ad53" },
   reAse: { s: "Enfance Jeunesse Infos (plan sur l’aide sociale à l’enfance)", d: "16 déc. 2026", u: "https://www.enfancejeunesseinfos.fr/aide-sociale-a-lenfance-bruno-retailleau-veut-en-finir-avec-une-loterie-territoriale/" },
-  riTls: { s: "AFP via Boursorama (déplacement à Toulouse sur l’industrie)", d: "16 déc. 2026", u: "https://www.boursorama.com/bourse/actualites/teddy-riner-reprend-sa-campagne-a-toulouse-apres-15-jours-discrets-41ad49c0f5aabf51170833950968ad8d" }
+  riTls: { s: "AFP via Boursorama (déplacement à Toulouse sur l’industrie)", d: "16 déc. 2026", u: "https://www.boursorama.com/bourse/actualites/teddy-riner-reprend-sa-campagne-a-toulouse-apres-15-jours-discrets-41ad49c0f5aabf51170833950968ad8d" },
+  ndPea: { s: "Europe 1 (« Objectif Élysée 2027 », péages et autoroutes)", d: "15 déc. 2026", u: "https://www.europe1.fr/politique/en-direct-objectif-elysee-2027-nicolas-dupont-aignan-souhaite-supprimer-les-peages-et-mettre-une-taxe-sur-les-camions-etrangers-1258793" },
+  ndNai: { s: "Europe 1 (« Objectif Élysée 2027 », retraites)", d: "15 déc. 2026", u: "https://europe1.fr/politique/en-direct-objectif-elysee-2027-nicolas-dupont-aignan-est-linvite-de-laurence-ferrari-ce-mardi-1258793" },
+  glFlo: { s: "AFP via L’essentiel (déplacement à Florange sur l’industrie)", d: "17 déc. 2026", u: "https://www.lessentiel.lu/fr/story/francegrand-est-glucksmann-en-visite-chez-arcelormittal-a-deux-pas-du-luxembourg-103687377" },
+  glFlo2: { s: "Ouest-France (déplacement à Florange, aides publiques)", d: "17 déc. 2026", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553" },
+  melEau: { s: "Ouest-France (plan pour l’eau présenté en Guadeloupe)", d: "17 déc. 2026", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -1226,7 +1231,12 @@ var RAW = [
   ["retailleau","Justice","Imposer un traitement de « castration chimique » aux délinquants sexuels les plus dangereux comme condition de sortie de prison.","reEnf"],
   ["retailleau","Sécurité","Vérifier chaque année, dans un fichier national unique, les professionnels et les bénévoles qui travaillent avec des enfants.","reEnf"],
   ["retailleau","Famille","Réduire de 15 %, en un quinquennat, le nombre de mineurs confiés à l’aide sociale à l’enfance, en misant sur la prévention.","reAse"],
-  ["riner","Économie","Conclure un pacte entre la jeunesse et l’industrie, avec des normes simplifiées et des charges patronales réduites.","riTls"]
+  ["riner","Économie","Conclure un pacte entre la jeunesse et l’industrie, avec des normes simplifiées et des charges patronales réduites.","riTls"],
+  ["dupont","Transports","Supprimer les péages et taxer les camions étrangers pour financer l’entretien des autoroutes.","ndPea"],
+  ["dupont","Retraites","Placer 10 000 euros à chaque naissance dans un fonds public de capitalisation, bloqués jusqu’à 60 ans.","ndNai"],
+  ["glucksmann","Économie","Porter la part de l’industrie de 10 à 12 % du PIB.","glFlo"],
+  ["glucksmann","Économie","Réserver les aides publiques aux entreprises qui s’engagent sur l’emploi et l’investissement en France.","glFlo2"],
+  ["melenchon","Santé","Consacrer 2,3 milliards d’euros en cinq ans à l’eau potable et à l’assainissement en Guadeloupe, et annuler des dettes d’usagers.","melEau"]
 ];
 
 
@@ -1357,42 +1367,40 @@ var IMPOSS = [
 /* Derniers sondages d'intentions de vote au 1er tour (en % des suffrages exprimés).
    Chiffres recoupés : notice de la Commission des sondages et/ou rapport de l'institut, et relevés observatoire2027.fr. */
 var POLLS = [
+  { inst: "Ifop-Fiducial", pour: "LCI, Le Figaro et Sud Radio", terrain: "14 au 16 décembre 2026", n: "1 703 personnes, dont 1 605 inscrites sur les listes électorales", marge: "± 0,4 à 3 points", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
+    u: "https://www.commission-des-sondages.fr/medias/fichiers/add/2467", hyps: [
+    { nom: "Offre élargie (avec Natacha Polony et Teddy Riner)", r: [["lepen",31.5],["melenchon",19],["lisnard",17],["glucksmann",11.5],["philippe",6],["attal",3],["retailleau",2.5],["zemmour",2.5],["roussel",2],["villepin",1.5],["dupont",1],["polony",1],["riner",1],["arthaud",0.5]] },
+    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",33],["melenchon",20],["lisnard",18.5],["glucksmann",12],["philippe",8],["zemmour",3],["roussel",2.5],["villepin",2],["dupont",1]] },
+    { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",35.5],["melenchon",21.5],["philippe",16.5],["glucksmann",15.5],["zemmour",5],["roussel",3],["dupont",2.5],["arthaud",0.5]] },
+    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",33],["lisnard",23],["melenchon",21.5],["glucksmann",15],["roussel",3],["zemmour",2.5],["dupont",2]] } ] },
   { inst: "OpinionWay", pour: "CNews", terrain: "14 et 15 décembre 2026", n: "1 032 personnes, dont 1 001 inscrites sur les listes électorales (résultats calculés sur les 757 certaines d’aller voter)", marge: "jusqu’à ± 3,6 points", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
     u: "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf", hyps: [
     { nom: "Avec Attal, Lisnard, Philippe, Retailleau et Teddy Riner", r: [["lepen",32],["melenchon",19],["lisnard",18],["glucksmann",12],["philippe",7],["retailleau",3],["attal",2],["villepin",2],["zemmour",2],["roussel",1],["dupont",1],["riner",1],["arthaud",0]] } ] },
+  { inst: "YouGov", pour: "Le HuffPost", terrain: "9 au 15 décembre 2026", n: "1 135 personnes, dont 1 045 inscrites sur les listes électorales", marge: "± 1,4 à 3,1 points", methode: "Questionnaire en ligne auprès du panel YouGov, résultats pondérés",
+    u: "https://www.commission-des-sondages.fr/medias/fichiers/add/2464", hyps: [
+    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",33],["lisnard",17],["melenchon",14],["glucksmann",12],["philippe",7],["zemmour",4],["villepin",4],["roussel",3],["tondelier",2],["dupont",2],["arthaud",2]] },
+    { nom: "Avec Gabriel Attal et David Lisnard", r: [["lepen",34],["lisnard",18],["melenchon",15],["glucksmann",12],["attal",5],["zemmour",4],["roussel",3],["tondelier",3],["villepin",3],["dupont",2],["arthaud",1]] } ] },
   { inst: "Elabe", pour: "BFMTV et La Tribune Dimanche", terrain: "10 et 11 décembre 2026", n: "1 506 personnes, dont 1 420 inscrites sur les listes électorales", marge: "± 1,1 à 3,4 points selon le score", methode: "Questionnaire en ligne, méthode des quotas",
     u: "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf", hyps: [
     { nom: "Offre élargie (avec Natacha Polony et Teddy Riner)", r: [["lepen",30],["melenchon",17],["lisnard",14.5],["glucksmann",11.5],["philippe",6.5],["attal",3],["dupont",3],["zemmour",3],["retailleau",2.5],["villepin",2],["roussel",1.5],["tondelier",1.5],["polony",1.5],["riner",1.5],["arthaud",1]] },
     { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",31],["melenchon",18.5],["lisnard",18],["glucksmann",13],["philippe",9.5],["zemmour",3.5],["dupont",3],["roussel",2],["arthaud",1.5]] },
     { nom: "Avec François Hollande à la place de Raphaël Glucksmann", r: [["lepen",32],["melenchon",20],["lisnard",19.5],["philippe",10.5],["François Hollande",8],["dupont",3],["zemmour",3],["roussel",3],["arthaud",1]] },
     { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",38.5],["melenchon",19],["glucksmann",15.5],["philippe",15.5],["zemmour",4],["dupont",3.5],["roussel",3],["arthaud",1]] },
-    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",33],["lisnard",21],["melenchon",19],["glucksmann",17],["dupont",3.5],["zemmour",3],["roussel",2.5],["arthaud",1]] } ] },
-  { inst: "Odoxa", pour: "Public Sénat, la presse régionale et Le Nouvel Obs", terrain: "2 et 3 décembre 2026", n: "1 302 personnes, dont 1 202 inscrites sur les listes électorales", marge: "± 1,4 à 3,3 points selon le score", methode: "Questionnaire en ligne, méthode des quotas",
-    u: "https://www.publicsenat.fr/actualites/politique/sondage-exclusif-david-lisnard-donne-gagnant-au-second-tour-a-53-des-voix-contre-47-pour-marine-le-pen", hyps: [
-    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",30.5],["melenchon",19.5],["lisnard",17.5],["glucksmann",11.5],["philippe",9],["zemmour",3.5],["riner",3],["tondelier",2],["dupont",2],["roussel",1],["arthaud",0.5]] },
-    { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",37],["melenchon",21],["philippe",15.5],["glucksmann",13],["zemmour",5],["riner",3],["dupont",2],["tondelier",1.5],["roussel",1],["arthaud",1]] },
-    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",31.5],["melenchon",21],["lisnard",20],["glucksmann",14],["zemmour",4.5],["riner",3.5],["dupont",2],["tondelier",1.5],["roussel",1],["arthaud",1]] } ] },
-  { inst: "Ifop-Fiducial", pour: "LCI et Sud Radio", terrain: "7 au 9 décembre 2026", n: "2 020 personnes, dont 1 884 inscrites sur les listes électorales", marge: "± 0,4 à 2,8 points selon le score", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
-    u: "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf", hyps: [
-    { nom: "Offre élargie (avec Natacha Polony et Teddy Riner)", r: [["lepen",31],["melenchon",18],["lisnard",17],["glucksmann",10],["philippe",7],["attal",3],["zemmour",3],["roussel",2],["retailleau",2],["tondelier",1.5],["villepin",1.5],["dupont",1.5],["riner",1.5],["polony",1]] },
-    { nom: "Avec Attal, Lisnard, Philippe et Retailleau", r: [["lepen",32],["melenchon",18.5],["lisnard",18],["glucksmann",11],["philippe",7],["attal",3],["zemmour",3],["roussel",2],["villepin",2],["retailleau",2],["dupont",1],["arthaud",0.5]] },
-    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",32],["lisnard",19],["melenchon",18.5],["glucksmann",12],["philippe",9],["villepin",3],["zemmour",3],["roussel",2],["dupont",1],["arthaud",0.5]] },
-    { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",35],["melenchon",20],["philippe",17],["glucksmann",15.5],["zemmour",5],["roussel",3.5],["dupont",3],["arthaud",1]] },
-    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",32],["lisnard",23],["melenchon",21],["glucksmann",15],["zemmour",3.5],["roussel",3],["dupont",2],["arthaud",0.5]] } ] }
+    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",33],["lisnard",21],["melenchon",19],["glucksmann",17],["dupont",3.5],["zemmour",3],["roussel",2.5],["arthaud",1]] } ] }
 ];
-var POLLS_MAJ = "17 décembre 2026";
+var POLLS_MAJ = "18 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "17 déc.", k: "mesure", t: "À Florange, Raphaël Glucksmann veut porter la part de l’industrie de 10 à 12 % du PIB et réclame des mesures protectionnistes.", s: "AFP via L’essentiel", u: "https://www.lessentiel.lu/fr/story/francegrand-est-glucksmann-en-visite-chez-arcelormittal-a-deux-pas-du-luxembourg-103687377" },
+  { d: "17 déc.", k: "mesure", t: "En Guadeloupe, Jean-Luc Mélenchon présente un plan de 2,3 milliards d’euros sur cinq ans pour l’eau potable et l’assainissement.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6" },
+  { d: "17 déc.", k: "declare", t: "Soutiens : le mouvement L’Après appelle à voter Jean-Luc Mélenchon, le député centriste Charles de Courson se rallie à David Lisnard.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553" },
   { d: "16 déc.", k: "agenda", t: "La Cour de cassation refuse de transmettre les QPC de Marine Le Pen. Son pourvoi sera examiné le 4 mars, pour une décision environ quatre semaines plus tard.", s: "Public Sénat", u: "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite" },
   { d: "16 déc.", k: "mesure", t: "David Lisnard veut étendre la déchéance de nationalité à des délinquants récemment naturalisés. Marine Le Pen et Raphaël Glucksmann critiquent l’idée.", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur" },
-  { d: "16 déc.", k: "debat", t: "Code du travail : face au projet de David Lisnard, Édouard Philippe appelle, en Gironde, à « ne pas jeter le bébé avec l’eau du bain ».", s: "AFP via France 24", u: "https://www.france24.com/fr/info-en-continu/20261216-code-du-travail-%C3%A0-la-broyeuse-philippe-appelle-%C3%A0-ne-pas-jeter-le-b%C3%A9b%C3%A9-avec-l-eau-du-bain" },
-  { d: "16 déc.", k: "programme", t: "De retour en campagne à Toulouse, Teddy Riner propose un « pacte jeunesse industrie » : normes simplifiées et charges patronales réduites.", s: "AFP via Boursorama", u: "https://www.boursorama.com/bourse/actualites/teddy-riner-reprend-sa-campagne-a-toulouse-apres-15-jours-discrets-41ad49c0f5aabf51170833950968ad8d" },
-  { d: "15 déc.", k: "agenda", t: "Les partis ont été consultés au ministère de l’Intérieur sur les dates du scrutin : 18 avril et 2 mai, ou 11 et 25 avril. Emmanuel Macron tranchera.", s: "franceinfo", u: "https://www.franceinfo.fr/elections/direct-presidentielle-le-ministre-de-l-interieur-recoit-mardi-les-formations-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8329734.html" },
-  { d: "À venir", k: "agenda", t: "17 déc. : Mélenchon à Capesterre-Belle-Eau · 18 déc. : Bernard Cazeneuve doit officialiser son soutien à Glucksmann · 16 janv. : Le Pen à Vannes.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67" },
+  { d: "À venir", k: "agenda", t: "18 déc. : Bernard Cazeneuve officialise son soutien à Glucksmann · 18-19 déc. : Villepin en Martinique · 16 janv. : Le Pen à Vannes.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67" },
 ];
 
-var NEWS_MAJ = "17 décembre 2026";
+var NEWS_MAJ = "18 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1441,6 +1449,7 @@ var FETES = [
   { id: "casals", from: "12-29", to: "12-29", emo: "🎻", anim: ["rebond"], q: "#92400e", fete: "29 déc. 1876 : naissance de Pablo Casals", tip: "Il y a 150 ans naissait le grand violoncelliste catalan" },
   { id: "saint-exupery", from: "12-30", to: "12-30", emo: "🏜️", anim: ["rebond"], q: "#b45309", fete: "30 déc. 1935 : Saint-Exupéry perdu dans le désert", tip: "Son avion s’écrase dans le désert ; secouru par un Bédouin, il le racontera dans « Terre des hommes »" },
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
+  { id: "luna1", from: "01-02", to: "01-02", emo: "🚀", anim: ["rebond"], q: "#4338ca", fete: "2 janv. 1959 : Luna 1 s’envole vers la Lune", tip: "Première sonde à échapper à l’attraction terrestre, elle passe près de la Lune" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
   { id: "valentin", from: "02-14", to: "02-14", emo: "💌", fete: "Saint-Valentin" },
