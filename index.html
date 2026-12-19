@@ -1649,7 +1649,7 @@ body.playing .ticker { display: none; }
 </footer>
 
 <script>
-/* Données : candidats, sources et mesures. État au 18 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 19 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -1797,7 +1797,11 @@ var S = {
   ndNai: { s: "Europe 1 (« Objectif Élysée 2027 », retraites)", d: "15 déc. 2026", u: "https://europe1.fr/politique/en-direct-objectif-elysee-2027-nicolas-dupont-aignan-est-linvite-de-laurence-ferrari-ce-mardi-1258793" },
   glFlo: { s: "AFP via L’essentiel (déplacement à Florange sur l’industrie)", d: "17 déc. 2026", u: "https://www.lessentiel.lu/fr/story/francegrand-est-glucksmann-en-visite-chez-arcelormittal-a-deux-pas-du-luxembourg-103687377" },
   glFlo2: { s: "Ouest-France (déplacement à Florange, aides publiques)", d: "17 déc. 2026", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553" },
-  melEau: { s: "Ouest-France (plan pour l’eau présenté en Guadeloupe)", d: "17 déc. 2026", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6" }
+  melEau: { s: "Ouest-France (plan pour l’eau présenté en Guadeloupe)", d: "17 déc. 2026", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6" },
+  viRci: { s: "RCI Martinique (déplacement en Martinique)", d: "18 déc. 2026", u: "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer" },
+  viAnt: { s: "Antilla Martinique (propositions pour les outre-mer)", d: "18 déc. 2026", u: "https://antilla-martinique.com/dominique-de-villepin-veut-replacer-les-outre-mer-au-coeur-de-letat/" },
+  atKie: { s: "AFP via Boursorama (déplacement à Kiev)", d: "18 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-le-souhait-de-poutine-est-que-le-pen-soit-elue-selon-attal-37ce420e05e219fee26b1381fe4ff48c" },
+  atArm: { s: "Armees.com (entretien à BFMTV depuis Kiev)", d: "18 déc. 2026", u: "https://armees.com/gabriel-attal-livre-blanc-defense-2027-ukraine-drones/" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -2887,7 +2891,12 @@ var RAW = [
   ["dupont","Retraites","Placer 10 000 euros à chaque naissance dans un fonds public de capitalisation, bloqués jusqu’à 60 ans.","ndNai"],
   ["glucksmann","Économie","Porter la part de l’industrie de 10 à 12 % du PIB.","glFlo"],
   ["glucksmann","Économie","Réserver les aides publiques aux entreprises qui s’engagent sur l’emploi et l’investissement en France.","glFlo2"],
-  ["melenchon","Santé","Consacrer 2,3 milliards d’euros en cinq ans à l’eau potable et à l’assainissement en Guadeloupe, et annuler des dettes d’usagers.","melEau"]
+  ["melenchon","Santé","Consacrer 2,3 milliards d’euros en cinq ans à l’eau potable et à l’assainissement en Guadeloupe, et annuler des dettes d’usagers.","melEau"],
+  ["villepin","Institutions","Rattacher les outre-mer à l’Élysée, avec un secrétariat général dédié et un conseil réuni chaque mois.","viRci"],
+  ["villepin","Sécurité","Nommer trois préfets maritimes en outre-mer, à Fort-de-France, Saint-Denis de La Réunion et Papeete.","viRci"],
+  ["villepin","Transports","Créer un tarif résident pour les billets d’avion entre la Martinique et l’Hexagone.","viRci"],
+  ["villepin","Économie","Faire voter une loi-programme de développement des outre-mer sur quinze ans.","viAnt"],
+  ["attal","Défense","Rédiger un nouveau livre blanc de la défense en 2027 et réexaminer les programmes militaires.","atArm"]
 ];
 
 
@@ -2913,7 +2922,7 @@ var SHARED = [
   [["attal","glucksmann"],"Numérique","Interdire les réseaux sociaux aux moins de 15 ans.",{attal:"atMv",glucksmann:"glActe"},0],
   [["glucksmann","tondelier","villepin"],"Institutions","Ouvrir le droit de vote à 16 ans.",{glucksmann:"glActe",tondelier:"toMv",villepin:"viLcp"},0],
   [["glucksmann","tondelier","melenchon"],"Agriculture","Instaurer des prix planchers pour garantir le revenu des agriculteurs.",{glucksmann:"glActe",tondelier:"toMv",melenchon:"melB3"},0],
-  [["glucksmann","tondelier"],"International","Utiliser les avoirs russes gelés en Europe au profit de l’Ukraine.",{glucksmann:"glWiki",tondelier:"toProg"},0],
+  [["glucksmann","tondelier","attal"],"International","Utiliser les avoirs russes gelés en Europe au profit de l’Ukraine.",{glucksmann:"glWiki",tondelier:"toProg",attal:"atKie"},0],
   [["glucksmann","tondelier"],"Sécurité","Recréer une police de proximité.",{glucksmann:"glActe",tondelier:"toProg"},0],
   [["glucksmann","tondelier","melenchon"],"Social","Expérimenter une Sécurité sociale de l’alimentation.",{glucksmann:"glActe",tondelier:"toMv",melenchon:"melS1"},0],
   [["glucksmann","roussel","tondelier"],"International","Porter l’aide publique au développement à 0,7 % de la richesse nationale.",{glucksmann:"glActe",roussel:"roJh",tondelier:"toMv"},0],
@@ -3043,15 +3052,15 @@ var POLLS_MAJ = "18 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
-  { d: "17 déc.", k: "mesure", t: "À Florange, Raphaël Glucksmann veut porter la part de l’industrie de 10 à 12 % du PIB et réclame des mesures protectionnistes.", s: "AFP via L’essentiel", u: "https://www.lessentiel.lu/fr/story/francegrand-est-glucksmann-en-visite-chez-arcelormittal-a-deux-pas-du-luxembourg-103687377" },
-  { d: "17 déc.", k: "mesure", t: "En Guadeloupe, Jean-Luc Mélenchon présente un plan de 2,3 milliards d’euros sur cinq ans pour l’eau potable et l’assainissement.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6" },
-  { d: "17 déc.", k: "declare", t: "Soutiens : le mouvement L’Après appelle à voter Jean-Luc Mélenchon, le député centriste Charles de Courson se rallie à David Lisnard.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553" },
-  { d: "16 déc.", k: "agenda", t: "La Cour de cassation refuse de transmettre les QPC de Marine Le Pen. Son pourvoi sera examiné le 4 mars, pour une décision environ quatre semaines plus tard.", s: "Public Sénat", u: "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite" },
-  { d: "16 déc.", k: "mesure", t: "David Lisnard veut étendre la déchéance de nationalité à des délinquants récemment naturalisés. Marine Le Pen et Raphaël Glucksmann critiquent l’idée.", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur" },
-  { d: "À venir", k: "agenda", t: "18 déc. : Bernard Cazeneuve officialise son soutien à Glucksmann · 18-19 déc. : Villepin en Martinique · 16 janv. : Le Pen à Vannes.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67" },
+  { d: "18 déc.", k: "declare", t: "Bernard Cazeneuve, qui envisageait de se présenter, soutient Raphaël Glucksmann et l’appelle à « un large rassemblement ».", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de" },
+  { d: "18 déc.", k: "agenda", t: "En Alsace, Marine Le Pen ne voit « aucune raison pour l’instant » de retirer son pourvoi en cassation, qui sera examiné le 4 mars.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation-87a55a48ba2b7ae53c2d73d80873c355" },
+  { d: "18 déc.", k: "mesure", t: "À Kiev, Gabriel Attal se dit favorable à la saisie des avoirs russes gelés et veut « amplifier » le soutien à l’Ukraine s’il est élu.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-le-souhait-de-poutine-est-que-le-pen-soit-elue-selon-attal-37ce420e05e219fee26b1381fe4ff48c" },
+  { d: "18 déc.", k: "insolite", t: "Repas de Noël : jeu des 7 familles chez Mélenchon, « À table » chez Philippe, bingo chez Glucksmann, jeu vidéo « Noël du futur » chez Attal.", s: "LCP", u: "https://lcp.fr/actualites/attal-philippe-glucksmann-melenchon-comment-ils-veulent-faire-parler-d-eux-aux-repas-de" },
+  { d: "18 déc.", k: "agenda", t: "Procurations : un décret fixe une date limite. La demande devra être faite au plus tard le vendredi à minuit avant chaque tour.", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-le-depot-d-une-procuration-desormais-soumis-a-une-date-limite-447100" },
+  { d: "À venir", k: "agenda", t: "21 déc. : Philippe à Colmar · 9 janv. : Mélenchon près de Montpellier · 16 janv. : Le Pen à Vannes.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" },
 ];
 
-var NEWS_MAJ = "18 décembre 2026";
+var NEWS_MAJ = "19 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -3101,6 +3110,7 @@ var FETES = [
   { id: "saint-exupery", from: "12-30", to: "12-30", emo: "🏜️", anim: ["rebond"], q: "#b45309", fete: "30 déc. 1935 : Saint-Exupéry perdu dans le désert", tip: "Son avion s’écrase dans le désert ; secouru par un Bédouin, il le racontera dans « Terre des hommes »" },
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
   { id: "luna1", from: "01-02", to: "01-02", emo: "🚀", anim: ["rebond"], q: "#4338ca", fete: "2 janv. 1959 : Luna 1 s’envole vers la Lune", tip: "Première sonde à échapper à l’attraction terrestre, elle passe près de la Lune" },
+  { id: "tolkien", from: "01-03", to: "01-03", emo: "🗺️", anim: ["rebond"], q: "#166534", fete: "3 janv. 1892 : naissance de J. R. R. Tolkien", tip: "Écrivain et philologue britannique, auteur du « Seigneur des anneaux »" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
   { id: "valentin", from: "02-14", to: "02-14", emo: "💌", fete: "Saint-Valentin" },
@@ -4242,7 +4252,12 @@ var EXPL = {
   "Placer 10 000 euros à chaque naissance dans un fonds public de capitalisation, bloqués jusqu’à 60 ans.": "La capitalisation consiste à placer de l’argent pour qu’il rapporte. La somme servirait à compléter la retraite. Aujourd’hui, le système repose surtout sur la répartition : les cotisations des actifs paient les pensions du moment.",
   "Porter la part de l’industrie de 10 à 12 % du PIB.": "Le PIB mesure la richesse produite en un an dans le pays. L’industrie y pèse aujourd’hui environ 10 %, une part plus faible qu’en Allemagne ou en Italie. L’objectif suppose d’ouvrir ou d’agrandir des usines.",
   "Réserver les aides publiques aux entreprises qui s’engagent sur l’emploi et l’investissement en France.": "Ces aides prennent la forme de subventions, de crédits d’impôt ou d’allègements de cotisations. Aujourd’hui, certaines subventions prévoient déjà des contreparties, mais les allègements généraux de cotisations s’appliquent sans engagement sur l’emploi.",
-  "Consacrer 2,3 milliards d’euros en cinq ans à l’eau potable et à l’assainissement en Guadeloupe, et annuler des dettes d’usagers.": "L’argent servirait à réparer les réseaux ; les dettes annulées seraient celles liées aux anciens opérateurs ou à des services non rendus. Aujourd’hui, des canalisations vétustes fuient et de nombreux habitants subissent des coupures d’eau tournantes."
+  "Consacrer 2,3 milliards d’euros en cinq ans à l’eau potable et à l’assainissement en Guadeloupe, et annuler des dettes d’usagers.": "L’argent servirait à réparer les réseaux ; les dettes annulées seraient celles liées aux anciens opérateurs ou à des services non rendus. Aujourd’hui, des canalisations vétustes fuient et de nombreux habitants subissent des coupures d’eau tournantes.",
+  "Rattacher les outre-mer à l’Élysée, avec un secrétariat général dédié et un conseil réuni chaque mois.": "Un secrétariat général aux outre-mer serait placé auprès du président de la République et un conseil se réunirait chaque mois (santé, transports, emploi…). Aujourd’hui, cette politique est pilotée par un ministère, au sein du gouvernement.",
+  "Nommer trois préfets maritimes en outre-mer, à Fort-de-France, Saint-Denis de La Réunion et Papeete.": "Un préfet maritime coordonne l’action de l’État en mer : sauvetage, pollution, lutte contre les trafics. Il en existe trois dans l’Hexagone (Brest, Cherbourg, Toulon). Aujourd’hui, en outre-mer, ce rôle revient au représentant de l’État dans le territoire.",
+  "Créer un tarif résident pour les billets d’avion entre la Martinique et l’Hexagone.": "Les habitants de la Martinique paieraient un prix réduit pour voyager vers l’Hexagone, comme les résidents corses sur certaines lignes. Aujourd’hui, l’aide à la continuité territoriale ne prend en charge qu’une partie du billet, sous conditions de ressources.",
+  "Faire voter une loi-programme de développement des outre-mer sur quinze ans.": "Une loi fixerait pour quinze ans les priorités de l’État dans les outre-mer, avec des avantages fiscaux et des exonérations de charges pour la production locale. Aujourd’hui, les moyens sont votés chaque année dans le budget.",
+  "Rédiger un nouveau livre blanc de la défense en 2027 et réexaminer les programmes militaires.": "Un livre blanc fixe la stratégie de défense du pays pour plusieurs années. Le dernier date de 2013 ; depuis, l’État a publié des « revues stratégiques ». Les programmes d’armement seraient revus à cette occasion, avec une place accrue pour les drones et l’IA."
 };
 
 /* « Et la Constitution ? » : mesures qui demandent de réviser la Constitution, ou qui s'y heurtent en l'état.
@@ -5406,7 +5421,12 @@ var EST = {
   "Supprimer les péages et taxer les camions étrangers pour financer l’entretien des autoroutes.": ["nc", null, "Perte de recettes de péage et conditions de fin des concessions à mettre en regard de la taxe, dont le taux n’est pas précisé."],
   "Placer 10 000 euros à chaque naissance dans un fonds public de capitalisation, bloqués jusqu’à 60 ans.": ["cout", 3, "10 000 euros pour environ 650 000 naissances par an, soit un peu plus de 6 milliards d’euros par an."],
   "Porter la part de l’industrie de 10 à 12 % du PIB.": ["nc", null, "Objectif économique général : les moyens publics pour l’atteindre ne sont pas précisés."],
-  "Réserver les aides publiques aux entreprises qui s’engagent sur l’emploi et l’investissement en France.": ["nc", null, "Économie possible sur les aides non accordées, selon les critères et les aides concernées, non précisés."]
+  "Réserver les aides publiques aux entreprises qui s’engagent sur l’emploi et l’investissement en France.": ["nc", null, "Économie possible sur les aides non accordées, selon les critères et les aides concernées, non précisés."],
+  "Rattacher les outre-mer à l’Élysée, avec un secrétariat général dédié et un conseil réuni chaque mois.": ["cout", 0, "Structure administrative de taille limitée, en partie par redéploiement de services existants."],
+  "Nommer trois préfets maritimes en outre-mer, à Fort-de-France, Saint-Denis de La Réunion et Papeete.": ["cout", 0, "Création de trois postes et de leurs services, sans nouveaux moyens navals annoncés."],
+  "Créer un tarif résident pour les billets d’avion entre la Martinique et l’Hexagone.": ["nc", null, "Niveau du tarif, nombre de voyages aidés et mode de compensation des compagnies non précisés."],
+  "Faire voter une loi-programme de développement des outre-mer sur quinze ans.": ["nc", null, "Montants, avantages fiscaux et exonérations non précisés."],
+  "Rédiger un nouveau livre blanc de la défense en 2027 et réexaminer les programmes militaires.": ["nc", null, "Travail de planification ; l’effet budgétaire dépend des programmes revus, non précisés."]
 };
 
 </script>

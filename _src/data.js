@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 18 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 19 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -146,7 +146,11 @@ var S = {
   ndNai: { s: "Europe 1 (« Objectif Élysée 2027 », retraites)", d: "15 déc. 2026", u: "https://europe1.fr/politique/en-direct-objectif-elysee-2027-nicolas-dupont-aignan-est-linvite-de-laurence-ferrari-ce-mardi-1258793" },
   glFlo: { s: "AFP via L’essentiel (déplacement à Florange sur l’industrie)", d: "17 déc. 2026", u: "https://www.lessentiel.lu/fr/story/francegrand-est-glucksmann-en-visite-chez-arcelormittal-a-deux-pas-du-luxembourg-103687377" },
   glFlo2: { s: "Ouest-France (déplacement à Florange, aides publiques)", d: "17 déc. 2026", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553" },
-  melEau: { s: "Ouest-France (plan pour l’eau présenté en Guadeloupe)", d: "17 déc. 2026", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6" }
+  melEau: { s: "Ouest-France (plan pour l’eau présenté en Guadeloupe)", d: "17 déc. 2026", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6" },
+  viRci: { s: "RCI Martinique (déplacement en Martinique)", d: "18 déc. 2026", u: "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer" },
+  viAnt: { s: "Antilla Martinique (propositions pour les outre-mer)", d: "18 déc. 2026", u: "https://antilla-martinique.com/dominique-de-villepin-veut-replacer-les-outre-mer-au-coeur-de-letat/" },
+  atKie: { s: "AFP via Boursorama (déplacement à Kiev)", d: "18 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-le-souhait-de-poutine-est-que-le-pen-soit-elue-selon-attal-37ce420e05e219fee26b1381fe4ff48c" },
+  atArm: { s: "Armees.com (entretien à BFMTV depuis Kiev)", d: "18 déc. 2026", u: "https://armees.com/gabriel-attal-livre-blanc-defense-2027-ukraine-drones/" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -1236,7 +1240,12 @@ var RAW = [
   ["dupont","Retraites","Placer 10 000 euros à chaque naissance dans un fonds public de capitalisation, bloqués jusqu’à 60 ans.","ndNai"],
   ["glucksmann","Économie","Porter la part de l’industrie de 10 à 12 % du PIB.","glFlo"],
   ["glucksmann","Économie","Réserver les aides publiques aux entreprises qui s’engagent sur l’emploi et l’investissement en France.","glFlo2"],
-  ["melenchon","Santé","Consacrer 2,3 milliards d’euros en cinq ans à l’eau potable et à l’assainissement en Guadeloupe, et annuler des dettes d’usagers.","melEau"]
+  ["melenchon","Santé","Consacrer 2,3 milliards d’euros en cinq ans à l’eau potable et à l’assainissement en Guadeloupe, et annuler des dettes d’usagers.","melEau"],
+  ["villepin","Institutions","Rattacher les outre-mer à l’Élysée, avec un secrétariat général dédié et un conseil réuni chaque mois.","viRci"],
+  ["villepin","Sécurité","Nommer trois préfets maritimes en outre-mer, à Fort-de-France, Saint-Denis de La Réunion et Papeete.","viRci"],
+  ["villepin","Transports","Créer un tarif résident pour les billets d’avion entre la Martinique et l’Hexagone.","viRci"],
+  ["villepin","Économie","Faire voter une loi-programme de développement des outre-mer sur quinze ans.","viAnt"],
+  ["attal","Défense","Rédiger un nouveau livre blanc de la défense en 2027 et réexaminer les programmes militaires.","atArm"]
 ];
 
 
@@ -1262,7 +1271,7 @@ var SHARED = [
   [["attal","glucksmann"],"Numérique","Interdire les réseaux sociaux aux moins de 15 ans.",{attal:"atMv",glucksmann:"glActe"},0],
   [["glucksmann","tondelier","villepin"],"Institutions","Ouvrir le droit de vote à 16 ans.",{glucksmann:"glActe",tondelier:"toMv",villepin:"viLcp"},0],
   [["glucksmann","tondelier","melenchon"],"Agriculture","Instaurer des prix planchers pour garantir le revenu des agriculteurs.",{glucksmann:"glActe",tondelier:"toMv",melenchon:"melB3"},0],
-  [["glucksmann","tondelier"],"International","Utiliser les avoirs russes gelés en Europe au profit de l’Ukraine.",{glucksmann:"glWiki",tondelier:"toProg"},0],
+  [["glucksmann","tondelier","attal"],"International","Utiliser les avoirs russes gelés en Europe au profit de l’Ukraine.",{glucksmann:"glWiki",tondelier:"toProg",attal:"atKie"},0],
   [["glucksmann","tondelier"],"Sécurité","Recréer une police de proximité.",{glucksmann:"glActe",tondelier:"toProg"},0],
   [["glucksmann","tondelier","melenchon"],"Social","Expérimenter une Sécurité sociale de l’alimentation.",{glucksmann:"glActe",tondelier:"toMv",melenchon:"melS1"},0],
   [["glucksmann","roussel","tondelier"],"International","Porter l’aide publique au développement à 0,7 % de la richesse nationale.",{glucksmann:"glActe",roussel:"roJh",tondelier:"toMv"},0],
@@ -1392,15 +1401,15 @@ var POLLS_MAJ = "18 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
-  { d: "17 déc.", k: "mesure", t: "À Florange, Raphaël Glucksmann veut porter la part de l’industrie de 10 à 12 % du PIB et réclame des mesures protectionnistes.", s: "AFP via L’essentiel", u: "https://www.lessentiel.lu/fr/story/francegrand-est-glucksmann-en-visite-chez-arcelormittal-a-deux-pas-du-luxembourg-103687377" },
-  { d: "17 déc.", k: "mesure", t: "En Guadeloupe, Jean-Luc Mélenchon présente un plan de 2,3 milliards d’euros sur cinq ans pour l’eau potable et l’assainissement.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6" },
-  { d: "17 déc.", k: "declare", t: "Soutiens : le mouvement L’Après appelle à voter Jean-Luc Mélenchon, le député centriste Charles de Courson se rallie à David Lisnard.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-le-mouvement-lapres-fonde-par-des-personnalites-exclues-de-lfi-appelle-a-voter-pour-jean-luc-melenchon-be9587b9-fc3c-42a0-9603-fa14c9904553" },
-  { d: "16 déc.", k: "agenda", t: "La Cour de cassation refuse de transmettre les QPC de Marine Le Pen. Son pourvoi sera examiné le 4 mars, pour une décision environ quatre semaines plus tard.", s: "Public Sénat", u: "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite" },
-  { d: "16 déc.", k: "mesure", t: "David Lisnard veut étendre la déchéance de nationalité à des délinquants récemment naturalisés. Marine Le Pen et Raphaël Glucksmann critiquent l’idée.", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur" },
-  { d: "À venir", k: "agenda", t: "18 déc. : Bernard Cazeneuve officialise son soutien à Glucksmann · 18-19 déc. : Villepin en Martinique · 16 janv. : Le Pen à Vannes.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-ma-candidature-nest-pas-dactualite-bernard-cazeneuve-officialisera-son-soutien-a-raphael-glucksmann-vendredi-9d193990-f96f-11f1-bc35-f5b0b2963f67" },
+  { d: "18 déc.", k: "declare", t: "Bernard Cazeneuve, qui envisageait de se présenter, soutient Raphaël Glucksmann et l’appelle à « un large rassemblement ».", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de" },
+  { d: "18 déc.", k: "agenda", t: "En Alsace, Marine Le Pen ne voit « aucune raison pour l’instant » de retirer son pourvoi en cassation, qui sera examiné le 4 mars.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation-87a55a48ba2b7ae53c2d73d80873c355" },
+  { d: "18 déc.", k: "mesure", t: "À Kiev, Gabriel Attal se dit favorable à la saisie des avoirs russes gelés et veut « amplifier » le soutien à l’Ukraine s’il est élu.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-le-souhait-de-poutine-est-que-le-pen-soit-elue-selon-attal-37ce420e05e219fee26b1381fe4ff48c" },
+  { d: "18 déc.", k: "insolite", t: "Repas de Noël : jeu des 7 familles chez Mélenchon, « À table » chez Philippe, bingo chez Glucksmann, jeu vidéo « Noël du futur » chez Attal.", s: "LCP", u: "https://lcp.fr/actualites/attal-philippe-glucksmann-melenchon-comment-ils-veulent-faire-parler-d-eux-aux-repas-de" },
+  { d: "18 déc.", k: "agenda", t: "Procurations : un décret fixe une date limite. La demande devra être faite au plus tard le vendredi à minuit avant chaque tour.", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-le-depot-d-une-procuration-desormais-soumis-a-une-date-limite-447100" },
+  { d: "À venir", k: "agenda", t: "21 déc. : Philippe à Colmar · 9 janv. : Mélenchon près de Montpellier · 16 janv. : Le Pen à Vannes.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" },
 ];
 
-var NEWS_MAJ = "18 décembre 2026";
+var NEWS_MAJ = "19 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1450,6 +1459,7 @@ var FETES = [
   { id: "saint-exupery", from: "12-30", to: "12-30", emo: "🏜️", anim: ["rebond"], q: "#b45309", fete: "30 déc. 1935 : Saint-Exupéry perdu dans le désert", tip: "Son avion s’écrase dans le désert ; secouru par un Bédouin, il le racontera dans « Terre des hommes »" },
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
   { id: "luna1", from: "01-02", to: "01-02", emo: "🚀", anim: ["rebond"], q: "#4338ca", fete: "2 janv. 1959 : Luna 1 s’envole vers la Lune", tip: "Première sonde à échapper à l’attraction terrestre, elle passe près de la Lune" },
+  { id: "tolkien", from: "01-03", to: "01-03", emo: "🗺️", anim: ["rebond"], q: "#166534", fete: "3 janv. 1892 : naissance de J. R. R. Tolkien", tip: "Écrivain et philologue britannique, auteur du « Seigneur des anneaux »" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
   { id: "valentin", from: "02-14", to: "02-14", emo: "💌", fete: "Saint-Valentin" },
