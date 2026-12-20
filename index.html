@@ -1649,7 +1649,7 @@ body.playing .ticker { display: none; }
 </footer>
 
 <script>
-/* Données : candidats, sources et mesures. État au 19 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 20 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -1801,7 +1801,9 @@ var S = {
   viRci: { s: "RCI Martinique (déplacement en Martinique)", d: "18 déc. 2026", u: "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer" },
   viAnt: { s: "Antilla Martinique (propositions pour les outre-mer)", d: "18 déc. 2026", u: "https://antilla-martinique.com/dominique-de-villepin-veut-replacer-les-outre-mer-au-coeur-de-letat/" },
   atKie: { s: "AFP via Boursorama (déplacement à Kiev)", d: "18 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-le-souhait-de-poutine-est-que-le-pen-soit-elue-selon-attal-37ce420e05e219fee26b1381fe4ff48c" },
-  atArm: { s: "Armees.com (entretien à BFMTV depuis Kiev)", d: "18 déc. 2026", u: "https://armees.com/gabriel-attal-livre-blanc-defense-2027-ukraine-drones/" }
+  atArm: { s: "Armees.com (entretien à BFMTV depuis Kiev)", d: "18 déc. 2026", u: "https://armees.com/gabriel-attal-livre-blanc-defense-2027-ukraine-drones/" },
+  phNord: { s: "AFP via La Gazette France (déplacement dans le Nord)", d: "19 déc. 2026", u: "https://www.lagazettefrance.fr/article/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table" },
+  liAfp10: { s: "AFP via La Gazette France (« L’Heure de vérité », France 2)", d: "10 déc. 2026", u: "https://www.lagazettefrance.fr/article/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -2784,7 +2786,6 @@ var RAW = [
   ["lisnard","Justice","Supprimer les réductions de peine automatiques.","liProg"],
   ["lisnard","Sécurité","Permettre aux communes volontaires d’armer leur police municipale.","liProg"],
   ["lisnard","Sécurité","Créer des cellules locales anti-stups placées sous l’autorité du préfet.","liProg"],
-  ["lisnard","Europe","En finir avec les surtranspositions françaises des règles européennes.","liProg"],
   ["lisnard","Santé","Ouvrir une maison de santé pluridisciplinaire dans chaque canton.","liProg"],
   ["lisnard","Santé","Garantir la liberté d’installation des médecins avec un conventionnement différencié selon les zones.","liProg"],
   ["lisnard","Économie","Faire 80 milliards d’euros d’économies dès la première année pour augmenter les salaires nets.","liEu1"],
@@ -2896,7 +2897,10 @@ var RAW = [
   ["villepin","Sécurité","Nommer trois préfets maritimes en outre-mer, à Fort-de-France, Saint-Denis de La Réunion et Papeete.","viRci"],
   ["villepin","Transports","Créer un tarif résident pour les billets d’avion entre la Martinique et l’Hexagone.","viRci"],
   ["villepin","Économie","Faire voter une loi-programme de développement des outre-mer sur quinze ans.","viAnt"],
-  ["attal","Défense","Rédiger un nouveau livre blanc de la défense en 2027 et réexaminer les programmes militaires.","atArm"]
+  ["attal","Défense","Rédiger un nouveau livre blanc de la défense en 2027 et réexaminer les programmes militaires.","atArm"],
+  ["philippe","Économie","Supprimer le code des marchés publics quand l’Union européenne aura adopté son règlement sur le sujet.","phNord"],
+  ["lisnard","Santé","Laisser chaque assuré choisir entre la Sécurité sociale et un assureur privé dès le premier euro.","liAfp10"],
+  ["lisnard","Éducation","Verser aux écoles un « crédit éducation » par enfant inscrit, plus élevé pour les enfants de milieux pauvres.","liAfp10"]
 ];
 
 
@@ -2950,7 +2954,8 @@ var SHARED = [
   [["arthaud","kazib"],"Travail","Interdire les licenciements.",{arthaud:"arLo",kazib:"kaSite"},0],
   [["arthaud","kazib"],"Fiscalité","Supprimer la TVA.",{arthaud:"arLo",kazib:"kaSite"},0],
   [["attal","lisnard"],"Éducation","Créer un certificat de fin de primaire obligatoire pour entrer au collège.",{attal:"atSite",lisnard:"liProg"},0],
-  [["ruffin","melenchon"],"Justice","Supprimer la convention judiciaire d’intérêt public, qui permet aux entreprises de négocier leur sanction.",{ruffin:"ruSite",melenchon:"melE2"},0]
+  [["ruffin","melenchon"],"Justice","Supprimer la convention judiciaire d’intérêt public, qui permet aux entreprises de négocier leur sanction.",{ruffin:"ruSite",melenchon:"melE2"},0],
+  [["lisnard","philippe"],"Europe","En finir avec les surtranspositions françaises des règles européennes.",{lisnard:"liProg",philippe:"phNord"},0]
 ];
 
 /* Mode « Casier & polémiques » : faits judiciaires et polémiques publiques, formulés de façon neutre, avec leur statut exact à la date de mise à jour. Une procédure en cours n'est pas une condamnation. */
@@ -3052,15 +3057,15 @@ var POLLS_MAJ = "18 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "19 déc.", k: "mesure", t: "Dans le Nord, Édouard Philippe veut supprimer le code des marchés publics une fois adopté le règlement européen en préparation.", s: "AFP via La Gazette France", u: "https://www.lagazettefrance.fr/article/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table" },
   { d: "18 déc.", k: "declare", t: "Bernard Cazeneuve, qui envisageait de se présenter, soutient Raphaël Glucksmann et l’appelle à « un large rassemblement ».", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de" },
   { d: "18 déc.", k: "agenda", t: "En Alsace, Marine Le Pen ne voit « aucune raison pour l’instant » de retirer son pourvoi en cassation, qui sera examiné le 4 mars.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation-87a55a48ba2b7ae53c2d73d80873c355" },
   { d: "18 déc.", k: "mesure", t: "À Kiev, Gabriel Attal se dit favorable à la saisie des avoirs russes gelés et veut « amplifier » le soutien à l’Ukraine s’il est élu.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-le-souhait-de-poutine-est-que-le-pen-soit-elue-selon-attal-37ce420e05e219fee26b1381fe4ff48c" },
-  { d: "18 déc.", k: "insolite", t: "Repas de Noël : jeu des 7 familles chez Mélenchon, « À table » chez Philippe, bingo chez Glucksmann, jeu vidéo « Noël du futur » chez Attal.", s: "LCP", u: "https://lcp.fr/actualites/attal-philippe-glucksmann-melenchon-comment-ils-veulent-faire-parler-d-eux-aux-repas-de" },
-  { d: "18 déc.", k: "agenda", t: "Procurations : un décret fixe une date limite. La demande devra être faite au plus tard le vendredi à minuit avant chaque tour.", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-le-depot-d-une-procuration-desormais-soumis-a-une-date-limite-447100" },
-  { d: "À venir", k: "agenda", t: "21 déc. : Philippe à Colmar · 9 janv. : Mélenchon près de Montpellier · 16 janv. : Le Pen à Vannes.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" },
+  { d: "17 déc.", k: "declare", t: "Bruno Retailleau poursuit sa campagne mais n’exclut pas de renoncer au profit d’une candidature unique. Décision fin janvier ou début février.", s: "Entrevue", u: "https://entrevue.fr/politique/presidentielle-2027/presidentielle-bruno-retailleau-envisage-un-retrait-et-fixe-lecheance-a-fin/" },
+  { d: "À venir", k: "agenda", t: "21 déc. : Philippe à Colmar · 23 déc. : Retailleau à Colmar · 9 janv. : Mélenchon près de Montpellier.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
 ];
 
-var NEWS_MAJ = "19 décembre 2026";
+var NEWS_MAJ = "20 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -3111,6 +3116,7 @@ var FETES = [
   { id: "nouvel-an", from: "12-31", to: "01-01", emo: "🥂", fete: "🎆 Bonne année 2027", tip: "Bonne année !" },
   { id: "luna1", from: "01-02", to: "01-02", emo: "🚀", anim: ["rebond"], q: "#4338ca", fete: "2 janv. 1959 : Luna 1 s’envole vers la Lune", tip: "Première sonde à échapper à l’attraction terrestre, elle passe près de la Lune" },
   { id: "tolkien", from: "01-03", to: "01-03", emo: "🗺️", anim: ["rebond"], q: "#166534", fete: "3 janv. 1892 : naissance de J. R. R. Tolkien", tip: "Écrivain et philologue britannique, auteur du « Seigneur des anneaux »" },
+  { id: "braille", from: "01-04", to: "01-04", emo: "👆", anim: ["rebond"], q: "#6d28d9", fete: "4 janvier : journée mondiale du braille", tip: "Louis Braille, inventeur de l’alphabet tactile, est né le 4 janvier 1809" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
   { id: "valentin", from: "02-14", to: "02-14", emo: "💌", fete: "Saint-Valentin" },
@@ -4257,7 +4263,10 @@ var EXPL = {
   "Nommer trois préfets maritimes en outre-mer, à Fort-de-France, Saint-Denis de La Réunion et Papeete.": "Un préfet maritime coordonne l’action de l’État en mer : sauvetage, pollution, lutte contre les trafics. Il en existe trois dans l’Hexagone (Brest, Cherbourg, Toulon). Aujourd’hui, en outre-mer, ce rôle revient au représentant de l’État dans le territoire.",
   "Créer un tarif résident pour les billets d’avion entre la Martinique et l’Hexagone.": "Les habitants de la Martinique paieraient un prix réduit pour voyager vers l’Hexagone, comme les résidents corses sur certaines lignes. Aujourd’hui, l’aide à la continuité territoriale ne prend en charge qu’une partie du billet, sous conditions de ressources.",
   "Faire voter une loi-programme de développement des outre-mer sur quinze ans.": "Une loi fixerait pour quinze ans les priorités de l’État dans les outre-mer, avec des avantages fiscaux et des exonérations de charges pour la production locale. Aujourd’hui, les moyens sont votés chaque année dans le budget.",
-  "Rédiger un nouveau livre blanc de la défense en 2027 et réexaminer les programmes militaires.": "Un livre blanc fixe la stratégie de défense du pays pour plusieurs années. Le dernier date de 2013 ; depuis, l’État a publié des « revues stratégiques ». Les programmes d’armement seraient revus à cette occasion, avec une place accrue pour les drones et l’IA."
+  "Rédiger un nouveau livre blanc de la défense en 2027 et réexaminer les programmes militaires.": "Un livre blanc fixe la stratégie de défense du pays pour plusieurs années. Le dernier date de 2013 ; depuis, l’État a publié des « revues stratégiques ». Les programmes d’armement seraient revus à cette occasion, avec une place accrue pour les drones et l’IA.",
+  "Supprimer le code des marchés publics quand l’Union européenne aura adopté son règlement sur le sujet.": "Ce code, devenu « code de la commande publique », fixe les règles d’achat de l’État et des collectivités. La Commission européenne a proposé en septembre 2026 un règlement qui s’appliquerait directement dans toute l’Union ; il est encore en discussion.",
+  "Laisser chaque assuré choisir entre la Sécurité sociale et un assureur privé dès le premier euro.": "Chacun pourrait garder l’Assurance maladie publique, avec une complémentaire, ou confier toute sa couverture santé à un assureur privé. Aujourd’hui, l’affiliation à la Sécurité sociale est obligatoire ; les mutuelles et assureurs privés ne font que la compléter.",
+  "Verser aux écoles un « crédit éducation » par enfant inscrit, plus élevé pour les enfants de milieux pauvres.": "L’État verserait à l’école une somme pour chaque élève, dans l’établissement choisi par les parents. Aujourd’hui, l’État finance surtout l’école en payant directement les enseignants, dans le public comme dans le privé sous contrat."
 };
 
 /* « Et la Constitution ? » : mesures qui demandent de réviser la Constitution, ou qui s'y heurtent en l'état.
@@ -5426,7 +5435,10 @@ var EST = {
   "Nommer trois préfets maritimes en outre-mer, à Fort-de-France, Saint-Denis de La Réunion et Papeete.": ["cout", 0, "Création de trois postes et de leurs services, sans nouveaux moyens navals annoncés."],
   "Créer un tarif résident pour les billets d’avion entre la Martinique et l’Hexagone.": ["nc", null, "Niveau du tarif, nombre de voyages aidés et mode de compensation des compagnies non précisés."],
   "Faire voter une loi-programme de développement des outre-mer sur quinze ans.": ["nc", null, "Montants, avantages fiscaux et exonérations non précisés."],
-  "Rédiger un nouveau livre blanc de la défense en 2027 et réexaminer les programmes militaires.": ["nc", null, "Travail de planification ; l’effet budgétaire dépend des programmes revus, non précisés."]
+  "Rédiger un nouveau livre blanc de la défense en 2027 et réexaminer les programmes militaires.": ["nc", null, "Travail de planification ; l’effet budgétaire dépend des programmes revus, non précisés."],
+  "Supprimer le code des marchés publics quand l’Union européenne aura adopté son règlement sur le sujet.": ["nc", null, "Règle d’achat public ; effet dépendant d’un règlement européen non encore adopté."],
+  "Laisser chaque assuré choisir entre la Sécurité sociale et un assureur privé dès le premier euro.": ["nc", null, "Effet dépendant du nombre d’assurés qui partiraient, de leur état de santé et des cotisations transférées, non précisés."],
+  "Verser aux écoles un « crédit éducation » par enfant inscrit, plus élevé pour les enfants de milieux pauvres.": ["nc", null, "Montant du crédit et articulation avec les financements actuels des établissements non précisés."]
 };
 
 </script>
