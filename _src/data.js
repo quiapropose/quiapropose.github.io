@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 20 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 21 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -152,7 +152,10 @@ var S = {
   atKie: { s: "AFP via Boursorama (déplacement à Kiev)", d: "18 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-le-souhait-de-poutine-est-que-le-pen-soit-elue-selon-attal-37ce420e05e219fee26b1381fe4ff48c" },
   atArm: { s: "Armees.com (entretien à BFMTV depuis Kiev)", d: "18 déc. 2026", u: "https://armees.com/gabriel-attal-livre-blanc-defense-2027-ukraine-drones/" },
   phNord: { s: "AFP via La Gazette France (déplacement dans le Nord)", d: "19 déc. 2026", u: "https://www.lagazettefrance.fr/article/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table" },
-  liAfp10: { s: "AFP via La Gazette France (« L’Heure de vérité », France 2)", d: "10 déc. 2026", u: "https://www.lagazettefrance.fr/article/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme" }
+  liAfp10: { s: "AFP via La Gazette France (« L’Heure de vérité », France 2)", d: "10 déc. 2026", u: "https://www.lagazettefrance.fr/article/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme" },
+  glGc: { s: "Le Grand Continent (entretien sur les institutions)", d: "18 déc. 2026", u: "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/" },
+  atZero: { s: "Site de campagne de Gabriel Attal (entretien au Parisien)", d: "3 juil. 2026", u: "https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037" },
+  lpUkr: { s: "LCP (« Conversation française »)", d: "19 déc. 2026", u: "https://lcp.fr/programmes/conversation-francaise/conversation-francaise-marine-le-pen-et-marc-levy-445412" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -1249,7 +1252,12 @@ var RAW = [
   ["attal","Défense","Rédiger un nouveau livre blanc de la défense en 2027 et réexaminer les programmes militaires.","atArm"],
   ["philippe","Économie","Supprimer le code des marchés publics quand l’Union européenne aura adopté son règlement sur le sujet.","phNord"],
   ["lisnard","Santé","Laisser chaque assuré choisir entre la Sécurité sociale et un assureur privé dès le premier euro.","liAfp10"],
-  ["lisnard","Éducation","Verser aux écoles un « crédit éducation » par enfant inscrit, plus élevé pour les enfants de milieux pauvres.","liAfp10"]
+  ["lisnard","Éducation","Verser aux écoles un « crédit éducation » par enfant inscrit, plus élevé pour les enfants de milieux pauvres.","liAfp10"],
+  ["glucksmann","Institutions","Élire les députés à la proportionnelle dans un cadre régional, avec un référendum si le Parlement ne s’accorde pas.","glGc"],
+  ["glucksmann","Institutions","Faire élire le président du Conseil constitutionnel par les membres du Conseil, et non plus le faire nommer par le chef de l’État.","glGc"],
+  ["glucksmann","Europe","Supprimer le droit de veto des États au Conseil européen.","glGc"],
+  ["attal","Budget","Geler temporairement les prestations sociales dès le budget 2028, en protégeant les petites retraites.","atZero"],
+  ["lepen","International","Continuer à livrer des armes à l’Ukraine, à lui fournir une aide humanitaire et à former ses militaires, sans promettre de nouveaux financements.","lpUkr"]
 ];
 
 
@@ -1406,15 +1414,15 @@ var POLLS_MAJ = "18 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "20 déc.", k: "agenda", t: "Dates du scrutin : décision « dans les jours qui viennent », annonce Laurent Nuñez. Selon lui, une majorité des partis préfère les 11 et 25 avril.", s: "AFP via La Gazette France", u: "https://www.lagazettefrance.fr/article/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-selon-nunez" },
+  { d: "20 déc.", k: "declare", t: "Le banquier d’affaires Matthieu Pigasse annonce qu’il ne sera pas candidat et prône une « coalition » de la gauche autour de Jean-Luc Mélenchon.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-a-gauche-autour-de-jean-luc-melenchon-83f0e4ac-fc5f-11f1-a606-fb5dc38b9a4b" },
+  { d: "19 déc.", k: "mesure", t: "Sur LCP, face à l’écrivain Marc Levy, Marine Le Pen dit qu’élue, elle continuerait à livrer des armes à l’Ukraine, sans promettre de nouveaux financements.", s: "LCP", u: "https://lcp.fr/programmes/conversation-francaise/conversation-francaise-marine-le-pen-et-marc-levy-445412" },
   { d: "19 déc.", k: "mesure", t: "Dans le Nord, Édouard Philippe veut supprimer le code des marchés publics une fois adopté le règlement européen en préparation.", s: "AFP via La Gazette France", u: "https://www.lagazettefrance.fr/article/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table" },
-  { d: "18 déc.", k: "declare", t: "Bernard Cazeneuve, qui envisageait de se présenter, soutient Raphaël Glucksmann et l’appelle à « un large rassemblement ».", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de" },
-  { d: "18 déc.", k: "agenda", t: "En Alsace, Marine Le Pen ne voit « aucune raison pour l’instant » de retirer son pourvoi en cassation, qui sera examiné le 4 mars.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation-87a55a48ba2b7ae53c2d73d80873c355" },
-  { d: "18 déc.", k: "mesure", t: "À Kiev, Gabriel Attal se dit favorable à la saisie des avoirs russes gelés et veut « amplifier » le soutien à l’Ukraine s’il est élu.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-le-souhait-de-poutine-est-que-le-pen-soit-elue-selon-attal-37ce420e05e219fee26b1381fe4ff48c" },
-  { d: "17 déc.", k: "declare", t: "Bruno Retailleau poursuit sa campagne mais n’exclut pas de renoncer au profit d’une candidature unique. Décision fin janvier ou début février.", s: "Entrevue", u: "https://entrevue.fr/politique/presidentielle-2027/presidentielle-bruno-retailleau-envisage-un-retrait-et-fixe-lecheance-a-fin/" },
-  { d: "À venir", k: "agenda", t: "21 déc. : Philippe à Colmar · 23 déc. : Retailleau à Colmar · 9 janv. : Mélenchon près de Montpellier.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
+  { d: "18 déc.", k: "programme", t: "Dans Le Grand Continent, Raphaël Glucksmann propose une proportionnelle régionale, soumise à référendum si le Parlement ne s’accorde pas.", s: "Le Grand Continent", u: "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/" },
+  { d: "À venir", k: "agenda", t: "21 déc. : Philippe à Colmar · 9 janv. : Mélenchon près de Montpellier · 12 janv. : débat de candidats de la droite et du centre.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
 ];
 
-var NEWS_MAJ = "20 décembre 2026";
+var NEWS_MAJ = "21 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1466,6 +1474,7 @@ var FETES = [
   { id: "luna1", from: "01-02", to: "01-02", emo: "🚀", anim: ["rebond"], q: "#4338ca", fete: "2 janv. 1959 : Luna 1 s’envole vers la Lune", tip: "Première sonde à échapper à l’attraction terrestre, elle passe près de la Lune" },
   { id: "tolkien", from: "01-03", to: "01-03", emo: "🗺️", anim: ["rebond"], q: "#166534", fete: "3 janv. 1892 : naissance de J. R. R. Tolkien", tip: "Écrivain et philologue britannique, auteur du « Seigneur des anneaux »" },
   { id: "braille", from: "01-04", to: "01-04", emo: "👆", anim: ["rebond"], q: "#6d28d9", fete: "4 janvier : journée mondiale du braille", tip: "Louis Braille, inventeur de l’alphabet tactile, est né le 4 janvier 1809" },
+  { id: "garnier", from: "01-05", to: "01-05", emo: "🎭", anim: ["rebond"], q: "#a16207", fete: "5 janv. 1875 : inauguration du palais Garnier", tip: "L’Opéra de Paris dessiné par l’architecte Charles Garnier" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
   { id: "valentin", from: "02-14", to: "02-14", emo: "💌", fete: "Saint-Valentin" },

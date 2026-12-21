@@ -1649,7 +1649,7 @@ body.playing .ticker { display: none; }
 </footer>
 
 <script>
-/* Données : candidats, sources et mesures. État au 20 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 21 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -1803,7 +1803,10 @@ var S = {
   atKie: { s: "AFP via Boursorama (déplacement à Kiev)", d: "18 déc. 2026", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-le-souhait-de-poutine-est-que-le-pen-soit-elue-selon-attal-37ce420e05e219fee26b1381fe4ff48c" },
   atArm: { s: "Armees.com (entretien à BFMTV depuis Kiev)", d: "18 déc. 2026", u: "https://armees.com/gabriel-attal-livre-blanc-defense-2027-ukraine-drones/" },
   phNord: { s: "AFP via La Gazette France (déplacement dans le Nord)", d: "19 déc. 2026", u: "https://www.lagazettefrance.fr/article/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table" },
-  liAfp10: { s: "AFP via La Gazette France (« L’Heure de vérité », France 2)", d: "10 déc. 2026", u: "https://www.lagazettefrance.fr/article/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme" }
+  liAfp10: { s: "AFP via La Gazette France (« L’Heure de vérité », France 2)", d: "10 déc. 2026", u: "https://www.lagazettefrance.fr/article/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme" },
+  glGc: { s: "Le Grand Continent (entretien sur les institutions)", d: "18 déc. 2026", u: "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/" },
+  atZero: { s: "Site de campagne de Gabriel Attal (entretien au Parisien)", d: "3 juil. 2026", u: "https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037" },
+  lpUkr: { s: "LCP (« Conversation française »)", d: "19 déc. 2026", u: "https://lcp.fr/programmes/conversation-francaise/conversation-francaise-marine-le-pen-et-marc-levy-445412" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -2900,7 +2903,12 @@ var RAW = [
   ["attal","Défense","Rédiger un nouveau livre blanc de la défense en 2027 et réexaminer les programmes militaires.","atArm"],
   ["philippe","Économie","Supprimer le code des marchés publics quand l’Union européenne aura adopté son règlement sur le sujet.","phNord"],
   ["lisnard","Santé","Laisser chaque assuré choisir entre la Sécurité sociale et un assureur privé dès le premier euro.","liAfp10"],
-  ["lisnard","Éducation","Verser aux écoles un « crédit éducation » par enfant inscrit, plus élevé pour les enfants de milieux pauvres.","liAfp10"]
+  ["lisnard","Éducation","Verser aux écoles un « crédit éducation » par enfant inscrit, plus élevé pour les enfants de milieux pauvres.","liAfp10"],
+  ["glucksmann","Institutions","Élire les députés à la proportionnelle dans un cadre régional, avec un référendum si le Parlement ne s’accorde pas.","glGc"],
+  ["glucksmann","Institutions","Faire élire le président du Conseil constitutionnel par les membres du Conseil, et non plus le faire nommer par le chef de l’État.","glGc"],
+  ["glucksmann","Europe","Supprimer le droit de veto des États au Conseil européen.","glGc"],
+  ["attal","Budget","Geler temporairement les prestations sociales dès le budget 2028, en protégeant les petites retraites.","atZero"],
+  ["lepen","International","Continuer à livrer des armes à l’Ukraine, à lui fournir une aide humanitaire et à former ses militaires, sans promettre de nouveaux financements.","lpUkr"]
 ];
 
 
@@ -3057,15 +3065,15 @@ var POLLS_MAJ = "18 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "20 déc.", k: "agenda", t: "Dates du scrutin : décision « dans les jours qui viennent », annonce Laurent Nuñez. Selon lui, une majorité des partis préfère les 11 et 25 avril.", s: "AFP via La Gazette France", u: "https://www.lagazettefrance.fr/article/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-selon-nunez" },
+  { d: "20 déc.", k: "declare", t: "Le banquier d’affaires Matthieu Pigasse annonce qu’il ne sera pas candidat et prône une « coalition » de la gauche autour de Jean-Luc Mélenchon.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-a-gauche-autour-de-jean-luc-melenchon-83f0e4ac-fc5f-11f1-a606-fb5dc38b9a4b" },
+  { d: "19 déc.", k: "mesure", t: "Sur LCP, face à l’écrivain Marc Levy, Marine Le Pen dit qu’élue, elle continuerait à livrer des armes à l’Ukraine, sans promettre de nouveaux financements.", s: "LCP", u: "https://lcp.fr/programmes/conversation-francaise/conversation-francaise-marine-le-pen-et-marc-levy-445412" },
   { d: "19 déc.", k: "mesure", t: "Dans le Nord, Édouard Philippe veut supprimer le code des marchés publics une fois adopté le règlement européen en préparation.", s: "AFP via La Gazette France", u: "https://www.lagazettefrance.fr/article/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table" },
-  { d: "18 déc.", k: "declare", t: "Bernard Cazeneuve, qui envisageait de se présenter, soutient Raphaël Glucksmann et l’appelle à « un large rassemblement ».", s: "LCP", u: "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de" },
-  { d: "18 déc.", k: "agenda", t: "En Alsace, Marine Le Pen ne voit « aucune raison pour l’instant » de retirer son pourvoi en cassation, qui sera examiné le 4 mars.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/marine-le-pen-ne-voit-aucune-raison-pour-l-instant-de-retirer-son-pourvoi-en-cassation-87a55a48ba2b7ae53c2d73d80873c355" },
-  { d: "18 déc.", k: "mesure", t: "À Kiev, Gabriel Attal se dit favorable à la saisie des avoirs russes gelés et veut « amplifier » le soutien à l’Ukraine s’il est élu.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-le-souhait-de-poutine-est-que-le-pen-soit-elue-selon-attal-37ce420e05e219fee26b1381fe4ff48c" },
-  { d: "17 déc.", k: "declare", t: "Bruno Retailleau poursuit sa campagne mais n’exclut pas de renoncer au profit d’une candidature unique. Décision fin janvier ou début février.", s: "Entrevue", u: "https://entrevue.fr/politique/presidentielle-2027/presidentielle-bruno-retailleau-envisage-un-retrait-et-fixe-lecheance-a-fin/" },
-  { d: "À venir", k: "agenda", t: "21 déc. : Philippe à Colmar · 23 déc. : Retailleau à Colmar · 9 janv. : Mélenchon près de Montpellier.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
+  { d: "18 déc.", k: "programme", t: "Dans Le Grand Continent, Raphaël Glucksmann propose une proportionnelle régionale, soumise à référendum si le Parlement ne s’accorde pas.", s: "Le Grand Continent", u: "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/" },
+  { d: "À venir", k: "agenda", t: "21 déc. : Philippe à Colmar · 9 janv. : Mélenchon près de Montpellier · 12 janv. : débat de candidats de la droite et du centre.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
 ];
 
-var NEWS_MAJ = "20 décembre 2026";
+var NEWS_MAJ = "21 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -3117,6 +3125,7 @@ var FETES = [
   { id: "luna1", from: "01-02", to: "01-02", emo: "🚀", anim: ["rebond"], q: "#4338ca", fete: "2 janv. 1959 : Luna 1 s’envole vers la Lune", tip: "Première sonde à échapper à l’attraction terrestre, elle passe près de la Lune" },
   { id: "tolkien", from: "01-03", to: "01-03", emo: "🗺️", anim: ["rebond"], q: "#166534", fete: "3 janv. 1892 : naissance de J. R. R. Tolkien", tip: "Écrivain et philologue britannique, auteur du « Seigneur des anneaux »" },
   { id: "braille", from: "01-04", to: "01-04", emo: "👆", anim: ["rebond"], q: "#6d28d9", fete: "4 janvier : journée mondiale du braille", tip: "Louis Braille, inventeur de l’alphabet tactile, est né le 4 janvier 1809" },
+  { id: "garnier", from: "01-05", to: "01-05", emo: "🎭", anim: ["rebond"], q: "#a16207", fete: "5 janv. 1875 : inauguration du palais Garnier", tip: "L’Opéra de Paris dessiné par l’architecte Charles Garnier" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
   { id: "valentin", from: "02-14", to: "02-14", emo: "💌", fete: "Saint-Valentin" },
@@ -3161,6 +3170,11 @@ var REVE_PANEL = [
 /* « En clair » : explication de chaque mesure, affichée par le bouton i.
    Clé = texte exact de la mesure (RAW ou SHARED). Ne jamais nommer ni suggérer le candidat ou son camp. */
 var EXPL = {
+  "Élire les députés à la proportionnelle dans un cadre régional, avec un référendum si le Parlement ne s’accorde pas.": "Aujourd’hui, chaque député est élu dans une circonscription, au scrutin majoritaire à deux tours. Avec la proportionnelle, les sièges d’un territoire sont répartis entre les listes selon leur nombre de voix. Le découpage à l’intérieur des régions resterait à définir.",
+  "Faire élire le président du Conseil constitutionnel par les membres du Conseil, et non plus le faire nommer par le chef de l’État.": "Le Conseil constitutionnel vérifie que les lois respectent la Constitution. Aujourd’hui, son président est nommé par le président de la République. Avec cette mesure, ce sont les membres du Conseil qui le choisiraient par un vote.",
+  "Supprimer le droit de veto des États au Conseil européen.": "Dans l’Union européenne, plusieurs décisions, par exemple en politique étrangère, exigent l’accord de tous les États : un seul pays peut les bloquer. Elles seraient prises à la majorité. Ce changement demande l’accord de tous les pays membres.",
+  "Geler temporairement les prestations sociales dès le budget 2028, en protégeant les petites retraites.": "Retraites et allocations sont en principe revalorisées chaque année selon l’inflation. Pendant ce gel, parfois appelé « année blanche », leur montant ne bougerait pas même si les prix augmentent. Les petites retraites seraient épargnées ; leur seuil n’est pas précisé.",
+  "Continuer à livrer des armes à l’Ukraine, à lui fournir une aide humanitaire et à former ses militaires, sans promettre de nouveaux financements.": "Depuis 2022, la France fournit à l’Ukraine des armes, une aide humanitaire, des formations militaires et une aide financière. Les trois premières se poursuivraient et les sommes déjà promises seraient versées, sans engagement sur de nouvelles aides financières.",
   "Faire voter la proportionnelle aux législatives dès son élection, avant toute dissolution de l’Assemblée nationale.": "Le mode de scrutin des députés serait changé par une loi avant de nouvelles législatives anticipées. Aujourd’hui, les 577 députés sont élus au scrutin majoritaire à deux tours ; les modalités de la proportionnelle (intégrale ou partielle) restent à définir.",
   "Rendre obligatoire, par une révision de la Constitution, le vote de confiance de l’Assemblée nationale au gouvernement.": "Chaque gouvernement devrait obtenir un vote de confiance des députés. Aujourd’hui, l’article 49 de la Constitution est appliqué comme laissant au Premier ministre le choix de demander ou non ce vote, et plusieurs gouvernements s’en sont passés.",
   "Instaurer une motion de censure « constructive », qui ne renverse le gouvernement que si une majorité de rechange est prête, et supprimer le 49.3.": "Pour renverser le gouvernement, les députés devraient s’accorder sur une majorité de rechange, comme en Allemagne. L’article 49.3, qui permet au gouvernement de faire adopter un texte sans vote sauf si une motion de censure le renverse, serait supprimé.",
@@ -4280,6 +4294,7 @@ var CSRC = {
 };
 var REV = "Une révision doit être votée dans les mêmes termes par l’Assemblée et le Sénat, puis approuvée par référendum ou par le Parlement réuni en Congrès (3/5 des voix).";
 var CONSTIT = {
+  "Faire élire le président du Conseil constitutionnel par les membres du Conseil, et non plus le faire nommer par le chef de l’État.": ["Il faut réviser la Constitution", "L’article 56 prévoit que le président du Conseil constitutionnel est nommé par le président de la République : le faire élire par les membres demande de modifier cet article.", "const"],
   "Faire voter la proportionnelle aux législatives dès son élection, avant toute dissolution de l’Assemblée nationale.": ["Pas besoin de réviser la Constitution", "La Constitution ne fixe pas le mode de scrutin des députés : une loi suffit, comme lors des législatives de 1986.", "const"],
   "Rendre obligatoire, par une révision de la Constitution, le vote de confiance de l’Assemblée nationale au gouvernement.": ["Il faut réviser la Constitution", "L’article 49 est appliqué comme une simple faculté du Premier ministre : rendre le vote de confiance obligatoire demande de modifier cet article.", "const"],
   "Instaurer une motion de censure « constructive », qui ne renverse le gouvernement que si une majorité de rechange est prête, et supprimer le 49.3.": ["Il faut réviser la Constitution", "La motion de censure et le 49.3 sont fixés par l’article 49 : créer une censure constructive et supprimer le 49.3 demande de modifier cet article.", "const"],
@@ -4390,6 +4405,11 @@ var COUT = {
    Effet annuel en régime de croisière sur les finances publiques. [sens, classe, base]
    sens : cout | gain | mixte | nc (non chiffrable) ; classe : 0 < 100 M€, 1 = 0,1-1 Md€, 2 = 1-5 Md€, 3 = 5-20 Md€, 4 > 20 Md€ par an (null si nc). */
 var EST = {
+  "Élire les députés à la proportionnelle dans un cadre régional, avec un référendum si le Parlement ne s’accorde pas.": ["nc", null, "Mesure institutionnelle sur le mode de scrutin, sans effet budgétaire direct."],
+  "Faire élire le président du Conseil constitutionnel par les membres du Conseil, et non plus le faire nommer par le chef de l’État.": ["nc", null, "Mesure institutionnelle, sans effet budgétaire direct."],
+  "Supprimer le droit de veto des États au Conseil européen.": ["nc", null, "Règle de vote européenne, sans effet budgétaire direct."],
+  "Geler temporairement les prestations sociales dès le budget 2028, en protégeant les petites retraites.": ["nc", null, "Économie dépendant de l’inflation, de la durée du gel et du seuil des petites retraites, non précisés."],
+  "Continuer à livrer des armes à l’Ukraine, à lui fournir une aide humanitaire et à former ses militaires, sans promettre de nouveaux financements.": ["nc", null, "Volume des livraisons et des formations non précisé."],
   "Faire voter la proportionnelle aux législatives dès son élection, avant toute dissolution de l’Assemblée nationale.": ["nc", null, "Changement de mode de scrutin, sans effet budgétaire direct."],
   "Rendre obligatoire, par une révision de la Constitution, le vote de confiance de l’Assemblée nationale au gouvernement.": ["nc", null, "Mesure institutionnelle sur la procédure parlementaire, sans effet budgétaire direct."],
   "Instaurer une motion de censure « constructive », qui ne renverse le gouvernement que si une majorité de rechange est prête, et supprimer le 49.3.": ["nc", null, "Mesure constitutionnelle sur la procédure parlementaire, sans effet budgétaire direct."],
