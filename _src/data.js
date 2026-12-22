@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 21 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 22 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -1389,6 +1389,11 @@ var IMPOSS = [
 /* Derniers sondages d'intentions de vote au 1er tour (en % des suffrages exprimés).
    Chiffres recoupés : notice de la Commission des sondages et/ou rapport de l'institut, et relevés observatoire2027.fr. */
 var POLLS = [
+  { inst: "Toluna Harris Interactive", pour: "M6, RTL et L’Express", terrain: "15 au 17 décembre 2026", n: "2 388 personnes, dont 2 059 inscrites sur les listes électorales", marge: "± 1,4 à 2,9 points", methode: "Questionnaire en ligne auprès du panel Toluna, méthode des quotas",
+    u: "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf", hyps: [
+    { nom: "Avec Gabriel Attal et Édouard Philippe", r: [["lepen",31],["melenchon",19],["lisnard",17],["glucksmann",10],["philippe",6],["attal",5],["retailleau",3],["zemmour",3],["villepin",2],["arthaud",1],["roussel",1],["dupont",1],["riner",1]] },
+    { nom: "Avec Édouard Philippe, sans Gabriel Attal", r: [["lepen",31],["melenchon",19],["lisnard",18],["glucksmann",10],["philippe",8],["zemmour",4],["retailleau",3],["roussel",2],["villepin",2],["arthaud",1],["dupont",1],["riner",1]] },
+    { nom: "Avec Gabriel Attal, sans Édouard Philippe", r: [["lepen",32],["melenchon",18],["lisnard",18],["glucksmann",11],["attal",6],["retailleau",4],["zemmour",4],["roussel",2],["villepin",2],["arthaud",1],["dupont",1],["riner",1]] } ] },
   { inst: "Ifop-Fiducial", pour: "LCI, Le Figaro et Sud Radio", terrain: "14 au 16 décembre 2026", n: "1 703 personnes, dont 1 605 inscrites sur les listes électorales", marge: "± 0,4 à 3 points", methode: "Questionnaire auto-administré en ligne, méthode des quotas",
     u: "https://www.commission-des-sondages.fr/medias/fichiers/add/2467", hyps: [
     { nom: "Offre élargie (avec Natacha Polony et Teddy Riner)", r: [["lepen",31.5],["melenchon",19],["lisnard",17],["glucksmann",11.5],["philippe",6],["attal",3],["retailleau",2.5],["zemmour",2.5],["roussel",2],["villepin",1.5],["dupont",1],["polony",1],["riner",1],["arthaud",0.5]] },
@@ -1401,28 +1406,21 @@ var POLLS = [
   { inst: "YouGov", pour: "Le HuffPost", terrain: "9 au 15 décembre 2026", n: "1 135 personnes, dont 1 045 inscrites sur les listes électorales", marge: "± 1,4 à 3,1 points", methode: "Questionnaire en ligne auprès du panel YouGov, résultats pondérés",
     u: "https://www.commission-des-sondages.fr/medias/fichiers/add/2464", hyps: [
     { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",33],["lisnard",17],["melenchon",14],["glucksmann",12],["philippe",7],["zemmour",4],["villepin",4],["roussel",3],["tondelier",2],["dupont",2],["arthaud",2]] },
-    { nom: "Avec Gabriel Attal et David Lisnard", r: [["lepen",34],["lisnard",18],["melenchon",15],["glucksmann",12],["attal",5],["zemmour",4],["roussel",3],["tondelier",3],["villepin",3],["dupont",2],["arthaud",1]] } ] },
-  { inst: "Elabe", pour: "BFMTV et La Tribune Dimanche", terrain: "10 et 11 décembre 2026", n: "1 506 personnes, dont 1 420 inscrites sur les listes électorales", marge: "± 1,1 à 3,4 points selon le score", methode: "Questionnaire en ligne, méthode des quotas",
-    u: "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf", hyps: [
-    { nom: "Offre élargie (avec Natacha Polony et Teddy Riner)", r: [["lepen",30],["melenchon",17],["lisnard",14.5],["glucksmann",11.5],["philippe",6.5],["attal",3],["dupont",3],["zemmour",3],["retailleau",2.5],["villepin",2],["roussel",1.5],["tondelier",1.5],["polony",1.5],["riner",1.5],["arthaud",1]] },
-    { nom: "Avec David Lisnard et Édouard Philippe", r: [["lepen",31],["melenchon",18.5],["lisnard",18],["glucksmann",13],["philippe",9.5],["zemmour",3.5],["dupont",3],["roussel",2],["arthaud",1.5]] },
-    { nom: "Avec François Hollande à la place de Raphaël Glucksmann", r: [["lepen",32],["melenchon",20],["lisnard",19.5],["philippe",10.5],["François Hollande",8],["dupont",3],["zemmour",3],["roussel",3],["arthaud",1]] },
-    { nom: "Édouard Philippe seul à droite et au centre", r: [["lepen",38.5],["melenchon",19],["glucksmann",15.5],["philippe",15.5],["zemmour",4],["dupont",3.5],["roussel",3],["arthaud",1]] },
-    { nom: "David Lisnard seul à droite et au centre", r: [["lepen",33],["lisnard",21],["melenchon",19],["glucksmann",17],["dupont",3.5],["zemmour",3],["roussel",2.5],["arthaud",1]] } ] }
+    { nom: "Avec Gabriel Attal et David Lisnard", r: [["lepen",34],["lisnard",18],["melenchon",15],["glucksmann",12],["attal",5],["zemmour",4],["roussel",3],["tondelier",3],["villepin",3],["dupont",2],["arthaud",1]] } ] }
 ];
-var POLLS_MAJ = "18 décembre 2026";
+var POLLS_MAJ = "22 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "21 déc.", k: "debat", t: "Sondage Toluna Harris : Le Pen 31-32 %, Mélenchon 18-19 %, Lisnard 17-18 %. À Colmar, Édouard Philippe (6-8 %) estime que rien n’est « plié ».", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-des-sondages-decevants-ne-veulent-pas-dire-que-c-est-plie-estime-edouard-philippe-d44c354a611eb1047b338a74ab4f6d87" },
   { d: "20 déc.", k: "agenda", t: "Dates du scrutin : décision « dans les jours qui viennent », annonce Laurent Nuñez. Selon lui, une majorité des partis préfère les 11 et 25 avril.", s: "AFP via La Gazette France", u: "https://www.lagazettefrance.fr/article/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-selon-nunez" },
   { d: "20 déc.", k: "declare", t: "Le banquier d’affaires Matthieu Pigasse annonce qu’il ne sera pas candidat et prône une « coalition » de la gauche autour de Jean-Luc Mélenchon.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-a-gauche-autour-de-jean-luc-melenchon-83f0e4ac-fc5f-11f1-a606-fb5dc38b9a4b" },
   { d: "19 déc.", k: "mesure", t: "Sur LCP, face à l’écrivain Marc Levy, Marine Le Pen dit qu’élue, elle continuerait à livrer des armes à l’Ukraine, sans promettre de nouveaux financements.", s: "LCP", u: "https://lcp.fr/programmes/conversation-francaise/conversation-francaise-marine-le-pen-et-marc-levy-445412" },
   { d: "19 déc.", k: "mesure", t: "Dans le Nord, Édouard Philippe veut supprimer le code des marchés publics une fois adopté le règlement européen en préparation.", s: "AFP via La Gazette France", u: "https://www.lagazettefrance.fr/article/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table" },
-  { d: "18 déc.", k: "programme", t: "Dans Le Grand Continent, Raphaël Glucksmann propose une proportionnelle régionale, soumise à référendum si le Parlement ne s’accorde pas.", s: "Le Grand Continent", u: "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/" },
-  { d: "À venir", k: "agenda", t: "21 déc. : Philippe à Colmar · 9 janv. : Mélenchon près de Montpellier · 12 janv. : débat de candidats de la droite et du centre.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
+  { d: "À venir", k: "agenda", t: "9 janv. : Mélenchon près de Montpellier · 12 janv. : débat de candidats de la droite et du centre · 16 janv. : Le Pen à Vannes.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
 ];
 
-var NEWS_MAJ = "21 décembre 2026";
+var NEWS_MAJ = "22 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
