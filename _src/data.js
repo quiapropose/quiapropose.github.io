@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 23 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 24 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -1412,15 +1412,15 @@ var POLLS_MAJ = "22 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "23 déc.", k: "agenda", t: "L’Élysée avance la présidentielle d’une semaine : 1er tour le 11 avril, 2nd tour le 25 avril 2027. Retailleau et Glucksmann approuvent, LFI critique.", s: "Reuters via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-2027-27ff4a8f2e39ac32f68acf465253453b" },
   { d: "22 déc.", k: "declare", t: "Bruno Le Maire renonce à être candidat pour ne pas « ajouter de la confusion à la confusion ». Il salue la candidature de David Lisnard, avec des réserves.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-bruno-le-maire-renonce-et-defend-les-positions-de-lisnard-a73f2b05eb755549d2f4d0a7ab4b7e15" },
   { d: "22 déc.", k: "declare", t: "Opposé à l’accord des Écologistes avec LFI, le militant marseillais anti-narcotrafic Amine Kessaci quitte le parti et rallie Raphaël Glucksmann.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/amine-kessaci-ex-les-ecologistes-annonce-son-soutien-a-raphael-glucksmann" },
   { d: "21 déc.", k: "debat", t: "Sondage Toluna Harris : Le Pen 31-32 %, Mélenchon 18-19 %, Lisnard 17-18 %. À Colmar, Édouard Philippe (6-8 %) estime que rien n’est « plié ».", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-des-sondages-decevants-ne-veulent-pas-dire-que-c-est-plie-estime-edouard-philippe-d44c354a611eb1047b338a74ab4f6d87" },
-  { d: "20 déc.", k: "agenda", t: "Dates du scrutin : décision « dans les jours qui viennent », annonce Laurent Nuñez. Selon lui, une majorité des partis préfère les 11 et 25 avril.", s: "AFP via La Gazette France", u: "https://www.lagazettefrance.fr/article/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-selon-nunez" },
   { d: "20 déc.", k: "declare", t: "Le banquier d’affaires Matthieu Pigasse annonce qu’il ne sera pas candidat et prône une « coalition » de la gauche autour de Jean-Luc Mélenchon.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-a-gauche-autour-de-jean-luc-melenchon-83f0e4ac-fc5f-11f1-a606-fb5dc38b9a4b" },
   { d: "À venir", k: "agenda", t: "9 janv. : Mélenchon près de Montpellier · 12 janv. : débat de candidats de la droite et du centre · 16 janv. : Le Pen à Vannes.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
 ];
 
-var NEWS_MAJ = "23 décembre 2026";
+var NEWS_MAJ = "24 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1475,12 +1475,13 @@ var FETES = [
   { id: "garnier", from: "01-05", to: "01-05", emo: "🎭", anim: ["rebond"], q: "#a16207", fete: "5 janv. 1875 : inauguration du palais Garnier", tip: "L’Opéra de Paris dessiné par l’architecte Charles Garnier" },
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
   { id: "galilee", from: "01-07", to: "01-07", emo: "🔭", anim: ["rebond"], q: "#1e3a8a", fete: "7 janv. 1610 : Galilée observe les lunes de Jupiter", tip: "Avec sa lunette, il repère près de Jupiter des « étoiles » qui sont ses satellites" },
+  { id: "hawking", from: "01-08", to: "01-08", emo: "🌌", anim: ["clignote"], q: "#312e81", fete: "8 janv. 1942 : naissance de Stephen Hawking", tip: "Physicien britannique, spécialiste des trous noirs et de l’origine de l’Univers" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
   { id: "valentin", from: "02-14", to: "02-14", emo: "💌", fete: "Saint-Valentin" },
   { id: "femmes", from: "03-08", to: "03-08", emo: "✊", fete: "Journée internationale des droits des femmes" },
   { id: "poisson", from: "04-01", to: "04-01", emo: "🐟", fete: "Poisson d’avril !" },
-  { id: "tour1", from: "04-18", to: "04-18", emo: "🗳️", fete: "Aujourd’hui : premier tour" },
-  { id: "tour2", from: "05-02", to: "05-02", emo: "🗳️", fete: "Aujourd’hui : second tour" },
+  { id: "tour1", from: "04-11", to: "04-11", emo: "🗳️", fete: "Aujourd’hui : premier tour" },
+  { id: "tour2", from: "04-25", to: "04-25", emo: "🗳️", fete: "Aujourd’hui : second tour" },
   { id: "musique", from: "06-21", to: "06-21", emo: "🎵", fete: "Fête de la musique" },
   { id: "14juillet", from: "07-14", to: "07-14", emo: "🎆", fete: "Fête nationale" }
 ];

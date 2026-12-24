@@ -313,7 +313,7 @@ function runIntro() {
     "<div class=\"itok\" id=\"i-tok\">" + all.map(function (t, k) { return "<span style=\"--c:" + t.col + ";--d:" + (k * 28) + "ms\">" + esc(t.ini) + "</span>"; }).join("") + "</div>" +
     "<p class=\"istep\" id=\"i-step\">&nbsp;</p>" +
     "<p class=\"it2\" id=\"i-t2\">À la fin, il n’en restera qu’<em>un</em>.</p>" +
-    "<p class=\"it3\" id=\"i-t3\">" + esc(pick(["Conseil de la tribu le 18 avril. Finale le 2 mai.", "Totem d’immunité non fourni. Programmes, presque tous.", "Toi, tu peux déjà t’entraîner. Eux aussi, d’ailleurs.", "Aucun candidat n’a été mangé pendant ce générique."])) + "</p></div>";
+    "<p class=\"it3\" id=\"i-t3\">" + esc(pick(["Conseil de la tribu le 11 avril. Finale le 25 avril.", "Totem d’immunité non fourni. Programmes, presque tous.", "Toi, tu peux déjà t’entraîner. Eux aussi, d’ailleurs.", "Aucun candidat n’a été mangé pendant ce générique."])) + "</p></div>";
   document.body.appendChild(ov);
   var timers = [], done = false;
   function close() { if (done) return; done = true; timers.forEach(clearTimeout); ov.classList.add("out"); setTimeout(function () { ov.remove(); }, 450); document.removeEventListener("keydown", close); }
@@ -1992,7 +1992,7 @@ $("endfx").addEventListener("click", closeFx);
 document.addEventListener("keydown", function (e) { if (!$("endfx").hidden && (e.key === "Escape" || e.key === "Enter" || e.key === " ")) { e.preventDefault(); closeFx(); } });
 
 /* ---------- Compte à rebours ---------- */
-var VOTE = Date.UTC(2027, 3, 18, 6, 0, 0); // dimanche 18 avril 2027, 8 h à Paris (UTC+2)
+var VOTE = Date.UTC(2027, 3, 11, 6, 0, 0); // dimanche 11 avril 2027, 8 h à Paris (UTC+2)
 var cdPrev = {};
 function pad(n) { return (n < 10 ? "0" : "") + n; }
 function cdSet(id, v) { var el = $(id); if (cdPrev[id] === v) return; cdPrev[id] = v; el.textContent = v; if (!REDUCED) { el.classList.remove("tick"); void el.offsetWidth; el.classList.add("tick"); } }

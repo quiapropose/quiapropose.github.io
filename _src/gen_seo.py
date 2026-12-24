@@ -120,7 +120,7 @@ idx_body = f"""<nav class="crumb"><a href="{SITE}">Accueil</a> › Programmes 20
 <p class="lede">{total} mesures sourcées, {len(C)} candidats, classées par thème. Choisis un candidat pour lire ses propositions, ou teste-toi avec le quiz.</p>
 <a class="cta" href="{SITE}">Jouer au quiz « Qui a proposé ça ? » →</a>
 <div class="grid">{cards}</div>
-<p class="note">Candidats classés par ordre alphabétique. Premier tour le 18 avril 2027, second tour le 2 mai 2027. Les mesures sont reformulées de façon neutre, avec un lien vers chaque source.</p>"""
+<p class="note">Candidats classés par ordre alphabétique. Premier tour le 11 avril 2027, second tour le 25 avril 2027. Les mesures sont reformulées de façon neutre, avec un lien vers chaque source.</p>"""
 idx_ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": idx_title, "description": idx_desc, "inLanguage": "fr-FR", "url": SITE + "programmes/",
           "hasPart": [{"@type": "WebPage", "name": "Programme de " + c["name"], "url": f"{SITE}programmes/{SLUG[c['id']]}"} for c in ORDER]}
 open(os.path.join(out, "programmes", "index.html"), "w", encoding="utf8").write(page(idx_title, idx_desc, SITE + "programmes/", idx_body, idx_ld))
