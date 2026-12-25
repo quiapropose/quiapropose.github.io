@@ -1649,7 +1649,7 @@ body.playing .ticker { display: none; }
 </footer>
 
 <script>
-/* Données : candidats, sources et mesures. État au 24 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 25 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -3063,15 +3063,15 @@ var POLLS_MAJ = "22 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "24 déc.", k: "declare", t: "Delphine Batho se dit « la seule candidate » écologiste et assure que ses parrainages « avancent pas mal ». 1re mesure : interdire les pesticides cancérogènes.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/seule-candidate-ecologiste-batho-assure-que-ses-parrainages-avancent-pas-mal-d6e242f0aab75b9959f53dd5afbf0cde" },
   { d: "23 déc.", k: "agenda", t: "L’Élysée avance la présidentielle d’une semaine : 1er tour le 11 avril, 2nd tour le 25 avril 2027. Retailleau et Glucksmann approuvent, LFI critique.", s: "Reuters via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-2027-27ff4a8f2e39ac32f68acf465253453b" },
   { d: "22 déc.", k: "declare", t: "Bruno Le Maire renonce à être candidat pour ne pas « ajouter de la confusion à la confusion ». Il salue la candidature de David Lisnard, avec des réserves.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-bruno-le-maire-renonce-et-defend-les-positions-de-lisnard-a73f2b05eb755549d2f4d0a7ab4b7e15" },
   { d: "22 déc.", k: "declare", t: "Opposé à l’accord des Écologistes avec LFI, le militant marseillais anti-narcotrafic Amine Kessaci quitte le parti et rallie Raphaël Glucksmann.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/amine-kessaci-ex-les-ecologistes-annonce-son-soutien-a-raphael-glucksmann" },
   { d: "21 déc.", k: "debat", t: "Sondage Toluna Harris : Le Pen 31-32 %, Mélenchon 18-19 %, Lisnard 17-18 %. À Colmar, Édouard Philippe (6-8 %) estime que rien n’est « plié ».", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-des-sondages-decevants-ne-veulent-pas-dire-que-c-est-plie-estime-edouard-philippe-d44c354a611eb1047b338a74ab4f6d87" },
-  { d: "20 déc.", k: "declare", t: "Le banquier d’affaires Matthieu Pigasse annonce qu’il ne sera pas candidat et prône une « coalition » de la gauche autour de Jean-Luc Mélenchon.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-a-gauche-autour-de-jean-luc-melenchon-83f0e4ac-fc5f-11f1-a606-fb5dc38b9a4b" },
   { d: "À venir", k: "agenda", t: "9 janv. : Mélenchon près de Montpellier · 12 janv. : débat de candidats de la droite et du centre · 16 janv. : Le Pen à Vannes.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
 ];
 
-var NEWS_MAJ = "24 décembre 2026";
+var NEWS_MAJ = "25 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -3114,6 +3114,7 @@ var FETES = [
   { id: "beethoven", from: "12-22", to: "12-22", emo: "🎼", anim: ["rebond"], q: "#7c2d12", fete: "22 déc. 1808 : création de la 5e symphonie de Beethoven", tip: "Création à Vienne, au Theater an der Wien, avec la 6e « Pastorale »" },
   { id: "transistor", from: "12-23", to: "12-23", emo: "💻", anim: ["clignote"], q: "#1e40af", fete: "23 déc. 1947 : premier transistor présenté", tip: "Démonstration aux laboratoires Bell, aux États-Unis : l’ancêtre de nos puces" },
   { id: "reveillon", from: "12-24", to: "12-25", emo: "🎅", anim: ["rebond", "clignote"], q: "#b91c1c", fete: "🎄 Joyeux Noël !", tip: "Joyeux réveillon et joyeux Noël à tous !" },
+  { id: "radium", from: "12-26", to: "12-26", emo: "⚛️", anim: ["clignote"], q: "#15803d", fete: "26 déc. 1898 : Pierre et Marie Curie annoncent le radium", tip: "La découverte est présentée à l’Académie des sciences, avec Gustave Bémont" },
   { id: "noel", from: "12-01", to: "12-26", draw: "bonnet", q: "#0b7a3e", fete: "🎄 Joyeuses fêtes", tip: "Joyeux Noël !" },
   { id: "pasteur", from: "12-27", to: "12-27", emo: "🔬", anim: ["rebond"], q: "#0f766e", fete: "27 déc. 1822 : naissance de Louis Pasteur", tip: "Le savant de la pasteurisation et du vaccin contre la rage" },
   { id: "cinema", from: "12-28", to: "12-28", emo: "🎬", anim: ["clignote"], q: "#7c2d12", fete: "28 déc. 1895 : première séance publique du cinéma", tip: "Les frères Lumière projettent leurs films au Grand Café, à Paris" },
@@ -3127,6 +3128,7 @@ var FETES = [
   { id: "galette", from: "01-06", to: "01-06", emo: "👑", fete: "Épiphanie : qui aura la fève ?" },
   { id: "galilee", from: "01-07", to: "01-07", emo: "🔭", anim: ["rebond"], q: "#1e3a8a", fete: "7 janv. 1610 : Galilée observe les lunes de Jupiter", tip: "Avec sa lunette, il repère près de Jupiter des « étoiles » qui sont ses satellites" },
   { id: "hawking", from: "01-08", to: "01-08", emo: "🌌", anim: ["clignote"], q: "#312e81", fete: "8 janv. 1942 : naissance de Stephen Hawking", tip: "Physicien britannique, spécialiste des trous noirs et de l’origine de l’Univers" },
+  { id: "montgolfiere", from: "01-09", to: "01-09", emo: "🎈", anim: ["rebond"], q: "#c2410c", fete: "9 janv. 1793 : Blanchard vole en ballon à Philadelphie", tip: "Jean-Pierre Blanchard réussit le premier vol en ballon en Amérique du Nord" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
   { id: "valentin", from: "02-14", to: "02-14", emo: "💌", fete: "Saint-Valentin" },
   { id: "femmes", from: "03-08", to: "03-08", emo: "✊", fete: "Journée internationale des droits des femmes" },
