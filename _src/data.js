@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 25 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 26 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -1412,15 +1412,15 @@ var POLLS_MAJ = "22 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "26 déc.", k: "agenda", t: "Teddy Riner tient au Gosier (Guadeloupe) son 1er meeting de campagne le 26 décembre, puis poursuit sa tournée aux Antilles jusqu’au 31.", s: "AFP via Europe 1", u: "https://www.europe1.fr/politique/2027-teddy-riner-organise-son-premier-meeting-de-campagne-en-guadeloupe-samedi-1263479" },
+  { d: "25 déc.", k: "agenda", t: "LFI chiffre de 1,4 à 2 M€ le surcoût du changement de dates pour sa campagne : 1,8 million d’affiches et 18 millions de tracts à jeter.", s: "La Dépêche", u: "https://www.ladepeche.fr/2026/12/25/direct-presidentielle-2027-lfi-evalue-le-surcout-pour-sa-campagne-du-changement-de-dates-entre-14-et-2-millions-deuros-13719647.php" },
   { d: "24 déc.", k: "declare", t: "Delphine Batho se dit « la seule candidate » écologiste et assure que ses parrainages « avancent pas mal ». 1re mesure : interdire les pesticides cancérogènes.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/seule-candidate-ecologiste-batho-assure-que-ses-parrainages-avancent-pas-mal-d6e242f0aab75b9959f53dd5afbf0cde" },
   { d: "23 déc.", k: "agenda", t: "L’Élysée avance la présidentielle d’une semaine : 1er tour le 11 avril, 2nd tour le 25 avril 2027. Retailleau et Glucksmann approuvent, LFI critique.", s: "Reuters via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-2027-27ff4a8f2e39ac32f68acf465253453b" },
   { d: "22 déc.", k: "declare", t: "Bruno Le Maire renonce à être candidat pour ne pas « ajouter de la confusion à la confusion ». Il salue la candidature de David Lisnard, avec des réserves.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-bruno-le-maire-renonce-et-defend-les-positions-de-lisnard-a73f2b05eb755549d2f4d0a7ab4b7e15" },
-  { d: "22 déc.", k: "declare", t: "Opposé à l’accord des Écologistes avec LFI, le militant marseillais anti-narcotrafic Amine Kessaci quitte le parti et rallie Raphaël Glucksmann.", s: "AFP via Sud Radio", u: "https://www.sudradio.fr/societe/amine-kessaci-ex-les-ecologistes-annonce-son-soutien-a-raphael-glucksmann" },
-  { d: "21 déc.", k: "debat", t: "Sondage Toluna Harris : Le Pen 31-32 %, Mélenchon 18-19 %, Lisnard 17-18 %. À Colmar, Édouard Philippe (6-8 %) estime que rien n’est « plié ».", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/presidentielle-des-sondages-decevants-ne-veulent-pas-dire-que-c-est-plie-estime-edouard-philippe-d44c354a611eb1047b338a74ab4f6d87" },
   { d: "À venir", k: "agenda", t: "9 janv. : Mélenchon près de Montpellier · 12 janv. : débat de candidats de la droite et du centre · 16 janv. : Le Pen à Vannes.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
 ];
 
-var NEWS_MAJ = "25 décembre 2026";
+var NEWS_MAJ = "26 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1478,6 +1478,7 @@ var FETES = [
   { id: "galilee", from: "01-07", to: "01-07", emo: "🔭", anim: ["rebond"], q: "#1e3a8a", fete: "7 janv. 1610 : Galilée observe les lunes de Jupiter", tip: "Avec sa lunette, il repère près de Jupiter des « étoiles » qui sont ses satellites" },
   { id: "hawking", from: "01-08", to: "01-08", emo: "🌌", anim: ["clignote"], q: "#312e81", fete: "8 janv. 1942 : naissance de Stephen Hawking", tip: "Physicien britannique, spécialiste des trous noirs et de l’origine de l’Univers" },
   { id: "montgolfiere", from: "01-09", to: "01-09", emo: "🎈", anim: ["rebond"], q: "#c2410c", fete: "9 janv. 1793 : Blanchard vole en ballon à Philadelphie", tip: "Jean-Pierre Blanchard réussit le premier vol en ballon en Amérique du Nord" },
+  { id: "metro-londres", from: "01-10", to: "01-10", emo: "🚇", anim: ["rebond"], q: "#b91c1c", fete: "10 janv. 1863 : ouverture du premier métro, à Londres", tip: "La Metropolitan Railway relie Paddington à Farringdon, avec des trains à vapeur" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
   { id: "valentin", from: "02-14", to: "02-14", emo: "💌", fete: "Saint-Valentin" },
   { id: "femmes", from: "03-08", to: "03-08", emo: "✊", fete: "Journée internationale des droits des femmes" },
