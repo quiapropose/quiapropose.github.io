@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 26 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 27 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -142,6 +142,7 @@ var S = {
   reEnf: { s: "Ouest-France (conférence de presse sur la protection de l’enfance)", d: "15 déc. 2026", u: "https://www.ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-je-vais-faire-campagne-de-maniere-extremement-determinee-assure-edouard-philippe-bfd9d516-2405-4484-ac5a-d91c7120ad53" },
   reAse: { s: "Enfance Jeunesse Infos (plan sur l’aide sociale à l’enfance)", d: "16 déc. 2026", u: "https://www.enfancejeunesseinfos.fr/aide-sociale-a-lenfance-bruno-retailleau-veut-en-finir-avec-une-loterie-territoriale/" },
   riTls: { s: "AFP via Boursorama (déplacement à Toulouse sur l’industrie)", d: "16 déc. 2026", u: "https://www.boursorama.com/bourse/actualites/teddy-riner-reprend-sa-campagne-a-toulouse-apres-15-jours-discrets-41ad49c0f5aabf51170833950968ad8d" },
+  riEau: { s: "France-Guyane (entretien à France-Antilles et France-Guyane, eau en Guadeloupe)", d: "25 déc. 2026", u: "https://www.franceguyane.fr/actualite/fil-info/teddy-riner-on-ne-peut-pas-promettre-aux-ultramarins-et-ne-rien-faire-derriere-1104240.php" },
   ndPea: { s: "Europe 1 (« Objectif Élysée 2027 », péages et autoroutes)", d: "15 déc. 2026", u: "https://www.europe1.fr/politique/en-direct-objectif-elysee-2027-nicolas-dupont-aignan-souhaite-supprimer-les-peages-et-mettre-une-taxe-sur-les-camions-etrangers-1258793" },
   ndNai: { s: "Europe 1 (« Objectif Élysée 2027 », retraites)", d: "15 déc. 2026", u: "https://europe1.fr/politique/en-direct-objectif-elysee-2027-nicolas-dupont-aignan-est-linvite-de-laurence-ferrari-ce-mardi-1258793" },
   glFlo: { s: "AFP via L’essentiel (déplacement à Florange sur l’industrie)", d: "17 déc. 2026", u: "https://www.lessentiel.lu/fr/story/francegrand-est-glucksmann-en-visite-chez-arcelormittal-a-deux-pas-du-luxembourg-103687377" },
@@ -1240,6 +1241,7 @@ var RAW = [
   ["retailleau","Sécurité","Vérifier chaque année, dans un fichier national unique, les professionnels et les bénévoles qui travaillent avec des enfants.","reEnf"],
   ["retailleau","Famille","Réduire de 15 %, en un quinquennat, le nombre de mineurs confiés à l’aide sociale à l’enfance, en misant sur la prévention.","reAse"],
   ["riner","Économie","Conclure un pacte entre la jeunesse et l’industrie, avec des normes simplifiées et des charges patronales réduites.","riTls"],
+  ["riner","Santé","Régler la crise de l’eau en Guadeloupe en moins de trois ans, avec 2 à 2,5 milliards d’euros, récupération des eaux usées comprise.","riEau"],
   ["dupont","Transports","Supprimer les péages et taxer les camions étrangers pour financer l’entretien des autoroutes.","ndPea"],
   ["dupont","Retraites","Placer 10 000 euros à chaque naissance dans un fonds public de capitalisation, bloqués jusqu’à 60 ans.","ndNai"],
   ["glucksmann","Économie","Porter la part de l’industrie de 10 à 12 % du PIB.","glFlo"],
@@ -1412,7 +1414,7 @@ var POLLS_MAJ = "22 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
-  { d: "26 déc.", k: "agenda", t: "Teddy Riner tient au Gosier (Guadeloupe) son 1er meeting de campagne le 26 décembre, puis poursuit sa tournée aux Antilles jusqu’au 31.", s: "AFP via Europe 1", u: "https://www.europe1.fr/politique/2027-teddy-riner-organise-son-premier-meeting-de-campagne-en-guadeloupe-samedi-1263479" },
+  { d: "26 déc.", k: "mesure", t: "Teddy Riner tient au Gosier son 1er meeting et promet 2 à 2,5 Md€ pour régler la crise de l’eau en Guadeloupe « en moins de trois ans ».", s: "France-Guyane", u: "https://www.franceguyane.fr/actualite/fil-info/teddy-riner-on-ne-peut-pas-promettre-aux-ultramarins-et-ne-rien-faire-derriere-1104240.php" },
   { d: "25 déc.", k: "agenda", t: "LFI chiffre de 1,4 à 2 M€ le surcoût du changement de dates pour sa campagne : 1,8 million d’affiches et 18 millions de tracts à jeter.", s: "La Dépêche", u: "https://www.ladepeche.fr/2026/12/25/direct-presidentielle-2027-lfi-evalue-le-surcout-pour-sa-campagne-du-changement-de-dates-entre-14-et-2-millions-deuros-13719647.php" },
   { d: "24 déc.", k: "declare", t: "Delphine Batho se dit « la seule candidate » écologiste et assure que ses parrainages « avancent pas mal ». 1re mesure : interdire les pesticides cancérogènes.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/seule-candidate-ecologiste-batho-assure-que-ses-parrainages-avancent-pas-mal-d6e242f0aab75b9959f53dd5afbf0cde" },
   { d: "23 déc.", k: "agenda", t: "L’Élysée avance la présidentielle d’une semaine : 1er tour le 11 avril, 2nd tour le 25 avril 2027. Retailleau et Glucksmann approuvent, LFI critique.", s: "Reuters via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-2027-27ff4a8f2e39ac32f68acf465253453b" },
@@ -1420,7 +1422,7 @@ var NEWS = [
   { d: "À venir", k: "agenda", t: "9 janv. : Mélenchon près de Montpellier · 12 janv. : débat de candidats de la droite et du centre · 16 janv. : Le Pen à Vannes.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
 ];
 
-var NEWS_MAJ = "26 décembre 2026";
+var NEWS_MAJ = "27 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1479,6 +1481,7 @@ var FETES = [
   { id: "hawking", from: "01-08", to: "01-08", emo: "🌌", anim: ["clignote"], q: "#312e81", fete: "8 janv. 1942 : naissance de Stephen Hawking", tip: "Physicien britannique, spécialiste des trous noirs et de l’origine de l’Univers" },
   { id: "montgolfiere", from: "01-09", to: "01-09", emo: "🎈", anim: ["rebond"], q: "#c2410c", fete: "9 janv. 1793 : Blanchard vole en ballon à Philadelphie", tip: "Jean-Pierre Blanchard réussit le premier vol en ballon en Amérique du Nord" },
   { id: "metro-londres", from: "01-10", to: "01-10", emo: "🚇", anim: ["rebond"], q: "#b91c1c", fete: "10 janv. 1863 : ouverture du premier métro, à Londres", tip: "La Metropolitan Railway relie Paddington à Farringdon, avec des trains à vapeur" },
+  { id: "insuline", from: "01-11", to: "01-11", emo: "💉", anim: ["clignote"], q: "#0369a1", fete: "11 janv. 1922 : première injection d’insuline", tip: "À Toronto, un adolescent diabétique est le premier patient traité à l’insuline" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
   { id: "valentin", from: "02-14", to: "02-14", emo: "💌", fete: "Saint-Valentin" },
   { id: "femmes", from: "03-08", to: "03-08", emo: "✊", fete: "Journée internationale des droits des femmes" },
