@@ -1112,7 +1112,9 @@ var EXPL = {
   "Rédiger un nouveau livre blanc de la défense en 2027 et réexaminer les programmes militaires.": "Un livre blanc fixe la stratégie de défense du pays pour plusieurs années. Le dernier date de 2013 ; depuis, l’État a publié des « revues stratégiques ». Les programmes d’armement seraient revus à cette occasion, avec une place accrue pour les drones et l’IA.",
   "Supprimer le code des marchés publics quand l’Union européenne aura adopté son règlement sur le sujet.": "Ce code, devenu « code de la commande publique », fixe les règles d’achat de l’État et des collectivités. La Commission européenne a proposé en septembre 2026 un règlement qui s’appliquerait directement dans toute l’Union ; il est encore en discussion.",
   "Laisser chaque assuré choisir entre la Sécurité sociale et un assureur privé dès le premier euro.": "Chacun pourrait garder l’Assurance maladie publique, avec une complémentaire, ou confier toute sa couverture santé à un assureur privé. Aujourd’hui, l’affiliation à la Sécurité sociale est obligatoire ; les mutuelles et assureurs privés ne font que la compléter.",
-  "Verser aux écoles un « crédit éducation » par enfant inscrit, plus élevé pour les enfants de milieux pauvres.": "L’État verserait à l’école une somme pour chaque élève, dans l’établissement choisi par les parents. Aujourd’hui, l’État finance surtout l’école en payant directement les enseignants, dans le public comme dans le privé sous contrat."
+  "Verser aux écoles un « crédit éducation » par enfant inscrit, plus élevé pour les enfants de milieux pauvres.": "L’État verserait à l’école une somme pour chaque élève, dans l’établissement choisi par les parents. Aujourd’hui, l’État finance surtout l’école en payant directement les enseignants, dans le public comme dans le privé sous contrat.",
+  "Rétablir le septennat, renouvelable une fois.": "Le mandat présidentiel passerait de cinq à sept ans, comme avant la réforme de 2000, et pourrait être exercé deux fois de suite, soit quatorze ans au plus. Aujourd’hui, il dure cinq ans, renouvelable une fois.",
+  "Interdire le Syndicat de la magistrature.": "Le Syndicat de la magistrature, créé en 1968, est l’un des syndicats de juges et de procureurs. Les magistrats ont aujourd’hui le droit de se syndiquer : la mesure vise ce syndicat précis, pas le droit syndical des magistrats."
 };
 
 /* « Et la Constitution ? » : mesures qui demandent de réviser la Constitution, ou qui s'y heurtent en l'état.
@@ -1168,7 +1170,8 @@ var CONSTIT = {
   "Passer à 500 députés et environ 100 sénateurs.": ["Pas besoin de réviser la Constitution", "L’article 24 fixe seulement un maximum (577 députés, 348 sénateurs) : une loi organique suffit pour réduire leur nombre.", "const"],
   "Élire l’Assemblée nationale à la proportionnelle.": ["Pas besoin de réviser la Constitution", "La Constitution ne fixe pas le mode de scrutin des députés : une loi suffit, comme lors des législatives de 1986.", "const"],
   "Permettre au président de soumettre au référendum tout projet de loi, sauf les lois constitutionnelles.": ["Il faut réviser la Constitution", "L’article 11 n’autorise le référendum que sur certains sujets : l’étendre à tout projet de loi demande de modifier cet article.", "const"],
-  "Ne plus faire siéger les anciens présidents de la République au Conseil constitutionnel.": ["Il faut réviser la Constitution", "L’article 56 fait des anciens présidents de la République des membres de droit à vie du Conseil constitutionnel : y mettre fin demande de modifier cet article.", "const"]
+  "Ne plus faire siéger les anciens présidents de la République au Conseil constitutionnel.": ["Il faut réviser la Constitution", "L’article 56 fait des anciens présidents de la République des membres de droit à vie du Conseil constitutionnel : y mettre fin demande de modifier cet article.", "const"],
+  "Rétablir le septennat, renouvelable une fois.": ["Il faut réviser la Constitution", "L’article 6 fixe à cinq ans le mandat du président.", "const"]
 };
 
 /* « Combien ça coûte ? » : estimations SOURCÉES uniquement (chiffrage indépendant ou chiffre annoncé par le candidat).
@@ -2291,5 +2294,7 @@ var EST = {
   "Rédiger un nouveau livre blanc de la défense en 2027 et réexaminer les programmes militaires.": ["nc", null, "Travail de planification ; l’effet budgétaire dépend des programmes revus, non précisés."],
   "Supprimer le code des marchés publics quand l’Union européenne aura adopté son règlement sur le sujet.": ["nc", null, "Règle d’achat public ; effet dépendant d’un règlement européen non encore adopté."],
   "Laisser chaque assuré choisir entre la Sécurité sociale et un assureur privé dès le premier euro.": ["nc", null, "Effet dépendant du nombre d’assurés qui partiraient, de leur état de santé et des cotisations transférées, non précisés."],
-  "Verser aux écoles un « crédit éducation » par enfant inscrit, plus élevé pour les enfants de milieux pauvres.": ["nc", null, "Montant du crédit et articulation avec les financements actuels des établissements non précisés."]
+  "Verser aux écoles un « crédit éducation » par enfant inscrit, plus élevé pour les enfants de milieux pauvres.": ["nc", null, "Montant du crédit et articulation avec les financements actuels des établissements non précisés."],
+  "Rétablir le septennat, renouvelable une fois.": ["nc", null, "Réforme constitutionnelle de la durée du mandat, sans effet budgétaire direct notable."],
+  "Interdire le Syndicat de la magistrature.": ["nc", null, "Mesure touchant à l’organisation syndicale des magistrats, sans dépense ni recette publique directe notable."]
 };
