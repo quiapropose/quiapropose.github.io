@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 28 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 29 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -1417,15 +1417,15 @@ var POLLS_MAJ = "22 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "28 déc.", k: "debat", t: "Après les frappes américaines sur Cuba, Glucksmann, Le Pen, Mélenchon, Philippe et Roussel les condamnent et pressent la France de réagir.", s: "AFP via La Libre", u: "https://www.lalibre.be/international/europe/elections-france/2026/12/28/lattaque-americaine-a-cuba-fait-reagir-les-candidats-a-la-presidentielle-en-france-MTJDY6V7WVA77FPO4W4J7IABK4/" },
   { d: "28 déc.", k: "mesure", t: "Dans Le Grand Continent, David Lisnard promet le retour du septennat, des ordonnances dès l’été 2027 et l’interdiction du Syndicat de la magistrature.", s: "Le Grand Continent", u: "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/" },
   { d: "27 déc.", k: "declare", t: "Dans La Tribune Dimanche, 120 personnalités, dont 63 élus, appellent à la victoire de Dominique de Villepin, candidat de La France humaniste.", s: "Echos Plus", u: "https://echosplus.com/2026/12/27/presidentielle-2027-120-personnalites-apportent-leur-soutien-a-dominique-de-villepin/" },
-  { d: "26 déc.", k: "mesure", t: "Teddy Riner tient au Gosier son 1er meeting et promet 2 à 2,5 Md€ pour régler la crise de l’eau en Guadeloupe « en moins de trois ans ».", s: "France-Guyane", u: "https://www.franceguyane.fr/actualite/fil-info/teddy-riner-on-ne-peut-pas-promettre-aux-ultramarins-et-ne-rien-faire-derriere-1104240.php" },
+  { d: "26 déc.", k: "mesure", t: "Teddy Riner tient son 1er meeting en Guadeloupe et promet 2 à 2,5 Md€ pour y régler la crise de l’eau « en moins de trois ans ».", s: "France-Guyane", u: "https://www.franceguyane.fr/actualite/fil-info/teddy-riner-on-ne-peut-pas-promettre-aux-ultramarins-et-ne-rien-faire-derriere-1104240.php" },
   { d: "24 déc.", k: "declare", t: "Delphine Batho se dit « la seule candidate » écologiste et assure que ses parrainages « avancent pas mal ». 1re mesure : interdire les pesticides cancérogènes.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/seule-candidate-ecologiste-batho-assure-que-ses-parrainages-avancent-pas-mal-d6e242f0aab75b9959f53dd5afbf0cde" },
-  { d: "23 déc.", k: "agenda", t: "L’Élysée avance la présidentielle d’une semaine : 1er tour le 11 avril, 2nd tour le 25 avril 2027. Retailleau et Glucksmann approuvent, LFI critique.", s: "Reuters via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-2027-27ff4a8f2e39ac32f68acf465253453b" },
   { d: "À venir", k: "agenda", t: "9 janv. : Mélenchon près de Montpellier · 12 janv. : débat de candidats de la droite et du centre · 16 janv. : Le Pen à Vannes.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
 ];
 
-var NEWS_MAJ = "28 décembre 2026";
+var NEWS_MAJ = "29 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1486,6 +1486,7 @@ var FETES = [
   { id: "metro-londres", from: "01-10", to: "01-10", emo: "🚇", anim: ["rebond"], q: "#b91c1c", fete: "10 janv. 1863 : ouverture du premier métro, à Londres", tip: "La Metropolitan Railway relie Paddington à Farringdon, avec des trains à vapeur" },
   { id: "insuline", from: "01-11", to: "01-11", emo: "💉", anim: ["clignote"], q: "#0369a1", fete: "11 janv. 1922 : première injection d’insuline", tip: "À Toronto, un adolescent diabétique est le premier patient traité à l’insuline" },
   { id: "perrault", from: "01-12", to: "01-12", emo: "🎃", anim: ["rebond"], q: "#7c3aed", fete: "12 janv. 1628 : naissance de Charles Perrault", tip: "L’auteur des « Contes de ma mère l’Oye » : Cendrillon, le Petit Chaperon rouge…" },
+  { id: "opera-radio", from: "01-13", to: "01-13", emo: "🎙️", anim: ["clignote"], q: "#9f1239", fete: "13 janv. 1910 : 1er opéra diffusé en direct à la radio", tip: "Depuis le Metropolitan Opera de New York, avec le ténor Enrico Caruso" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
   { id: "valentin", from: "02-14", to: "02-14", emo: "💌", fete: "Saint-Valentin" },
   { id: "femmes", from: "03-08", to: "03-08", emo: "✊", fete: "Journée internationale des droits des femmes" },
