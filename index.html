@@ -1649,7 +1649,7 @@ body.playing .ticker { display: none; }
 </footer>
 
 <script>
-/* Données : candidats, sources et mesures. État au 29 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 30 décembre 2026. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -1808,6 +1808,7 @@ var S = {
   liAfp10: { s: "AFP via La Gazette France (« L’Heure de vérité », France 2)", d: "10 déc. 2026", u: "https://www.lagazettefrance.fr/article/secu-ouverte-au-prive-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-precise-son-programme" },
   glGc: { s: "Le Grand Continent (entretien sur les institutions)", d: "18 déc. 2026", u: "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/" },
   atZero: { s: "Site de campagne de Gabriel Attal (entretien au Parisien)", d: "3 juil. 2026", u: "https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037" },
+  riMtg: { s: "AFP via LCP (1er meeting, aux Abymes, en Guadeloupe)", d: "26 déc. 2026", u: "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting" },
   lpUkr: { s: "LCP (« Conversation française »)", d: "19 déc. 2026", u: "https://lcp.fr/programmes/conversation-francaise/conversation-francaise-marine-le-pen-et-marc-levy-445412" }
 };
 
@@ -2913,7 +2914,10 @@ var RAW = [
   ["glucksmann","Institutions","Faire élire le président du Conseil constitutionnel par les membres du Conseil, et non plus le faire nommer par le chef de l’État.","glGc"],
   ["glucksmann","Europe","Supprimer le droit de veto des États au Conseil européen.","glGc"],
   ["attal","Budget","Geler temporairement les prestations sociales dès le budget 2028, en protégeant les petites retraites.","atZero"],
-  ["lepen","International","Continuer à livrer des armes à l’Ukraine, à lui fournir une aide humanitaire et à former ses militaires, sans promettre de nouveaux financements.","lpUkr"]
+  ["lepen","International","Continuer à livrer des armes à l’Ukraine, à lui fournir une aide humanitaire et à former ses militaires, sans promettre de nouveaux financements.","lpUkr"],
+  ["riner","Économie","Faire choisir dix produits de première nécessité par les associations de consommateurs, puis charger les préfets de négocier leurs prix avec la grande distribution.","riMtg"],
+  ["riner","Éducation","Recentrer l’école sur la lecture, l’écriture, le calcul, la course et la connaissance de La Marseillaise.","riMtg"],
+  ["riner","Santé","Garantir aux familles touchées par le chlordécone un interlocuteur dans leur commune pour leurs demandes d’aide ou d’indemnisation.","riMtg"]
 ];
 
 
@@ -3071,12 +3075,12 @@ var NEWS = [
   { d: "28 déc.", k: "debat", t: "Après les frappes américaines sur Cuba, Glucksmann, Le Pen, Mélenchon, Philippe et Roussel les condamnent et pressent la France de réagir.", s: "AFP via La Libre", u: "https://www.lalibre.be/international/europe/elections-france/2026/12/28/lattaque-americaine-a-cuba-fait-reagir-les-candidats-a-la-presidentielle-en-france-MTJDY6V7WVA77FPO4W4J7IABK4/" },
   { d: "28 déc.", k: "mesure", t: "Dans Le Grand Continent, David Lisnard promet le retour du septennat, des ordonnances dès l’été 2027 et l’interdiction du Syndicat de la magistrature.", s: "Le Grand Continent", u: "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/" },
   { d: "27 déc.", k: "declare", t: "Dans La Tribune Dimanche, 120 personnalités, dont 63 élus, appellent à la victoire de Dominique de Villepin, candidat de La France humaniste.", s: "Echos Plus", u: "https://echosplus.com/2026/12/27/presidentielle-2027-120-personnalites-apportent-leur-soutien-a-dominique-de-villepin/" },
-  { d: "26 déc.", k: "mesure", t: "Teddy Riner tient son 1er meeting en Guadeloupe et promet 2 à 2,5 Md€ pour y régler la crise de l’eau « en moins de trois ans ».", s: "France-Guyane", u: "https://www.franceguyane.fr/actualite/fil-info/teddy-riner-on-ne-peut-pas-promettre-aux-ultramarins-et-ne-rien-faire-derriere-1104240.php" },
+  { d: "26 déc.", k: "mesure", t: "1er meeting de Teddy Riner en Guadeloupe : plan eau de 2 à 2,5 Md€, prix négociés de dix produits essentiels, école recentrée sur les bases.", s: "AFP via LCP", u: "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting" },
   { d: "24 déc.", k: "declare", t: "Delphine Batho se dit « la seule candidate » écologiste et assure que ses parrainages « avancent pas mal ». 1re mesure : interdire les pesticides cancérogènes.", s: "AFP via Boursorama", u: "https://www.boursorama.com/actualite-economique/actualites/seule-candidate-ecologiste-batho-assure-que-ses-parrainages-avancent-pas-mal-d6e242f0aab75b9959f53dd5afbf0cde" },
   { d: "À venir", k: "agenda", t: "9 janv. : Mélenchon près de Montpellier · 12 janv. : débat de candidats de la droite et du centre · 16 janv. : Le Pen à Vannes.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
 ];
 
-var NEWS_MAJ = "29 décembre 2026";
+var NEWS_MAJ = "30 décembre 2026";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -3138,6 +3142,7 @@ var FETES = [
   { id: "insuline", from: "01-11", to: "01-11", emo: "💉", anim: ["clignote"], q: "#0369a1", fete: "11 janv. 1922 : première injection d’insuline", tip: "À Toronto, un adolescent diabétique est le premier patient traité à l’insuline" },
   { id: "perrault", from: "01-12", to: "01-12", emo: "🎃", anim: ["rebond"], q: "#7c3aed", fete: "12 janv. 1628 : naissance de Charles Perrault", tip: "L’auteur des « Contes de ma mère l’Oye » : Cendrillon, le Petit Chaperon rouge…" },
   { id: "opera-radio", from: "01-13", to: "01-13", emo: "🎙️", anim: ["clignote"], q: "#9f1239", fete: "13 janv. 1910 : 1er opéra diffusé en direct à la radio", tip: "Depuis le Metropolitan Opera de New York, avec le ténor Enrico Caruso" },
+  { id: "schweitzer", from: "01-14", to: "01-14", emo: "🩺", anim: ["rebond"], q: "#0f766e", fete: "14 janv. 1875 : naissance d’Albert Schweitzer", tip: "Médecin, organiste et prix Nobel de la paix, né à Kaysersberg, en Alsace" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
   { id: "valentin", from: "02-14", to: "02-14", emo: "💌", fete: "Saint-Valentin" },
   { id: "femmes", from: "03-08", to: "03-08", emo: "✊", fete: "Journée internationale des droits des femmes" },
@@ -4294,7 +4299,10 @@ var EXPL = {
   "Laisser chaque assuré choisir entre la Sécurité sociale et un assureur privé dès le premier euro.": "Chacun pourrait garder l’Assurance maladie publique, avec une complémentaire, ou confier toute sa couverture santé à un assureur privé. Aujourd’hui, l’affiliation à la Sécurité sociale est obligatoire ; les mutuelles et assureurs privés ne font que la compléter.",
   "Verser aux écoles un « crédit éducation » par enfant inscrit, plus élevé pour les enfants de milieux pauvres.": "L’État verserait à l’école une somme pour chaque élève, dans l’établissement choisi par les parents. Aujourd’hui, l’État finance surtout l’école en payant directement les enseignants, dans le public comme dans le privé sous contrat.",
   "Rétablir le septennat, renouvelable une fois.": "Le mandat présidentiel passerait de cinq à sept ans, comme avant la réforme de 2000, et pourrait être exercé deux fois de suite, soit quatorze ans au plus. Aujourd’hui, il dure cinq ans, renouvelable une fois.",
-  "Interdire le Syndicat de la magistrature.": "Le Syndicat de la magistrature, créé en 1968, est l’un des syndicats de juges et de procureurs. Les magistrats ont aujourd’hui le droit de se syndiquer : la mesure vise ce syndicat précis, pas le droit syndical des magistrats."
+  "Interdire le Syndicat de la magistrature.": "Le Syndicat de la magistrature, créé en 1968, est l’un des syndicats de juges et de procureurs. Les magistrats ont aujourd’hui le droit de se syndiquer : la mesure vise ce syndicat précis, pas le droit syndical des magistrats.",
+  "Faire choisir dix produits de première nécessité par les associations de consommateurs, puis charger les préfets de négocier leurs prix avec la grande distribution.": "Les préfets, représentants de l’État dans chaque département, discuteraient avec les supermarchés pour limiter le prix de ces produits (lait, riz, pâtes, œufs…). Dans les Outre-mer, un « bouclier qualité prix » négocié chaque année encadre déjà le prix d’un panier de produits.",
+  "Recentrer l’école sur la lecture, l’écriture, le calcul, la course et la connaissance de La Marseillaise.": "Les programmes de l’école primaire donnent déjà la priorité au français et aux mathématiques, et le sport y est obligatoire. L’apprentissage de La Marseillaise et de son histoire est au programme depuis une loi de 2005.",
+  "Garantir aux familles touchées par le chlordécone un interlocuteur dans leur commune pour leurs demandes d’aide ou d’indemnisation.": "Le chlordécone, un insecticide utilisé dans les bananeraies de Guadeloupe et de Martinique jusqu’en 1993, pollue encore sols et eaux. Aujourd’hui, les demandes d’indemnisation passent par un fonds national pour les victimes de pesticides, et non par les mairies."
 };
 
 /* « Et la Constitution ? » : mesures qui demandent de réviser la Constitution, ou qui s'y heurtent en l'état.
@@ -5476,7 +5484,10 @@ var EST = {
   "Laisser chaque assuré choisir entre la Sécurité sociale et un assureur privé dès le premier euro.": ["nc", null, "Effet dépendant du nombre d’assurés qui partiraient, de leur état de santé et des cotisations transférées, non précisés."],
   "Verser aux écoles un « crédit éducation » par enfant inscrit, plus élevé pour les enfants de milieux pauvres.": ["nc", null, "Montant du crédit et articulation avec les financements actuels des établissements non précisés."],
   "Rétablir le septennat, renouvelable une fois.": ["nc", null, "Réforme constitutionnelle de la durée du mandat, sans effet budgétaire direct notable."],
-  "Interdire le Syndicat de la magistrature.": ["nc", null, "Mesure touchant à l’organisation syndicale des magistrats, sans dépense ni recette publique directe notable."]
+  "Interdire le Syndicat de la magistrature.": ["nc", null, "Mesure touchant à l’organisation syndicale des magistrats, sans dépense ni recette publique directe notable."],
+  "Faire choisir dix produits de première nécessité par les associations de consommateurs, puis charger les préfets de négocier leurs prix avec la grande distribution.": ["nc", null, "Négociation des prix avec la distribution, sans dépense publique précisée."],
+  "Recentrer l’école sur la lecture, l’écriture, le calcul, la course et la connaissance de La Marseillaise.": ["nc", null, "Réorientation des programmes scolaires, sans moyens nouveaux précisés."],
+  "Garantir aux familles touchées par le chlordécone un interlocuteur dans leur commune pour leurs demandes d’aide ou d’indemnisation.": ["cout", 0, "Accueil et accompagnement dans les communes concernées, coût de fonctionnement limité."]
 };
 
 </script>
