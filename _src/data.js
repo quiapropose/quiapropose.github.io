@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 31 décembre 2026. */
+/* Données : candidats, sources et mesures. État au 1er janvier 2027. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -1421,15 +1421,15 @@ var POLLS_MAJ = "22 décembre 2026";
 
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
+  { d: "31 déc.", k: "debat", t: "À 100 jours du 1er tour, Marine Le Pen présente ses vœux : « Le moment des choix arrive ». Elle appelle à voter les 11 et 25 avril.", s: "AFP via Europe 1", u: "https://www.europe1.fr/politique/le-moment-des-choix-arrive-marine-le-pen-forme-des-voeux-desperance-a-100-jours-de-la-presidentielle-1266850" },
   { d: "29 déc.", k: "declare", t: "L’équipe de Raphaël Glucksmann annonce plus de 1 000 intentions de parrainage d’élus. Il faut 500 signatures, à déposer d’ici le 5 mars.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lequipe-de-campagne-de-raphael-glucksmann-annonce-avoir-depasse-les-1-000-promesses-de-parrainage-delus-b7154d28-038f-11f2-9efb-48a3d252f214" },
   { d: "28 déc.", k: "debat", t: "Après les frappes américaines sur Cuba, Glucksmann, Le Pen, Mélenchon, Philippe et Roussel les condamnent et pressent la France de réagir.", s: "AFP via La Libre", u: "https://www.lalibre.be/international/europe/elections-france/2026/12/28/lattaque-americaine-a-cuba-fait-reagir-les-candidats-a-la-presidentielle-en-france-MTJDY6V7WVA77FPO4W4J7IABK4/" },
   { d: "28 déc.", k: "mesure", t: "Dans Le Grand Continent, David Lisnard promet le retour du septennat, des ordonnances dès l’été 2027 et l’interdiction du Syndicat de la magistrature.", s: "Le Grand Continent", u: "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/" },
   { d: "27 déc.", k: "declare", t: "Dans La Tribune Dimanche, 120 personnalités, dont 63 élus, appellent à la victoire de Dominique de Villepin, candidat de La France humaniste.", s: "Echos Plus", u: "https://echosplus.com/2026/12/27/presidentielle-2027-120-personnalites-apportent-leur-soutien-a-dominique-de-villepin/" },
-  { d: "26 déc.", k: "mesure", t: "1er meeting de Teddy Riner en Guadeloupe : plan eau de 2 à 2,5 Md€, prix négociés de dix produits essentiels, école recentrée sur les bases.", s: "AFP via LCP", u: "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting" },
   { d: "À venir", k: "agenda", t: "9 janv. : Mélenchon près de Montpellier · 12 janv. : débat de candidats de la droite et du centre · 16 janv. : Le Pen à Vannes.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
 ];
 
-var NEWS_MAJ = "31 décembre 2026";
+var NEWS_MAJ = "1er janvier 2027";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1493,6 +1493,7 @@ var FETES = [
   { id: "opera-radio", from: "01-13", to: "01-13", emo: "🎙️", anim: ["clignote"], q: "#9f1239", fete: "13 janv. 1910 : 1er opéra diffusé en direct à la radio", tip: "Depuis le Metropolitan Opera de New York, avec le ténor Enrico Caruso" },
   { id: "schweitzer", from: "01-14", to: "01-14", emo: "🩺", anim: ["rebond"], q: "#0f766e", fete: "14 janv. 1875 : naissance d’Albert Schweitzer", tip: "Médecin, organiste et prix Nobel de la paix, né à Kaysersberg, en Alsace" },
   { id: "moliere", from: "01-15", to: "01-15", emo: "🪶", anim: ["rebond"], q: "#9a3412", fete: "15 janv. 1622 : baptême de Molière, à Paris", tip: "Jean-Baptiste Poquelin, auteur du « Misanthrope » et du « Malade imaginaire »" },
+  { id: "don-quichotte", from: "01-16", to: "01-16", emo: "🐴", anim: ["rebond"], q: "#b45309", fete: "16 janv. 1605 : parution de « Don Quichotte »", tip: "Le roman de Miguel de Cervantès paraît à Madrid" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
   { id: "valentin", from: "02-14", to: "02-14", emo: "💌", fete: "Saint-Valentin" },
   { id: "femmes", from: "03-08", to: "03-08", emo: "✊", fete: "Journée internationale des droits des femmes" },
