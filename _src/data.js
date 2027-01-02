@@ -1,4 +1,4 @@
-/* Données : candidats, sources et mesures. État au 1er janvier 2027. */
+/* Données : candidats, sources et mesures. État au 2 janvier 2027. */
 var C = [
   { id: "arthaud", name: "Nathalie Arthaud", ini: "NA", party: "Lutte ouvrière" },
   { id: "asselineau", name: "François Asselineau", ini: "FA", party: "UPR" },
@@ -158,7 +158,9 @@ var S = {
   glGc: { s: "Le Grand Continent (entretien sur les institutions)", d: "18 déc. 2026", u: "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/" },
   atZero: { s: "Site de campagne de Gabriel Attal (entretien au Parisien)", d: "3 juil. 2026", u: "https://attalpresident.fr/actualites/dans-le-parisien-gabriel-attal-vise-le-zero-deficit-en-2037" },
   riMtg: { s: "AFP via LCP (1er meeting, aux Abymes, en Guadeloupe)", d: "26 déc. 2026", u: "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting" },
-  lpUkr: { s: "LCP (« Conversation française »)", d: "19 déc. 2026", u: "https://lcp.fr/programmes/conversation-francaise/conversation-francaise-marine-le-pen-et-marc-levy-445412" }
+  lpUkr: { s: "LCP (« Conversation française »)", d: "19 déc. 2026", u: "https://lcp.fr/programmes/conversation-francaise/conversation-francaise-marine-le-pen-et-marc-levy-445412" },
+  atBur: { s: "Site de campagne de Gabriel Attal (courrier aux buralistes)", d: "30 déc. 2026", u: "https://attalpresident.fr/actualites/buralistes-courrier-gabriel-attal-sandra-diniz" },
+  atImmo: { s: "Site de campagne de Gabriel Attal (courrier aux agents immobiliers)", d: "29 déc. 2026", u: "https://attalpresident.fr/actualites/agents-immobiliers-courrier-gabriel-attal-xavier-lepine" }
 };
 
 // [candidat, thème, mesure reformulée, clé source]
@@ -1266,7 +1268,13 @@ var RAW = [
   ["lepen","International","Continuer à livrer des armes à l’Ukraine, à lui fournir une aide humanitaire et à former ses militaires, sans promettre de nouveaux financements.","lpUkr"],
   ["riner","Économie","Faire choisir dix produits de première nécessité par les associations de consommateurs, puis charger les préfets de négocier leurs prix avec la grande distribution.","riMtg"],
   ["riner","Éducation","Recentrer l’école sur la lecture, l’écriture, le calcul, la course et la connaissance de La Marseillaise.","riMtg"],
-  ["riner","Santé","Garantir aux familles touchées par le chlordécone un interlocuteur dans leur commune pour leurs demandes d’aide ou d’indemnisation.","riMtg"]
+  ["riner","Santé","Garantir aux familles touchées par le chlordécone un interlocuteur dans leur commune pour leurs demandes d’aide ou d’indemnisation.","riMtg"],
+  ["attal","Fiscalité","Suspendre pendant cinq ans toute hausse de la fiscalité sur le tabac.","atBur"],
+  ["attal","Sécurité","Doter chaque ville de plus de 10 000 habitants d’une police municipale armée et formée.","atBur"],
+  ["attal","Logement","Exonérer d’impôt sur la plus-value, pendant deux ans, les ventes de logements.","atImmo"],
+  ["attal","Logement","Créer une Banque nationale pour le logement, qui achète jusqu’à la moitié du bien avec l’acheteur.","atImmo"],
+  ["attal","Logement","Étendre la garantie Visale pour que l’État se porte caution de tous les locataires.","atImmo"],
+  ["attal","Logement","Confier à l’État le recouvrement des loyers impayés.","atImmo"]
 ];
 
 
@@ -1422,14 +1430,14 @@ var POLLS_MAJ = "22 décembre 2026";
 /* Fil info (bandeau du haut) : les plus récents d'abord. k = declare | programme | mesure | agenda | insolite | debat */
 var NEWS = [
   { d: "31 déc.", k: "debat", t: "À 100 jours du 1er tour, Marine Le Pen présente ses vœux : « Le moment des choix arrive ». Elle appelle à voter les 11 et 25 avril.", s: "AFP via Europe 1", u: "https://www.europe1.fr/politique/le-moment-des-choix-arrive-marine-le-pen-forme-des-voeux-desperance-a-100-jours-de-la-presidentielle-1266850" },
+  { d: "30 déc.", k: "mesure", t: "Dans des courriers publiés sur son site, Gabriel Attal propose une pause de cinq ans des hausses de taxes sur le tabac et une banque publique du logement.", s: "Site de Gabriel Attal", u: "https://attalpresident.fr/actualites/buralistes-courrier-gabriel-attal-sandra-diniz" },
   { d: "29 déc.", k: "declare", t: "L’équipe de Raphaël Glucksmann annonce plus de 1 000 intentions de parrainage d’élus. Il faut 500 signatures, à déposer d’ici le 5 mars.", s: "Ouest-France", u: "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-lequipe-de-campagne-de-raphael-glucksmann-annonce-avoir-depasse-les-1-000-promesses-de-parrainage-delus-b7154d28-038f-11f2-9efb-48a3d252f214" },
   { d: "28 déc.", k: "debat", t: "Après les frappes américaines sur Cuba, Glucksmann, Le Pen, Mélenchon, Philippe et Roussel les condamnent et pressent la France de réagir.", s: "AFP via La Libre", u: "https://www.lalibre.be/international/europe/elections-france/2026/12/28/lattaque-americaine-a-cuba-fait-reagir-les-candidats-a-la-presidentielle-en-france-MTJDY6V7WVA77FPO4W4J7IABK4/" },
   { d: "28 déc.", k: "mesure", t: "Dans Le Grand Continent, David Lisnard promet le retour du septennat, des ordonnances dès l’été 2027 et l’interdiction du Syndicat de la magistrature.", s: "Le Grand Continent", u: "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/" },
-  { d: "27 déc.", k: "declare", t: "Dans La Tribune Dimanche, 120 personnalités, dont 63 élus, appellent à la victoire de Dominique de Villepin, candidat de La France humaniste.", s: "Echos Plus", u: "https://echosplus.com/2026/12/27/presidentielle-2027-120-personnalites-apportent-leur-soutien-a-dominique-de-villepin/" },
   { d: "À venir", k: "agenda", t: "9 janv. : Mélenchon près de Montpellier · 12 janv. : débat de candidats de la droite et du centre · 16 janv. : Le Pen à Vannes.", s: "Votons 2027", u: "https://votons-2027.fr/agenda" }
 ];
 
-var NEWS_MAJ = "1er janvier 2027";
+var NEWS_MAJ = "2 janvier 2027";
 
 /* Déguisements du titre selon la date (comme les doodles). from/to au format MM-JJ.
    draw = dessin posé sur le « Q » (bonnet, pelerin) ou emo = un emoji à la place ; side = grand dessin après le « ? » (dinde) ;
@@ -1494,6 +1502,7 @@ var FETES = [
   { id: "schweitzer", from: "01-14", to: "01-14", emo: "🩺", anim: ["rebond"], q: "#0f766e", fete: "14 janv. 1875 : naissance d’Albert Schweitzer", tip: "Médecin, organiste et prix Nobel de la paix, né à Kaysersberg, en Alsace" },
   { id: "moliere", from: "01-15", to: "01-15", emo: "🪶", anim: ["rebond"], q: "#9a3412", fete: "15 janv. 1622 : baptême de Molière, à Paris", tip: "Jean-Baptiste Poquelin, auteur du « Misanthrope » et du « Malade imaginaire »" },
   { id: "don-quichotte", from: "01-16", to: "01-16", emo: "🐴", anim: ["rebond"], q: "#b45309", fete: "16 janv. 1605 : parution de « Don Quichotte »", tip: "Le roman de Miguel de Cervantès paraît à Madrid" },
+  { id: "cercle-antarctique", from: "01-17", to: "01-17", emo: "🧊", anim: ["clignote"], q: "#0891b2", fete: "17 janv. 1773 : 1er passage du cercle antarctique", tip: "L’expédition de James Cook, à bord de la Resolution, franchit le cercle polaire antarctique" },
   { id: "chandeleur", from: "02-02", to: "02-02", emo: "🥞", fete: "Chandeleur" },
   { id: "valentin", from: "02-14", to: "02-14", emo: "💌", fete: "Saint-Valentin" },
   { id: "femmes", from: "03-08", to: "03-08", emo: "✊", fete: "Journée internationale des droits des femmes" },
